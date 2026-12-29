@@ -428,7 +428,7 @@ table.oss td:nth-child(2){white-space:nowrap;font-family:var(--sans);font-size:1
 .pb-book .pb-inner{position:relative;z-index:2;height:100%;overflow:hidden}
 .pb-book .pb-running{display:flex;justify-content:space-between;align-items:baseline;font-size:8pt;letter-spacing:.24em;color:var(--pb-accent);border-bottom:.5pt solid var(--pb-line);padding-bottom:1.5mm;margin-bottom:4mm}
 .pb-book .pb-folio{position:absolute;left:16mm;right:16mm;bottom:13mm;display:flex;justify-content:space-between;align-items:center;font-size:8pt;letter-spacing:.2em;color:var(--pb-fg);opacity:.62;border-top:.4pt solid var(--pb-line);padding-top:1.5mm}
-.pb-book .pb-banxin{position:absolute;top:11mm;bottom:11mm;left:50%;width:11mm;transform:translateX(-50%);border-left:.5pt solid var(--pb-frame);border-right:.5pt solid var(--pb-frame);z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:4mm 0;background:var(--pb-bg);pointer-events:none}
+.pb-book .pb-banxin{position:absolute;top:11mm;bottom:11mm;right:12mm;width:8mm;border-left:.5pt solid var(--pb-frame);border-right:0;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:4mm 0;pointer-events:none}
 .pb-book .pb-banxin .pb-fish{font-size:13pt;line-height:1;color:var(--pb-frame)}
 .pb-book .pb-banxin .pb-fish.b{transform:rotate(180deg)}
 .pb-book .pb-banxin span{writing-mode:vertical-rl;text-orientation:upright;font-family:var(--pb-kai);font-size:7.5pt;letter-spacing:.24em;color:var(--pb-frame)}
@@ -449,8 +449,15 @@ table.oss td:nth-child(2){white-space:nowrap;font-family:var(--sans);font-size:1
 .pb-book .pb-src{opacity:.65;font-size:8.8pt}
 .pb-book .pb-seal{display:inline-grid;place-items:center;background:var(--pb-accent);color:#f9f2e4;font-family:var(--serif);font-weight:700;line-height:1.15;letter-spacing:.08em;border:1pt solid var(--pb-accent);box-shadow:inset 0 0 0 1pt rgba(255,248,235,.45);padding:3mm;flex:none}
 
-/* 竖排古籍正文（乌丝栏 / 朱丝栏 / 绢布） */
-.pb-book.pb-v .pb-content{writing-mode:vertical-rl;text-orientation:upright;column-count:2;column-gap:15mm;height:100%;padding:0 2mm;font-family:var(--pb-kai);font-size:12pt;line-height:2.15;letter-spacing:.06em;background-image:repeating-linear-gradient(to left,transparent 0,transparent calc(2.15em - .45pt),var(--pb-grid) calc(2.15em - .45pt),var(--pb-grid) 2.15em)}
+/* 竖排古籍正文（乌丝栏 / 朱丝栏 / 绢布）：整页竖排，单面独立成页，不折叠 */
+.pb-book.pb-v .pb-content{writing-mode:vertical-rl;text-orientation:upright;width:100%;height:100%;padding:0 1mm;font-family:var(--pb-kai);font-size:11.5pt;line-height:2.15;letter-spacing:.06em;background-image:repeating-linear-gradient(to left,transparent 0,transparent calc(2.15em - .45pt),var(--pb-grid) calc(2.15em - .45pt),var(--pb-grid) 2.15em)}
+.pb-book.pb-v .pb-sheet{padding:18mm 22mm}
+/* 筒子页折叶：A4 横印、短边翻转双面；正面印右半、背面印左半，对折后两半恰成连续 A5 竖开本 */
+.pb-book.pb-v.pb-fold .pb-banxin{left:50%;right:auto;transform:translateX(-50%);width:11mm;border-left:.5pt solid var(--pb-frame);border-right:.5pt solid var(--pb-frame);background:var(--pb-bg)}
+.pb-book.pb-v.pb-fold .pb-sheet:not(.pb-cover){width:297mm;height:209.5mm;padding:14mm 12mm}
+.pb-book.pb-v.pb-fold .pb-half-r .pb-content{width:calc(50% - 15mm);margin-left:auto;margin-right:6mm}
+.pb-book.pb-v.pb-fold .pb-half-l .pb-content{width:calc(50% - 15mm);margin-right:auto;margin-left:6mm}
+.pb-book.pb-v.pb-fold .pb-cover{width:210mm;height:296.5mm;padding:18mm 22mm}
 .pb-book.pb-v .pb-content .pb-h{letter-spacing:.3em;font-size:15pt;margin:0 0 0 4mm;text-align:start;line-height:1.6}
 .pb-book.pb-v .pb-content .pb-h::after{width:auto;height:22mm;margin:4mm 0 0 auto}
 .pb-book.pb-v .pb-content .pb-p{text-indent:0;font-size:11pt;line-height:2.15;margin:0 0 0 3mm}
@@ -461,7 +468,6 @@ table.oss td:nth-child(2){white-space:nowrap;font-family:var(--sans);font-size:1
 .pb-book.pb-v .pb-content .pb-gen .row,.pb-book.pb-v .pb-content .pb-person p{text-indent:0;margin:0 0 0 2mm}
 .pb-book.pb-v .pb-content .pb-person{border-bottom:0;border-left:.4pt dotted var(--pb-line);padding:0 0 0 2mm;margin:0 0 0 2mm}
 .pb-book.pb-v .pb-content .pb-person h4,.pb-book.pb-v .pb-content .pb-person h4 small{margin:0 0 0 2mm}
-.pb-book.pb-v .pb-sheet{padding:18mm 17mm}
 .pb-book.pb-v .pb-folio{display:none}
 
 /* 封面通用 */
@@ -637,14 +643,22 @@ table.oss td:nth-child(2){white-space:nowrap;font-family:var(--sans);font-size:1
 
 /* 纸张适配（A5 自动等比缩放 A4 版式，字号/版框/界行同步适配） */
 .pb-book.pb-a5 .pb-sheet{zoom:.702;background-size:auto}
+/* 现代横排：左装订，单页左留订口、双页右留订口 */
 .pb-book.pb-duplex .pb-sheet:nth-of-type(odd){padding-left:21mm;padding-right:14mm}
 .pb-book.pb-duplex .pb-sheet:nth-of-type(even){padding-left:14mm;padding-right:21mm}
-.pb-book.pb-duplex.pb-v .pb-sheet:nth-of-type(odd){padding-left:14mm;padding-right:21mm}
-.pb-book.pb-duplex.pb-v .pb-sheet:nth-of-type(even){padding-left:21mm;padding-right:14mm}
-.pb-book.pb-duplex.pb-a5 .pb-sheet:nth-of-type(odd){padding-left:19mm;padding-right:12mm}
-.pb-book.pb-duplex.pb-a5 .pb-sheet:nth-of-type(even){padding-left:12mm;padding-right:19mm}
-.pb-book.pb-duplex.pb-a5.pb-v .pb-sheet:nth-of-type(odd){padding-left:12mm;padding-right:19mm}
-.pb-book.pb-duplex.pb-a5.pb-v .pb-sheet:nth-of-type(even){padding-left:19mm;padding-right:12mm}
+/* 传统右起横排（民国/欧/苏）：右装订 */
+.pb-book.pb-duplex.pb-rtl .pb-sheet:nth-of-type(odd){padding-left:14mm;padding-right:21mm}
+.pb-book.pb-duplex.pb-rtl .pb-sheet:nth-of-type(even){padding-left:21mm;padding-right:14mm}
+/* 竖排右装订：版心鱼尾置于外侧书口（单页在左、双页在右），整页竖排不折叠 */
+.pb-book.pb-duplex.pb-v .pb-sheet:nth-of-type(odd){padding-left:22mm;padding-right:28mm}
+.pb-book.pb-duplex.pb-v .pb-sheet:nth-of-type(even){padding-left:28mm;padding-right:22mm}
+.pb-book.pb-duplex.pb-v .pb-sheet:nth-of-type(odd) .pb-banxin{right:auto;left:13mm;border-left:0;border-right:.5pt solid var(--pb-frame)}
+.pb-book.pb-duplex.pb-v .pb-sheet:nth-of-type(even) .pb-banxin{left:auto;right:13mm;border-left:.5pt solid var(--pb-frame);border-right:0}
+/* 折叶筒子页模式使用对称版心，不偏移 */
+.pb-book.pb-duplex.pb-v.pb-fold .pb-sheet:not(.pb-cover):nth-of-type(odd),
+.pb-book.pb-duplex.pb-v.pb-fold .pb-sheet:not(.pb-cover):nth-of-type(even){padding-left:14mm;padding-right:14mm}
+.pb-book.pb-duplex.pb-v.pb-fold .pb-sheet:nth-of-type(odd) .pb-banxin,
+.pb-book.pb-duplex.pb-v.pb-fold .pb-sheet:nth-of-type(even) .pb-banxin{left:50%;right:auto;transform:translateX(-50%);border-left:.5pt solid var(--pb-frame);border-right:.5pt solid var(--pb-frame);background:var(--pb-bg)}
 .pb-book .pb-sheet.pb-blank{display:flex;align-items:center;justify-content:center}
 .pb-book .pb-sheet.pb-blank::after{content:"";width:35mm;height:.4pt;background:var(--pb-line);opacity:.4}
 .pb-book.pb-a5.pb-tpl-tech .pb-sheet,.pb-book.pb-a5.pb-tpl-blueprint .pb-sheet{background-size:7mm 7mm,7mm 7mm,auto}
@@ -2720,24 +2734,30 @@ const DEMO_DATA = {
     { id:'guji',     name:'古籍线装 · 乌丝栏',   tag:'明清年代感', mode:'v', cover:'vertical', lineage:'classic', sw:'sw-guji',     desc:'宣纸米黄、四周双边、双鱼尾版心、竖排右起、乌丝界行、朱印书签' },
     { id:'zhusi',    name:'朱丝栏 · 红格写本',   tag:'写本年代感', mode:'v', cover:'vertical', lineage:'classic', sw:'sw-zhusi',    desc:'朱丝栏红格、楷体竖排、版心鱼尾、朱砂钤印，仿唐以前写本笺格' },
     { id:'juanbo',   name:'瓷青绢布 · 烫金精装', tag:'望族年代感', mode:'v', cover:'vertical', lineage:'classic', sw:'sw-juanbo',   desc:'瓷青书衣、四眼订线、烫金边框、宣纸内页，仿名门绢布线装' },
-    { id:'minguo',   name:'民国石印 · 铅字谱本', tag:'近代年代感', mode:'h', cover:'classic',  lineage:'classic', sw:'sw-minguo',   desc:'铅字宋体、双栏界行、双线题眉，仿民国石印与铅字排印本' },
-    { id:'ou',       name:'欧式横行 · 五世一图', tag:'欧阳修体例', mode:'h', cover:'classic',  lineage:'ou',      sw:'sw-ou',       desc:'世代分格、由右向左、每五世一图，名讳左侧附字号生配' },
-    { id:'su',       name:'苏式垂珠 · 宗法直行', tag:'苏洵体例',   mode:'h', cover:'classic',  lineage:'su',      sw:'sw-su',       desc:'世代直行下垂、垂珠连线、长幼亲疏一目了然，重宗法承传' },
+    { id:'minguo',   name:'民国石印 · 铅字谱本', tag:'近代年代感', mode:'h', cover:'classic',  lineage:'classic', rtl:true, sw:'sw-minguo', desc:'铅字宋体、双栏界行、双线题眉，仿民国石印与铅字排印本' },
+    { id:'ou',       name:'欧式横行 · 五世一图', tag:'欧阳修体例', mode:'h', cover:'classic',  lineage:'ou',      rtl:true, sw:'sw-ou',    desc:'世代分格、由右向左、每五世一图，名讳左侧附字号生配' },
+    { id:'su',       name:'苏式垂珠 · 宗法直行', tag:'苏洵体例',   mode:'h', cover:'classic',  lineage:'su',      rtl:true, sw:'sw-su',    desc:'世代直行下垂、垂珠连线、长幼亲疏一目了然，重宗法承传' },
     { id:'xiandai',  name:'现代书籍 · 简明清谱', tag:'现代实用',   mode:'h', cover:'modern',   lineage:'table',   sw:'sw-xiandai',  desc:'左起横排、清爽表格与行传卡片，适合现代阅读与日常打印' },
     { id:'tech',     name:'数字谱系 · 深空科技', tag:'科技暗色',   mode:'h', cover:'hud',      lineage:'cards',   sw:'sw-tech',     desc:'深空网格、HUD 角标、GEN 世代编号与时间轴，数据化家族图谱' },
     { id:'blueprint',name:'蓝图谱系 · 数据图谱', tag:'科技省墨',   mode:'h', cover:'hud',      lineage:'cards',   sw:'sw-blueprint',desc:'浅蓝工程蓝图网格、世代标尺与节点卡片，科技感且省墨' }
   ];
   let tplOpts = { cover:true, fanli:true, zibei:true, lineage:true, bios:true, folio:true,
-                  paper:'A4', coverPaper:'same', duplex:true, recto:false };
+                  paper:'A4', coverPaper:'same', duplex:true, recto:false, fold:false };
   const tplOf = id => TEMPLATES.find(t => t.id === id) || TEMPLATES[0];
+  let pbFold = false;
   let pbDynCss = null;
   function paperOf(mode) {
     if (mode === 'cover') return tplOpts.coverPaper === 'same' ? tplOpts.paper : 'A4';
     return tplOpts.paper;
   }
-  function applyPrintPage(paper) {
+  function foldOn(mode, paper) {
+    const t = tplOf(state.tpl);
+    return mode === 'inner' && !!tplOpts.fold && t.mode === 'v' && paper === 'A4';
+  }
+  function applyPrintPage(paper, landscape) {
     if (!pbDynCss) { pbDynCss = document.createElement('style'); pbDynCss.id = 'pbDynCss'; document.head.appendChild(pbDynCss); }
-    pbDynCss.textContent = `@media print{@page{size:${paper === 'A5' ? 'A5' : 'A4'};margin:0}}`;
+    const size = paper === 'A5' ? 'A5' : 'A4';
+    pbDynCss.textContent = `@media print{@page{size:${size}${landscape ? ' landscape' : ''};margin:0}}`;
   }
 
   function pbSheetHead(t, kind) {
@@ -2913,7 +2933,7 @@ const DEMO_DATA = {
   function buildClassicLineage(t) {
     const gens = state.persons.reduce((x, p) => Math.max(x, p.gen || 1), 1);
     const sheets = [];
-    const per = t.mode === 'v' ? 7 : 20;
+    const per = pbFold ? 4 : (t.mode === 'v' ? 7 : 20);
     const all = [];
     for (let g = 1; g <= gens; g++) genealogyEntries(g).forEach(p => all.push({ g, p }));
     if (!all.length) return [wrapSheet(t, '世系表', `<h2 class="pb-h">世 系 表</h2>`)];
@@ -2944,7 +2964,7 @@ const DEMO_DATA = {
     const ps = state.persons, gens = ps.reduce((x, p) => Math.max(x, p.gen || 1), 1);
     const all = [];
     for (let g = 1; g <= gens; g++) ps.filter(p => p.gen === g).sort((a, b) => a.id - b.id).forEach(p => all.push({ g, p }));
-    const per = t.mode === 'v' ? 5 : (t.lineage === 'table' || t.lineage === 'cards' ? 9 : 10);
+    const per = pbFold ? 3 : (t.mode === 'v' ? 5 : (t.lineage === 'table' || t.lineage === 'cards' ? 9 : 10));
     const sheets = [];
     for (let s = 0; s < all.length; s += per) {
       const chunk = all.slice(s, s + per);
@@ -2963,12 +2983,14 @@ const DEMO_DATA = {
 
   function buildPrintBook(opts) {
     const o = Object.assign({ cover:true, fanli:true, zibei:true, lineage:true, bios:true,
-                              preview:false, paper:null, duplex:null, recto:null }, opts || {});
+                              preview:false, paper:null, duplex:null, recto:null, fold:false }, opts || {});
     const t = tplOf(state.tpl);
     const paper = o.paper || paperOf('inner');
     const duplex = o.duplex == null ? tplOpts.duplex : o.duplex;
     const recto = o.recto == null ? tplOpts.recto : o.recto;
-    const parts = [];
+    const fold = !!o.fold;
+    pbFold = fold;
+    let parts = [];
     const add = (arr, startNewRecto) => {
       arr.forEach((s, k) => {
         if (recto && startNewRecto && k === 0 && parts.length > 0 && parts.length % 2 === 0) {
@@ -2983,22 +3005,28 @@ const DEMO_DATA = {
     if (o.lineage) add(buildLineage(t), true);
     if (o.bios) add(buildBios(t), true);
     if (o.preview && parts.length > 3) parts.splice(3);
-    const cls = `pb-book pb-tpl-${t.id}${t.mode === 'v' ? ' pb-v' : ''}${paper === 'A5' ? ' pb-a5' : ''}${duplex ? ' pb-duplex' : ''}`;
+    if (fold) {
+      let k = 0;
+      parts = parts.map(s => s.indexOf('pb-cover') >= 0 ? s : s.replace('class="pb-sheet', 'class="pb-sheet pb-half-' + ((k++) % 2 === 0 ? 'r' : 'l')));
+    }
+    const cls = `pb-book pb-tpl-${t.id}${t.mode === 'v' ? ' pb-v' : ''}${t.rtl ? ' pb-rtl' : ''}${fold ? ' pb-fold' : ''}${paper === 'A5' ? ' pb-a5' : ''}${duplex ? ' pb-duplex' : ''}`;
     return `<div class="${cls}">${parts.map((s, i) => s.replace('__PAGE__', cnGen(i + 1))).join('')}</div>`;
   }
   function printBook(mode) {
     mode = mode || 'all';
     const root = $('#printRoot');
     const paper = paperOf(mode);
-    applyPrintPage(paper);
+    const isFold = foldOn(mode, paper);
+    applyPrintPage(paper, isFold);
     if (mode === 'cover') {
       root.innerHTML = buildPrintBook({ cover:true, fanli:false, zibei:false, lineage:false, bios:false, paper:paper, duplex:false, recto:false });
       toast('封面纸单独打印：请将 ' + paper + ' 封面纸放入进纸盒，打印时选「单面」');
     } else if (mode === 'inner') {
-      root.innerHTML = buildPrintBook({ cover:false, fanli:true, zibei:true, lineage:true, bios:true, paper:paper, duplex:tplOpts.duplex, recto:tplOpts.recto });
-      toast('内页双面打印：选「双面打印 · 长边翻转」，纸张 ' + paper);
+      root.innerHTML = buildPrintBook({ cover:false, fanli:true, zibei:true, lineage:true, bios:true, paper:paper, duplex:tplOpts.duplex, recto:tplOpts.recto, fold:isFold });
+      toast(isFold ? '筒子页折叶：A4 横向双面打印，沿中缝对折成 A5 线装叶（短边翻转）'
+                   : '内页双面打印：选「双面打印 · 长边翻转」，纸张 ' + paper + '，整页竖排不折叠');
     } else {
-      root.innerHTML = buildPrintBook(Object.assign({}, tplOpts, { paper:paper }));
+      root.innerHTML = buildPrintBook(Object.assign({}, tplOpts, { paper:paper, fold:false }));
       toast('全本 ' + paper + '：封面可单独走封面纸，内页勾选「双面 · 长边翻转」；或分两次打印');
     }
     setTimeout(() => { window.print(); }, 180);
@@ -3007,12 +3035,17 @@ const DEMO_DATA = {
     const box = $('#tplPreview');
     if (!box) return;
     const t = tplOf(state.tpl);
-    box.innerHTML = buildPrintBook(Object.assign({}, tplOpts, { preview:true, paper:tplOpts.paper }));
+    const isFold = !!tplOpts.fold && t.mode === 'v' && tplOpts.paper === 'A4';
+    box.innerHTML = buildPrintBook(Object.assign({}, tplOpts, { preview:true, paper:tplOpts.paper, fold:isFold }));
     const name = $('#tplPreviewName');
-    if (name) name.textContent = t.name + ' · ' + t.tag + ' · ' + tplOpts.paper;
+    if (name) name.textContent = t.name + ' · ' + t.tag + ' · ' + tplOpts.paper + (isFold ? ' · 筒子页折叶' : ' · 整页直印');
     const guide = $('#tplGuide');
-    if (guide) guide.textContent = '打印建议：先用「① 单独打印封面纸」放入单独封面纸（单面）；再用「② 双面打印内页」选 ' + tplOpts.paper +
-      ' 纸并勾选「双面打印 · 长边翻转」' + (tplOpts.recto ? '，各卷首自动起于右页' : '') + '。';
+    if (guide) {
+      guide.textContent = isFold
+        ? '筒子页折叶模式：先「① 单独打印封面纸」；再「② 双面打印内页」——A4 横向打印、双面选「短边翻转」，沿中缝对折后成 A5 竖开本线装叶。'
+        : '常规单页双面：先「① 单独打印封面纸」（单面）；再「② 双面打印内页」选 ' + tplOpts.paper + ' 纸并勾选「双面打印 · 长边翻转」' +
+          (t.mode === 'v' ? '，竖排整页直印、右装订、版心鱼尾在外侧书口，无需折叠' : '') + (tplOpts.recto ? '，各卷首自动起于右页' : '') + '。';
+    }
     $$('.tpl-card').forEach(c => c.classList.toggle('on', c.dataset.tplId === state.tpl));
   }
   function saveTpl(id) {
@@ -3038,6 +3071,7 @@ const DEMO_DATA = {
           <label>封面纸 <select data-tpl-sel="coverPaper"><option value="same"${tplOpts.coverPaper === 'same' ? ' selected' : ''}>同内页</option><option value="A4"${tplOpts.coverPaper === 'A4' ? ' selected' : ''}>单独 A4 封面纸</option></select></label>
           <label><input type="checkbox" data-tpl-opt="duplex"${tplOpts.duplex ? ' checked' : ''}>双面装订留白</label>
           <label><input type="checkbox" data-tpl-opt="recto"${tplOpts.recto ? ' checked' : ''}>卷首起右页</label>
+          <label title="仅竖排古籍模板 + A4 内页可用：A4 横向双面印后沿中缝对折，成 A5 筒子页"><input type="checkbox" data-tpl-opt="fold"${tplOpts.fold ? ' checked' : ''}>筒子页折叶（A4→A5）</label>
         </div>
         <div class="tpl-guide" id="tplGuide"></div>
         <div class="tpl-preview-view"><div class="tpl-preview-page" id="tplPreview"></div></div>
