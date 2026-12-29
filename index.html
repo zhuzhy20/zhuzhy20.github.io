@@ -1,0 +1,2894 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>古单朱氏 · 燕贻堂 — 朱氏宗谱 · 传承家族记忆，延续文化根脉</title>
+<meta name="description" content="山东单县古单朱氏（燕贻堂）电子族谱：依据《古单朱氏族谱》等公开谱牒整理姓氏源流、字辈派语、郡望堂号、族训家规与人物世系，支持 GEDCOM 5.5.1 互通与谱书打印。">
+<style>
+/* ============ 古单朱氏 · 燕贻堂 · 宣纸墨韵 ============ */
+:root{
+  --paper:#f7f1e4; --paper-2:#f1e9d7; --paper-3:#e9dfc9;
+  --card:#fcf9f0; --card-2:#f9f3e4;
+  --ink:#2a251f; --ink-2:#4c4438; --muted:#867b67;
+  --line:#d9cdb3; --line-2:#c3b28f;
+  --red:#9e2f27; --red-2:#b6463a; --gold:#a98a52; --green:#3e5247;
+  --serif:"Noto Serif SC","Source Han Serif SC","STZhongsong","Songti SC","STSong","SimSun",serif;
+  --kai:"KaiTi","STKaiti","Kaiti SC","BiauKai","FangSong",serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --shadow:0 1px 0 rgba(255,255,255,.65) inset,0 20px 44px -28px rgba(66,50,22,.5);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:78px;overflow-x:clip}
+body{
+  overflow-x:clip;
+  margin:0;font-family:var(--serif);font-size:16px;line-height:1.9;color:var(--ink);
+  background:var(--paper);
+  -webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(1200px 600px at 85% -5%,rgba(182,70,58,.07),transparent 60%),radial-gradient(900px 500px at -10% 30%,rgba(169,138,82,.10),transparent 60%);
+}
+/* 纸纹颗粒 */
+body::before{
+  content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.5;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='.10'/></svg>");
+}
+body > *{position:relative;z-index:2}
+img,svg{display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+input,select,textarea{font:inherit;color:inherit}
+::selection{background:rgba(158,47,39,.2)}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+section{position:relative}
+.sec{padding:96px 0 90px}
+.sec.alt{background:linear-gradient(180deg,var(--paper-2),#f3ecda 60%,var(--paper-2));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec.alt.alt-b{background:linear-gradient(180deg,#ede4cf,#f1e9d7)}
+
+/* ---------- 印章 ---------- */
+.seal{display:grid;place-items:center;background:var(--red);color:#f8efe0;font-family:var(--serif);font-weight:700;letter-spacing:0;line-height:1;border-radius:4px;
+  box-shadow:inset 0 0 0 1.5px rgba(248,239,224,.4),inset 0 0 0 3px var(--red),0 2px 6px -2px rgba(110,30,20,.5);padding:3px;flex:none}
+.seal i{font-style:normal;display:block}
+.seal-2x2{grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:1px;padding:4px}
+.seal-sm{width:40px;height:40px;font-size:13px}
+.seal-xs{width:22px;height:22px;font-size:11px;padding:0;border-radius:3px}
+.seal-lg{width:64px;height:64px;font-size:22px}
+.seal.muted{background:#8a8069;box-shadow:inset 0 0 0 1.5px rgba(248,239,224,.35),inset 0 0 0 3px #8a8069,0 2px 6px -2px rgba(60,50,30,.4)}
+
+/* ---------- 导航 ---------- */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(247,241,228,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+.nav.scrolled{border-bottom-color:var(--line);box-shadow:0 10px 30px -24px rgba(50,38,15,.6)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:68px;gap:18px}
+.brand{display:flex;align-items:center;gap:11px;flex:none}
+.brand-t{font-size:19px;font-weight:700;letter-spacing:.14em;line-height:1.15;display:flex;flex-direction:column}
+.brand-t small{font-family:var(--sans);font-size:10.5px;font-weight:400;color:var(--muted);letter-spacing:.2em;margin-top:3px}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{position:relative;padding:8px 12px;font-size:14.5px;letter-spacing:.08em;color:var(--ink-2);transition:color .2s;white-space:nowrap}
+.nav-links a::after{content:"";position:absolute;left:12px;right:12px;bottom:2px;height:1.5px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .28s}
+.nav-links a:hover,.nav-links a.active{color:var(--ink)}
+.nav-links a:hover::after,.nav-links a.active::after{transform:scaleX(1)}
+.nav-cta{display:flex;align-items:center;gap:10px;flex:none}
+.nav-toggle{display:none;flex-direction:column;gap:5px;padding:8px;margin-right:-6px}
+.nav-toggle span{display:block;width:22px;height:1.6px;background:var(--ink);transition:transform .3s,opacity .3s}
+.nav-toggle.on span:nth-child(1){transform:translateY(6.6px) rotate(45deg)}
+.nav-toggle.on span:nth-child(2){opacity:0}
+.nav-toggle.on span:nth-child(3){transform:translateY(-6.6px) rotate(-45deg)}
+
+/* ---------- 按钮 ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 28px;background:var(--ink);color:#f7f1e4;border:1px solid var(--ink);border-radius:2px;font-size:14.5px;letter-spacing:.14em;line-height:1.2;cursor:pointer;transition:background .22s,border-color .22s,color .22s,transform .2s;white-space:nowrap;font-family:var(--serif)}
+.btn:hover{background:var(--red);border-color:var(--red);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line-2)}
+.btn.ghost:hover{background:transparent;border-color:var(--ink);color:var(--ink)}
+.btn.sm{padding:8px 15px;font-size:13px;letter-spacing:.08em}
+.btn.xs{padding:5px 10px;font-size:12px;letter-spacing:.04em}
+.btn.red{background:var(--red);border-color:var(--red)}
+.btn.red:hover{background:#8a2620;border-color:#8a2620}
+.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.link-more{display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--red);letter-spacing:.1em;border-bottom:1px solid rgba(158,47,39,.35);padding-bottom:2px}
+.link-more:hover{border-bottom-color:var(--red)}
+
+/* ---------- 通用标题 ---------- */
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-family:var(--sans);font-size:12px;letter-spacing:.34em;color:var(--red);text-transform:uppercase}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--red);opacity:.7}
+.sec-head{max-width:780px;margin-bottom:46px}
+.sec-head h2{font-size:clamp(26px,3.2vw,38px);font-weight:700;letter-spacing:.08em;line-height:1.35;margin:16px 0 14px}
+.sec-head .lead{font-size:16.5px;color:var(--ink-2);line-height:2;margin:0}
+.sec-head.center{margin-left:auto;margin-right:0}
+.grain-line{display:flex;align-items:center;gap:10px;margin-top:22px}
+.grain-line::before{content:"";width:46px;height:2px;background:var(--red)}
+.grain-line::after{content:"";width:6px;height:6px;background:var(--red);transform:rotate(45deg);opacity:.8}
+
+/* ---------- HERO ---------- */
+.hero{padding:150px 0 70px;min-height:96vh;display:flex;align-items:center;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:40px;align-items:center;width:100%}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--sans);font-size:12.5px;letter-spacing:.3em;color:var(--red);border:1px solid rgba(158,47,39,.35);padding:6px 14px;border-radius:2px;background:rgba(252,249,240,.6)}
+.hero h1{font-size:clamp(38px,5vw,62px);line-height:1.28;letter-spacing:.08em;font-weight:700;margin:26px 0 22px}
+.hero h1 em{font-style:normal;color:var(--red);position:relative;display:inline-block}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:8px;background:rgba(158,47,39,.14);z-index:-1}
+.hero-sub{font-size:17px;line-height:2.05;color:var(--ink-2);max-width:520px;margin:0 0 34px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.hero-note{margin-top:44px;display:flex;gap:34px;flex-wrap:wrap}
+.hero-note div{display:flex;flex-direction:column;gap:2px}
+.hero-note b{font-size:26px;font-weight:700;letter-spacing:.02em;line-height:1.2;color:var(--ink)}
+.hero-note b small{font-size:13px;font-weight:400;color:var(--muted);margin-left:3px;letter-spacing:.1em}
+.hero-note span{font-family:var(--sans);font-size:11.5px;letter-spacing:.24em;color:var(--muted)}
+.hero-art{position:relative;justify-self:end;width:100%;max-width:520px}
+.hero-art .scroll-frame{position:relative;background:linear-gradient(180deg,#fbf6e9,#f3ebd8);border:1px solid var(--line-2);border-radius:3px;padding:14px;box-shadow:var(--shadow)}
+.hero-art .scroll-frame::before,.hero-art .scroll-frame::after{content:"";position:absolute;left:-14px;right:-14px;height:12px;background:linear-gradient(180deg,#6d5a3c,#4a3a22);border-radius:6px;box-shadow:0 2px 6px rgba(40,30,10,.35)}
+.hero-art .scroll-frame::before{top:-13px}
+.hero-art .scroll-frame::after{bottom:-13px}
+.hero-art svg{width:100%;height:auto}
+.hero-art .art-seal{position:absolute;right:34px;bottom:58px;transform:rotate(3deg)}
+.hero-art .art-cap{position:absolute;left:30px;bottom:30px;font-family:var(--kai);font-size:15px;letter-spacing:.28em;writing-mode:vertical-rl;color:var(--ink-2);opacity:.85}
+.hero-deco{position:absolute;right:-140px;top:40px;width:520px;height:520px;border-radius:50%;border:1px solid rgba(169,138,82,.25);pointer-events:none;z-index:-1}
+.hero-deco::before{content:"";position:absolute;inset:40px;border-radius:50%;border:1px dashed rgba(169,138,82,.22)}
+.hero-deco::after{content:"";position:absolute;inset:110px;border-radius:50%;border:1px solid rgba(158,47,39,.14)}
+
+/* ---------- 01 姓氏源流 ---------- */
+.yl-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:start}
+.yl-text p{margin:0 0 18px;color:var(--ink-2);line-height:2.05}
+.yl-text p:first-child::first-letter{font-size:2.1em;float:left;line-height:1;margin:8px 10px 0 0;color:var(--red);font-weight:700}
+.timeline{margin-top:38px;border-left:1px solid var(--line-2);padding-left:0;list-style:none}
+.timeline li{position:relative;padding:0 0 26px 28px}
+.timeline li::before{content:"";position:absolute;left:-4.5px;top:9px;width:8px;height:8px;border-radius:50%;background:var(--paper);border:1.5px solid var(--red)}
+.timeline li:last-child{padding-bottom:0}
+.timeline .tl-era{font-family:var(--sans);font-size:11.5px;letter-spacing:.24em;color:var(--red)}
+.timeline .tl-title{font-size:17.5px;font-weight:700;letter-spacing:.08em;margin:2px 0 4px}
+.timeline .tl-desc{font-size:14.5px;color:var(--ink-2);line-height:1.9;margin:0}
+.quote-card{position:sticky;top:100px;background:var(--card);border:1px solid var(--line);border-radius:4px;padding:44px 40px 36px;box-shadow:var(--shadow)}
+.quote-card::before{content:"";position:absolute;inset:10px;border:1px solid rgba(169,138,82,.4);pointer-events:none}
+.quote-card .qmark{font-family:var(--kai);font-size:74px;line-height:.6;color:var(--red);opacity:.55;height:40px}
+.quote-card blockquote{margin:0;font-family:var(--kai);font-size:24px;line-height:2.1;letter-spacing:.1em;color:var(--ink)}
+.quote-card cite{display:block;margin-top:22px;font-style:normal;font-family:var(--sans);font-size:13px;letter-spacing:.16em;color:var(--muted);text-align:right}
+.quote-card .qseal{margin-top:26px;display:flex;justify-content:flex-end}
+
+/* ---------- 02 字辈 ---------- */
+.zb-layout{display:grid;grid-template-columns:1.25fr .75fr;gap:44px;align-items:stretch}
+.zb-board{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:36px 36px 28px;box-shadow:var(--shadow)}
+.zb-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px 12px}
+.zb-cell{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:16px 4px 10px;border:1px solid var(--line);border-radius:3px;background:linear-gradient(180deg,#fdfbf4,#f7f1e1);cursor:pointer;transition:transform .22s,border-color .22s,box-shadow .22s,background .22s}
+.zb-cell .ch{font-size:clamp(24px,3vw,34px);font-weight:700;line-height:1.1;letter-spacing:0;color:var(--ink);transition:color .2s}
+.zb-cell .no{font-family:var(--sans);font-size:10.5px;letter-spacing:.12em;color:var(--muted)}
+.zb-cell:hover{transform:translateY(-3px);border-color:var(--gold);box-shadow:0 12px 22px -16px rgba(80,60,20,.5)}
+.zb-cell.on{background:var(--red);border-color:var(--red)}
+.zb-cell.on .ch{color:#fbf3e2}
+.zb-cell.on .no{color:rgba(251,243,226,.75)}
+.zb-board .zb-foot{margin-top:22px;padding-top:16px;border-top:1px dashed var(--line);font-size:13.5px;color:var(--muted);line-height:1.9;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.zb-info{background:linear-gradient(180deg,#2f4a3e,#233a30);color:#e9e2d0;border-radius:4px;padding:34px 32px;display:flex;flex-direction:column;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.zb-info::after{content:"";position:absolute;right:-60px;bottom:-60px;width:220px;height:220px;border-radius:50%;border:1px solid rgba(233,226,208,.15);pointer-events:none}
+.zb-info .zi-label{font-family:var(--sans);font-size:11.5px;letter-spacing:.3em;color:rgba(233,226,208,.65)}
+.zb-info #zbTitle{font-size:30px;font-weight:700;letter-spacing:.12em;margin:10px 0 8px;line-height:1.3;min-height:40px}
+.zb-info #zbDesc{font-size:14px;line-height:1.95;color:rgba(233,226,208,.82);margin:0 0 18px}
+.zb-chips{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+.zb-chips .chip{background:rgba(233,226,208,.1);border-color:rgba(233,226,208,.28);color:#efe8d6}
+.zb-chips .chip:hover{background:rgba(233,226,208,.22);border-color:rgba(233,226,208,.6)}
+.zb-info .zi-deco{margin-top:auto;padding-top:22px;font-family:var(--kai);font-size:28px;letter-spacing:.2em;color:rgba(233,226,208,.22);white-space:nowrap}
+
+/* ---------- 03 郡望堂号 ---------- */
+.jt-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.jt-card{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:32px 30px 28px;box-shadow:var(--shadow);position:relative;transition:transform .28s,border-color .28s}
+.jt-card:hover{transform:translateY(-4px);border-color:var(--line-2)}
+.jt-card .jt-ico{width:46px;height:46px;border-radius:50%;border:1px solid var(--red);color:var(--red);display:grid;place-items:center;font-size:20px;font-weight:700;margin-bottom:18px;font-family:var(--serif)}
+.jt-card h3{font-size:21px;letter-spacing:.16em;margin:0 0 10px;font-weight:700}
+.jt-card p{margin:0;color:var(--ink-2);font-size:14.5px;line-height:2}
+.jt-card .jt-tags{margin-top:16px;display:flex;flex-wrap:wrap;gap:6px}
+.jt-card .jt-tags span{font-size:12px;letter-spacing:.08em;padding:2px 9px;border:1px solid var(--line);color:var(--ink-2);background:#faf5e8;border-radius:2px;font-family:var(--sans)}
+.couplet{margin-top:26px;display:flex;align-items:center;justify-content:center;gap:44px;background:linear-gradient(180deg,#fbf6e9,#f2ead6);border:1px solid var(--line);border-radius:4px;padding:30px 20px;position:relative}
+.couplet::before{content:"";position:absolute;inset:9px;border:1px solid rgba(169,138,82,.35);pointer-events:none}
+.couplet .cp{writing-mode:vertical-rl;font-family:var(--kai);font-size:clamp(26px,3.4vw,38px);letter-spacing:.34em;color:var(--ink);line-height:1.2;padding:10px 4px}
+.couplet .cp.red{color:var(--red)}
+.couplet .cp-mid{display:flex;flex-direction:column;align-items:center;gap:12px;font-family:var(--sans);font-size:11.5px;letter-spacing:.3em;color:var(--muted)}
+.couplet .cp-mid i{font-style:normal;width:1px;height:34px;background:var(--line-2)}
+
+/* ---------- 04 族训 ---------- */
+.jx-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.jx-card{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:30px 26px;text-align:center;transition:transform .28s,border-color .28s,box-shadow .28s}
+.jx-card:hover{transform:translateY(-4px);border-color:var(--gold);box-shadow:var(--shadow)}
+.jx-card .seal{margin:0 auto 16px}
+.jx-card h3{font-size:21px;letter-spacing:.24em;margin:0 0 8px;font-weight:700;text-indent:.24em}
+.jx-card p{margin:0;font-size:14px;line-height:1.95;color:var(--ink-2)}
+.jx-card em{display:block;margin-top:12px;font-style:normal;font-family:var(--kai);font-size:14.5px;color:var(--muted);letter-spacing:.04em}
+.jx-quote{margin-top:28px;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--red);border-radius:0 4px 4px 0;padding:26px 34px;display:flex;gap:26px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.jx-quote p{margin:0;font-family:var(--kai);font-size:19px;line-height:2;letter-spacing:.06em;color:var(--ink);flex:1;min-width:260px}
+.jx-quote cite{font-style:normal;font-family:var(--sans);font-size:12.5px;letter-spacing:.16em;color:var(--muted);white-space:nowrap}
+
+/* ---------- 05 族谱世系 App ---------- */
+.sec.shixi{padding-bottom:100px}
+.stat-row{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:4px;overflow:hidden;margin-bottom:22px}
+.stat{background:var(--card);padding:16px 10px 14px;text-align:center}
+.stat b{display:block;font-size:26px;font-weight:700;line-height:1.25;color:var(--ink);letter-spacing:.02em}
+.stat span{font-family:var(--sans);font-size:11.5px;letter-spacing:.22em;color:var(--muted)}
+.stat b i{font-style:normal;font-size:12.5px;font-weight:400;color:var(--muted);margin-left:2px;letter-spacing:.05em}
+.workspace{background:var(--card);border:1px solid var(--line);border-radius:6px;box-shadow:var(--shadow);overflow:hidden}
+.ws-top{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#fbf7ec,#f6f0e1)}
+.ws-group{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.seg{display:inline-flex;border:1px solid var(--line-2);border-radius:3px;overflow:hidden;background:#f3ecdc}
+.seg button{padding:7px 15px;font-size:13.5px;letter-spacing:.1em;color:var(--ink-2);transition:background .2s,color .2s;white-space:nowrap}
+.seg button + button{border-left:1px solid var(--line-2)}
+.seg button:hover{color:var(--ink);background:#f8f3e6}
+.seg button.on{background:var(--ink);color:#f7f1e4}
+.search-box{position:relative}
+.search-box input{width:204px;padding:7px 12px 7px 30px;border:1px solid var(--line-2);border-radius:3px;background:#fdfaf1;font-size:13.5px;font-family:var(--serif);outline:none;transition:border-color .2s,width .25s}
+.search-box input:focus{border-color:var(--ink);width:210px}
+.search-box .s-ico{position:absolute;left:9px;top:50%;transform:translateY(-50%);width:14px;height:14px;opacity:.55;pointer-events:none}
+.search-drop{position:absolute;left:0;top:calc(100% + 6px);width:270px;max-height:330px;overflow:auto;background:#fdfaf1;border:1px solid var(--line-2);border-radius:4px;box-shadow:0 24px 44px -22px rgba(50,38,15,.55);z-index:30;padding:6px;display:none}
+.search-drop.on{display:block}
+.search-drop button{display:flex;width:100%;align-items:center;gap:10px;padding:8px 10px;text-align:left;border-radius:3px;font-size:14px}
+.search-drop button:hover,.search-drop button.hi{background:#f3ecda}
+.search-drop .sd-name{font-weight:700;letter-spacing:.06em}
+.search-drop .sd-meta{margin-left:auto;font-family:var(--sans);font-size:11.5px;color:var(--muted);white-space:nowrap}
+.search-drop .empty{font-size:13px;color:var(--muted);padding:10px;text-align:center;font-family:var(--sans)}
+.sel-lite{padding:6px 26px 6px 10px;border:1px solid var(--line-2);border-radius:3px;background:#fdfaf1;font-size:13px;font-family:var(--serif);letter-spacing:.06em;outline:none;appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'><path d='M1 1l4 4 4-4' fill='none' stroke='%23867b67' stroke-width='1.4'/></svg>");background-repeat:no-repeat;background-position:right 9px center;cursor:pointer}
+.icon-btn{width:32px;height:32px;display:inline-grid;place-items:center;border:1px solid var(--line-2);border-radius:3px;background:#fdfaf1;font-size:16px;line-height:1;color:var(--ink-2);transition:border-color .2s,color .2s,background .2s}
+.icon-btn:hover{border-color:var(--ink);color:var(--ink);background:#f8f2e2}
+.menu-wrap{position:relative}
+.menu{position:absolute;right:0;top:calc(100% + 8px);min-width:210px;background:#fdfaf1;border:1px solid var(--line-2);border-radius:4px;box-shadow:0 26px 48px -24px rgba(45,34,12,.6);padding:6px;z-index:35;display:none}
+.menu.on{display:block}
+.menu button{display:flex;width:100%;align-items:center;justify-content:space-between;gap:16px;padding:9px 11px;font-size:13.5px;letter-spacing:.06em;border-radius:3px;text-align:left}
+.menu button:hover{background:#f3ecda}
+.menu button span{font-family:var(--sans);font-size:11px;color:var(--muted)}
+.menu hr{border:0;border-top:1px solid var(--line);margin:5px 4px}
+.menu button.danger{color:var(--red)}
+.root-bar{display:none;align-items:center;gap:12px;flex-wrap:wrap;padding:9px 16px;background:#f5eedb;border-bottom:1px solid var(--line);font-size:13.5px;color:var(--ink-2)}
+.root-bar.on{display:flex}
+.root-bar b{color:var(--red);font-weight:700}
+.root-bar .btn{margin-left:auto}
+
+.canvas{position:relative;height:640px;background:
+  radial-gradient(900px 420px at 50% 0%,rgba(255,252,243,.9),transparent 70%),
+  repeating-linear-gradient(0deg,rgba(169,138,82,.05) 0 1px,transparent 1px 56px),
+  repeating-linear-gradient(90deg,rgba(169,138,82,.045) 0 1px,transparent 1px 56px),
+  #f3ecd9;
+  overflow:hidden;touch-action:none;cursor:grab;user-select:none}
+.canvas.dragging{cursor:grabbing}
+.canvas::before{content:"";position:absolute;inset:11px;border:1px solid rgba(169,138,82,.38);pointer-events:none;z-index:3}
+.canvas::after{content:"";position:absolute;inset:16px;border:1px solid rgba(169,138,82,.16);pointer-events:none;z-index:3}
+#treeSvg{position:absolute;inset:0;width:100%;height:100%;display:block}
+#treeSvg text{font-family:var(--serif);fill:var(--ink);user-select:none;-webkit-user-select:none}
+.tcard{fill:#fcf9f0;stroke:#c9b895;stroke-width:1;transition:stroke .15s,fill .15s}
+.tcard.spouse{fill:#f9f2e1}
+.tcard.sel{stroke:var(--red);stroke-width:2}
+.tcard.hit{cursor:pointer}
+.tcardg:hover .tcard{stroke:var(--gold)}
+.tname{font-size:16.5px;font-weight:700;letter-spacing:1.5px}
+.tname.s{font-size:14px;font-weight:600;letter-spacing:.5px}
+.tname.v{font-size:19px;font-weight:700;letter-spacing:0}
+.tsub{font-size:10.5px;fill:var(--muted);font-family:var(--sans);letter-spacing:.4px}
+.tsub.v{font-size:9.5px}
+.tseal-t{font-size:12px;fill:#f8efe0;font-weight:700}
+.tpeil{font-size:10px;fill:var(--muted);font-family:var(--sans);letter-spacing:1px}
+.tline{fill:none;stroke:#b09765;stroke-width:1.4;stroke-linecap:round}
+.tbead{fill:#f3ecd9;stroke:#9b8253;stroke-width:1.3}
+.tbead.solid{fill:#9e2f27;stroke:none}
+.taxis{stroke:#dccfb2;stroke-width:1;stroke-dasharray:2 5}
+.tgen{font-size:12.5px;fill:#94876f;font-family:var(--serif);letter-spacing:5px}
+.tdead{fill:none;stroke:#94876f;stroke-width:1}
+.tghost{font-size:12px;fill:#a2967e;font-family:var(--sans);letter-spacing:1px}
+
+.legend{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:10px 16px;border-top:1px solid var(--line);background:#faf5e8;font-family:var(--sans);font-size:12px;color:var(--muted);letter-spacing:.06em}
+.legend i{display:inline-flex;align-items:center;gap:6px;font-style:normal}
+.legend .lg-seal{width:15px;height:15px;border-radius:2px;background:var(--red);display:inline-grid;place-items:center;color:#f8efe0;font-size:9px;font-family:var(--serif)}
+.legend .lg-card{width:18px;height:12px;border:1px solid #c9b895;background:#fcf9f0;border-radius:1.5px;display:inline-block}
+.legend .lg-sp{width:18px;height:12px;border:1px solid #c9b895;background:#f9f2e1;border-radius:1.5px;display:inline-block}
+.legend .lg-dead{width:8px;height:8px;border-radius:50%;border:1px solid #94876f;display:inline-block}
+.legend .lg-bead{width:8px;height:8px;border-radius:50%;background:#9e2f27;display:inline-block}
+.legend .lg-tip{margin-left:auto}
+.table-wrap{display:none;height:640px;overflow:auto;padding:26px 30px 40px;background:#faf6ea}
+.table-wrap.on{display:block}
+.gt-row{display:flex;gap:16px;align-items:flex-start;padding:10px 8px;border-bottom:1px dashed rgba(195,178,143,.55);cursor:pointer;border-radius:3px;transition:background .15s}
+.gt-row:hover{background:#f3ecda}
+.gt-row.sel{background:#f6ead9;box-shadow:inset 2px 0 0 var(--red)}
+.gt-gen{flex:none;width:46px;padding-top:1px}
+.gt-gen span{display:inline-block;font-size:11px;letter-spacing:.04em;color:var(--red);border:1px solid rgba(158,47,39,.45);border-radius:2px;padding:0 4px;line-height:1.65;font-family:var(--sans);white-space:nowrap}
+.gt-main{flex:1;min-width:0}
+.gt-line1{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.gt-name{font-size:16.5px;font-weight:700;letter-spacing:.08em}
+.gt-name.f{font-weight:600;color:var(--ink-2)}
+.gt-zi{font-size:13px;color:var(--ink-2)}
+.gt-years{font-family:var(--sans);font-size:12px;color:var(--muted);letter-spacing:.04em}
+.gt-tag{font-size:11px;padding:0 5px;border-radius:2px;background:#f0e3d2;color:var(--red);font-family:var(--sans)}
+.gt-tag.gray{background:#ece6d8;color:var(--muted)}
+.gt-line2{font-size:13.5px;color:var(--ink-2);line-height:1.85;margin-top:1px}
+.gt-line2 b{font-weight:600;color:var(--red);margin-right:4px;font-family:var(--sans);font-size:11px;letter-spacing:.1em}
+.gt-bio{font-size:13px;color:var(--muted);line-height:1.8;margin:4px 0 0;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+
+/* ---------- 人物抽屉 ---------- */
+.mask{position:fixed;inset:0;background:rgba(32,25,14,.44);opacity:0;pointer-events:none;transition:opacity .3s;z-index:65}
+.mask.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:440px;max-width:95vw;background:var(--paper);z-index:70;transform:translateX(103%);transition:transform .42s cubic-bezier(.22,.61,.36,1);box-shadow:-30px 0 70px -34px rgba(40,30,10,.55);display:flex;flex-direction:column;border-left:1px solid var(--line-2)}
+.drawer.open{transform:none}
+.drawer::before{content:"";position:absolute;left:6px;top:0;bottom:0;width:1px;background:rgba(169,138,82,.35)}
+.dw-top{display:flex;align-items:center;justify-content:space-between;padding:16px 22px;border-bottom:1px solid var(--line);flex:none}
+.dw-top span{font-family:var(--sans);font-size:11.5px;letter-spacing:.3em;color:var(--muted)}
+.dw-close{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line-2);font-size:17px;color:var(--ink-2);transition:all .2s;line-height:1}
+.dw-close:hover{background:var(--ink);color:#f7f1e4;border-color:var(--ink)}
+.dw-body{flex:1;overflow:auto;padding:26px 26px 34px}
+.pf-head{display:flex;gap:16px;align-items:flex-start;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.pf-head .seal{margin-top:4px}
+.pf-name{font-size:28px;font-weight:700;letter-spacing:.12em;line-height:1.25;margin:0}
+.pf-alias{font-size:13.5px;color:var(--ink-2);margin-top:4px;letter-spacing:.06em}
+.pf-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.pf-tags span{font-size:11.5px;padding:1px 8px;border:1px solid rgba(158,47,39,.4);color:var(--red);border-radius:2px;font-family:var(--sans);letter-spacing:.06em}
+.pf-tags span.gray{border-color:var(--line-2);color:var(--muted)}
+.pf-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin:20px 0 6px;border-radius:3px;overflow:hidden}
+.pf-grid div{background:var(--card);padding:9px 12px}
+.pf-grid dt{font-family:var(--sans);font-size:10.5px;letter-spacing:.2em;color:var(--muted);margin:0 0 1px}
+.pf-grid dd{margin:0;font-size:14.5px;letter-spacing:.04em}
+.pf-sec{margin-top:22px}
+.pf-sec h4{display:flex;align-items:center;gap:9px;font-size:13px;letter-spacing:.3em;color:var(--muted);font-family:var(--sans);font-weight:500;margin:0 0 10px}
+.pf-sec h4::before{content:"";width:12px;height:2px;background:var(--red)}
+.pf-rel{display:flex;flex-direction:column;gap:8px}
+.pf-rel-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.pf-rel-row .rl{font-family:var(--sans);font-size:12px;color:var(--muted);width:38px;flex:none;letter-spacing:.1em}
+.chip{display:inline-flex;align-items:center;gap:5px;padding:3px 11px;border:1px solid var(--line-2);border-radius:20px;font-size:13.5px;background:#fbf7ec;letter-spacing:.04em;transition:all .18s;line-height:1.8}
+.chip:hover{border-color:var(--red);color:var(--red);background:#fdf9ee}
+.chip b{font-weight:600}
+.chip em{font-style:normal;font-family:var(--sans);font-size:11px;color:var(--red);opacity:.85}
+.chip.none{color:var(--muted);border-style:dashed;background:transparent;pointer-events:none}
+.pf-bio{font-size:14.8px;line-height:2.05;color:var(--ink);margin:0;text-align:justify}
+.pf-src{font-size:12.5px;color:var(--muted);line-height:1.8;margin:10px 0 0;padding:10px 12px;background:#f2ebdb;border-left:2px solid var(--gold);border-radius:0 3px 3px 0}
+.pf-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px;padding-top:18px;border-top:1px solid var(--line)}
+.pf-empty{text-align:center;padding:50px 10px;font-family:var(--sans);font-size:13px;color:var(--muted);letter-spacing:.1em}
+
+/* ---------- 弹窗 ---------- */
+.modal{position:fixed;inset:0;z-index:80;display:none;align-items:center;justify-content:center;padding:20px}
+.modal.on{display:flex}
+.modal-mask{position:absolute;inset:0;background:rgba(30,24,13,.5)}
+.modal-box{position:relative;background:var(--paper);border:1px solid var(--line-2);border-radius:6px;width:600px;max-width:100%;max-height:88vh;display:flex;flex-direction:column;box-shadow:0 40px 80px -30px rgba(20,14,4,.65)}
+.modal-head{display:flex;align-items:center;justify-content:space-between;padding:16px 22px;border-bottom:1px solid var(--line);flex:none}
+.modal-head h3{margin:0;font-size:18px;letter-spacing:.14em;font-weight:700}
+.modal-body{padding:20px 22px;overflow:auto;flex:1}
+.modal-foot{display:flex;justify-content:flex-end;gap:10px;padding:14px 22px;border-top:1px solid var(--line);flex:none;flex-wrap:wrap;align-items:center}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px}
+.field{display:flex;flex-direction:column;gap:4px;min-width:0}
+.field.full{grid-column:1/-1}
+.field label{font-family:var(--sans);font-size:11.5px;letter-spacing:.18em;color:var(--muted)}
+.field label b{color:var(--red);font-weight:400}
+.field input,.field select,.field textarea{width:100%;padding:8px 10px;border:1px solid var(--line-2);border-radius:3px;background:#fdfaf1;font-size:14px;font-family:var(--serif);outline:none;transition:border-color .2s;letter-spacing:.03em}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--ink)}
+.field textarea{resize:vertical;min-height:84px;line-height:1.85}
+.field .hint{font-family:var(--sans);font-size:11px;color:var(--muted)}
+.form-msg{margin-top:12px;font-size:13.5px;font-family:var(--sans);color:var(--red);min-height:18px;letter-spacing:.04em;line-height:1.7}
+.form-msg.ok{color:var(--green)}
+.sp-edit{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:6px 8px;border:1px solid var(--line-2);border-radius:3px;background:#fdfaf1}
+.sp-edit .sp-chip{display:inline-flex;align-items:center;gap:4px;padding:1px 6px 1px 10px;border:1px solid var(--line-2);border-radius:20px;background:#f7f1e1;font-size:13px}
+.sp-edit .sp-chip button{font-size:14px;color:var(--muted);line-height:1;padding:0 2px}
+.sp-edit .sp-chip button:hover{color:var(--red)}
+.sp-edit select{border:0;background:transparent;font-size:12.5px;color:var(--muted);max-width:120px;outline:none}
+.kin-result{margin-top:16px;background:linear-gradient(180deg,#2f4a3e,#233a30);color:#efe8d6;border-radius:5px;padding:22px 24px;min-height:110px}
+.kin-result .kr-main{font-size:23px;font-weight:700;letter-spacing:.08em;line-height:1.6}
+.kin-result .kr-main b{color:#f3d9a4;font-weight:700}
+.kin-result .kr-sub{font-size:13.5px;margin-top:8px;color:rgba(239,232,214,.8);line-height:1.9}
+.kin-result .kr-chain{font-family:var(--sans);font-size:11.5px;margin-top:8px;color:rgba(239,232,214,.55);letter-spacing:.04em;line-height:1.8}
+.kin-form{display:grid;grid-template-columns:1fr auto 1fr auto;gap:10px;align-items:end}
+.kin-form .swap{align-self:end;margin-bottom:1px}
+
+/* ---------- toast ---------- */
+.toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:var(--ink);color:#f7f1e4;padding:11px 22px;border-radius:3px;font-size:13.5px;letter-spacing:.08em;opacity:0;pointer-events:none;transition:all .3s;z-index:95;box-shadow:0 18px 34px -16px rgba(0,0,0,.55);max-width:88vw;text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 06 家族影像 ---------- */
+.yx-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.yx-item{background:var(--card);border:1px solid var(--line);border-radius:4px;overflow:hidden;box-shadow:var(--shadow);transition:transform .3s}
+.yx-item:hover{transform:translateY(-4px)}
+.yx-pic{position:relative;aspect-ratio:32/21;background:#ece2cb;overflow:hidden}
+.yx-pic svg{width:100%;height:100%}
+.yx-pic::after{content:"";position:absolute;inset:9px;border:1px solid rgba(255,250,235,.55);pointer-events:none}
+.yx-cap{padding:14px 18px 16px;display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.yx-cap b{font-size:16px;letter-spacing:.14em;font-weight:700}
+.yx-cap span{font-family:var(--sans);font-size:11.5px;color:var(--muted);letter-spacing:.14em;white-space:nowrap}
+
+/* ---------- 07 开源参考 ---------- */
+.os-table-wrap{background:var(--card);border:1px solid var(--line);border-radius:4px;box-shadow:var(--shadow);overflow-x:auto}
+table.oss{width:100%;border-collapse:collapse;font-size:14px;min-width:720px}
+table.oss th{text-align:left;font-family:var(--sans);font-weight:500;font-size:11.5px;letter-spacing:.24em;color:var(--muted);padding:14px 16px;border-bottom:1px solid var(--line);background:#f8f3e6;white-space:nowrap}
+table.oss td{padding:13px 16px;border-bottom:1px solid rgba(217,205,179,.6);vertical-align:top;line-height:1.85;color:var(--ink-2)}
+table.oss tr:last-child td{border-bottom:0}
+table.oss tr:hover td{background:#faf5e9}
+table.oss td:first-child{color:var(--ink);white-space:nowrap}
+table.oss td:first-child b{display:block;font-weight:700;letter-spacing:.04em;font-size:14.5px}
+table.oss td:first-child span{font-family:var(--sans);font-size:11px;color:var(--muted);letter-spacing:.06em}
+table.oss td:nth-child(2){white-space:nowrap;font-family:var(--sans);font-size:12.5px;color:var(--muted)}
+.os-bottom{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:24px;align-items:stretch}
+.os-card{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:26px 28px;box-shadow:var(--shadow)}
+.os-card h3{font-size:17px;letter-spacing:.14em;margin:0 0 10px;font-weight:700}
+.os-card p{font-size:14px;line-height:2;color:var(--ink-2);margin:0 0 10px}
+.os-card ul{margin:8px 0 0;padding:0;list-style:none}
+.os-card li{position:relative;padding-left:16px;font-size:13.8px;line-height:1.95;color:var(--ink-2)}
+.os-card li::before{content:"";position:absolute;left:2px;top:11px;width:5px;height:5px;background:var(--gold);transform:rotate(45deg)}
+.os-code{background:#282218;color:#e6dcc4;border-radius:4px;padding:20px 22px;font-family:ui-monospace,"Cascadia Code",Consolas,"SFMono-Regular",Menlo,monospace;font-size:12.2px;line-height:1.8;overflow:auto;margin:0;box-shadow:var(--shadow);border:1px solid #1c1810;max-height:100%}
+.os-code .k{color:#c9a56a}.os-code .s{color:#a8c08a}.os-code .n{color:#d88f7f}.os-code .c{color:#7e7767}
+
+/* ---------- footer ---------- */
+.footer{background:#241f17;color:#d9cfb6;padding:64px 0 28px;margin-top:0}
+.footer::before{display:none}
+.footer-grid{display:grid;grid-template-columns:1.3fr .7fr .7fr;gap:40px;padding-bottom:38px;border-bottom:1px solid rgba(217,207,182,.16)}
+.footer .brand-t{color:#f1e8d2}
+.footer .brand-t small{color:rgba(217,207,182,.6)}
+.footer-note{margin:18px 0 0;font-size:13.5px;line-height:2;color:rgba(217,207,182,.72);max-width:430px}
+.footer h4{font-family:var(--sans);font-size:11.5px;font-weight:500;letter-spacing:.3em;color:rgba(217,207,182,.55);margin:4px 0 14px}
+.footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:9px}
+.footer ul a,.footer ul button{font-size:14px;color:rgba(217,207,182,.85);letter-spacing:.08em;text-align:left;transition:color .2s}
+.footer ul a:hover,.footer ul button:hover{color:#f3d9a4}
+.footer-bot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:22px;font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:rgba(217,207,182,.5);line-height:1.9}
+
+/* ---------- 滚动出现 ---------- */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* ---------- 打印 ---------- */
+#printRoot{display:none}
+@media print{
+  @page{size:A4;margin:16mm 15mm}
+  html{scroll-behavior:auto}
+  body{background:#fff !important;color:#111;font-family:var(--serif)}
+  body::before{display:none}
+  body > *:not(#printRoot){display:none !important}
+  #printRoot{display:block !important;font-size:12pt;line-height:1.9}
+  .pb-cover{text-align:center;padding:34mm 0 0;page-break-after:always}
+  .pb-cover .pb-tang{font-family:var(--kai);font-size:16pt;letter-spacing:.6em;color:#333;margin-bottom:10mm}
+  .pb-cover .pb-title{font-size:44pt;font-weight:700;letter-spacing:.32em;margin:0 0 6mm;text-indent:.32em}
+  .pb-cover .pb-seal{font-size:12pt;letter-spacing:.5em;color:#9e2f27;margin-bottom:16mm}
+  .pb-cover .pb-couplet{font-family:var(--kai);font-size:17pt;letter-spacing:.34em;line-height:2.2}
+  .pb-cover .pb-meta{margin-top:24mm;font-size:11pt;color:#444;line-height:2.2;letter-spacing:.14em}
+  .pb-page{page-break-after:always}
+  .pb-h{font-size:15pt;font-weight:700;letter-spacing:.4em;border-bottom:1.5pt solid #222;padding-bottom:2mm;margin:0 0 5mm}
+  .pb-page p,.pb-page li{font-size:11.5pt;line-height:2;margin:0 0 2mm;text-align:justify}
+  .pb-zb{display:grid;grid-template-columns:repeat(5,1fr);gap:2mm;margin:4mm 0}
+  .pb-zb div{border: .5pt solid #999;text-align:center;padding:2.5mm 0;font-size:14pt;font-weight:700}
+  .pb-zb div small{display:block;font-size:8pt;font-weight:400;color:#666;letter-spacing:.1em}
+  .pb-gen{margin:0 0 5mm}
+  .pb-gen h3{font-size:14pt;margin:0 0 2mm;letter-spacing:.2em}
+  .pb-gen .row{font-size:11.5pt;margin:0 0 1.6mm;text-indent:1em}
+  .pb-person{page-break-inside:avoid;margin:0 0 4.5mm;padding-bottom:2.5mm;border-bottom:.4pt dotted #999}
+  .pb-person h4{margin:0 0 1mm;font-size:12.5pt;letter-spacing:.1em}
+  .pb-person h4 small{font-weight:400;font-size:10pt;color:#555;margin-left:1em;letter-spacing:.05em}
+  .pb-person p{margin:0 0 1mm;font-size:10.8pt;line-height:1.95;text-align:justify}
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1020px){
+  .nav-links{gap:0}
+  .nav-links a{padding:8px 9px;font-size:13.5px}
+  .nav-cta .btn{padding:7px 12px;font-size:12.5px}
+  .hero-grid{grid-template-columns:1fr;gap:44px}
+  .hero-art{justify-self:center;max-width:440px}
+  .hero{padding-top:120px;min-height:0}
+  .hero-deco{display:none}
+  .yl-grid{grid-template-columns:1fr;gap:36px}
+  .quote-card{position:static}
+  .zb-layout{grid-template-columns:1fr;gap:22px}
+  .jt-grid{grid-template-columns:1fr;gap:16px}
+  .jx-grid{grid-template-columns:1fr 1fr}
+  .stat-row{grid-template-columns:repeat(3,1fr)}
+  .yx-grid{grid-template-columns:1fr 1fr}
+  .os-bottom{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:920px){
+  .nav-toggle{display:flex}
+  .nav-cta{display:none}
+  .nav-links{position:fixed;top:68px;left:0;right:0;background:var(--paper);border-bottom:1px solid var(--line);box-shadow:0 24px 40px -26px rgba(50,38,15,.6);flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 16px;transform:translateY(-12px);opacity:0;pointer-events:none;transition:all .28s;max-height:calc(100vh - 68px);overflow:auto}
+  .nav-links.open{transform:none;opacity:1;pointer-events:auto}
+  .nav-links a{padding:13px 4px;font-size:15.5px;border-bottom:1px solid rgba(217,205,179,.55)}
+  .nav-links a::after{display:none}
+  .canvas{height:520px}
+  .table-wrap{height:520px;padding:18px 16px 30px}
+  .ws-top{padding:10px 12px}
+  .search-box input{width:100%}
+  .search-box{flex:1 1 150px}
+  .search-box input:focus{width:100%}
+  .ws-group.grow{flex:1 1 100%}
+}
+@media (max-width:680px){
+  .wrap{padding:0 18px}
+  .sec{padding:68px 0 62px}
+  body{font-size:15.5px}
+  .hero{padding:110px 0 40px}
+  .hero h1{font-size:34px;letter-spacing:.06em}
+  .hero-sub{font-size:15.5px}
+  .hero-note{gap:22px;margin-top:30px}
+  .hero-note b{font-size:22px}
+  .hero-cta .btn{padding:12px 20px}
+  .zb-board{padding:20px 14px 16px}
+  .zb-grid{gap:8px 7px}
+  .zb-cell{padding:12px 2px 8px}
+  .zb-cell .ch{font-size:25px}
+  .zb-info{padding:26px 20px}
+  .jx-grid{grid-template-columns:1fr}
+  .yx-grid{grid-template-columns:1fr}
+  .stat-row{grid-template-columns:repeat(2,1fr)}
+  .stat b{font-size:22px}
+  .stat{padding:12px 6px 10px}
+  .canvas{height:440px}
+  .table-wrap{height:440px}
+  .gt-row{flex-direction:row;gap:10px}
+  .gt-gen{width:40px}
+  .seg button{padding:7px 11px;font-size:12.5px}
+  .ws-top{gap:8px;padding:10px}
+  .ws-group.grow{width:100%;gap:8px}
+  .search-box{flex:1 1 100%}
+  .ws-top .ws-group:last-child{flex:1 1 100%;gap:7px;flex-wrap:nowrap}
+  .ws-top .ws-group:last-child .btn.sm{padding:8px 11px;letter-spacing:.04em;white-space:nowrap}
+  .search-drop{width:100%;min-width:220px}
+  .legend{padding:9px 12px;gap:12px;font-size:11px}
+  .legend .lg-tip{display:none}
+  .drawer{width:100%;max-width:100%}
+  .dw-body{padding:20px 18px 30px}
+  .pf-grid{grid-template-columns:1fr 1fr}
+  .form-grid{grid-template-columns:1fr}
+  .kin-form{grid-template-columns:1fr;gap:8px}
+  .kin-form .swap{justify-self:start}
+  .modal{padding:10px}
+  .quote-card{padding:32px 24px 28px}
+  .quote-card blockquote{font-size:20px}
+  .couplet{gap:22px}
+  .jx-quote{padding:20px 22px}
+  .jx-quote p{font-size:17px}
+  .footer-grid{grid-template-columns:1fr;gap:28px}
+  .timeline li{padding-left:22px}
+}
+
+</style>
+</head>
+<body id="top">
+
+<!-- ================= 导航 ================= -->
+<header class="nav" id="topNav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="古单朱氏 · 燕贻堂 首页">
+      <span class="seal seal-sm seal-2x2" aria-hidden="true"><i>古</i><i>单</i><i>朱</i><i>氏</i></span>
+      <span class="brand-t">古单朱氏<small>燕贻堂 · 考据示例本</small></span>
+    </a>
+    <nav class="nav-links" id="navMenu" aria-label="主导航">
+      <a href="#yuanliu">姓氏源流</a>
+      <a href="#zibei">字辈派语</a>
+      <a href="#juntang">郡望堂号</a>
+      <a href="#jiaxun">族训家规</a>
+      <a href="#shixi">族谱世系</a>
+      <a href="#yingxiang">家族影像</a>
+      <a href="#opensource">开源参考</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#shixi" class="btn sm">查阅世系</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="hero-deco" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="hero-eyebrow">燕贻堂 · 古单朱氏 · 山东单县</span>
+      <h1>传承家族记忆<br><em>延续文化根脉</em></h1>
+      <p class="hero-sub">从寻根问祖到修谱成书，一套工具记录完整的家族记忆——让血脉有据可查，让文化代代相传。</p>
+      <div class="hero-cta">
+        <a href="#shixi" class="btn">探索族谱</a>
+        <a href="#zibei" class="btn ghost">研读字辈</a>
+      </div>
+      <div class="hero-note">
+        <div><b id="hsPersons">—<small>人</small></b><span>在谱族人</span></div>
+        <div><b id="hsGens">—<small>世</small></b><span>已录世代</span></div>
+        <div><b>20<small>字</small></b><span>字辈派语</span></div>
+        <div><b>5.5.1</b><span>GEDCOM 互通</span></div>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="scroll-frame">
+        <svg id="inkTree" viewBox="0 0 520 600" role="img" aria-label="水墨古树，寓意参天之木必有其根">
+          <defs>
+            <radialGradient id="tglow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#b6463a" stop-opacity=".26"/>
+              <stop offset="100%" stop-color="#b6463a" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="tgnd" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#d9caa9" stop-opacity=".5"/>
+              <stop offset="100%" stop-color="#d9caa9" stop-opacity=".05"/>
+            </linearGradient>
+          </defs>
+          <circle cx="320" cy="176" r="150" fill="url(#tglow)"/>
+          <circle cx="320" cy="176" r="48" fill="#a8332b" opacity=".15"/>
+          <path d="M0 470 C110 452 190 478 286 466 C392 452 452 476 520 460 L520 600 L0 600 Z" fill="url(#tgnd)"/>
+          <g id="inkRoots"></g>
+          <g id="inkBranches"></g>
+          <text x="474" y="86" class="art-v" font-family="KaiTi,STKaiti,serif" font-size="21" fill="#5a4f3d" letter-spacing="0">
+            <tspan x="474" dy="0">参</tspan><tspan x="474" dy="27">天</tspan><tspan x="474" dy="27">之</tspan><tspan x="474" dy="27">木</tspan>
+          </text>
+          <text x="444" y="140" class="art-v" font-family="KaiTi,STKaiti,serif" font-size="21" fill="#5a4f3d">
+            <tspan x="444" dy="0">必</tspan><tspan x="444" dy="27">有</tspan><tspan x="444" dy="27">其</tspan><tspan x="444" dy="27">根</tspan>
+          </text>
+        </svg>
+      </div>
+      <span class="seal seal-lg seal-2x2 art-seal" aria-hidden="true"><i>燕</i><i>贻</i><i>世</i><i>泽</i></span>
+      <span class="art-cap">古单朱氏族谱 · 卷首</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 01 姓氏源流 ================= -->
+<section class="sec" id="yuanliu">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <span class="eyebrow">壹 · 姓氏源流</span>
+      <h2>源远流长，世代相传</h2>
+      <p class="lead">姓氏，是刻在每个人身上的文化印记。它源于远古的图腾与封邑，历经数千年迁徙演变，成为连接同宗共祖之人的纽带。</p>
+      <div class="grain-line"></div>
+    </header>
+    <div class="yl-grid">
+      <div class="yl-text reveal">
+        <p>朱姓出自邾国。周初曹挟（邾侠）受封于邾，附庸于鲁，地在今山东邹城一带；战国时邾国为楚所灭，族人海难沛地，去「邾」字之邑旁，以「朱」为氏，是为朱姓正源。</p>        <p>汉唐以降，朱氏以沛国为总堂，分衍吴郡、丹阳、河南等望。本支为山东单县「古单朱氏」，堂号「燕贻堂」，取《诗经·大雅·文王有声》「诒厥孙谋，以燕翼子」之意，因世居单县城西南城角与南关，俗称「南关朱氏」，以朱家大院（朱家楼院）为代表。</p>        <p>据《古单朱氏族谱》及《古单朱氏文化》：明初朱彦皋、朱鳌自山西洪洞迁单，后转迁江苏睢宁；彦皋五子朱礼随父归居单县城北防城（今成武县白浮图镇朱集村），为本支发祥地。清顺治甲午（1654）六世朱正俗首倡创修，2015 年第七次续修，入谱男丁近五万。本页人物与世次据公开谱牒整理，缺代与父子衔接处标注「待考」，不作臆造。</p>
+        <ol class="timeline">
+          <li>
+            <span class="tl-era">周 初</span>
+            <div class="tl-title">受封邾国</div>
+            <p class="tl-desc">邾侠受封于邾，附庸于鲁，地在今山东邹城一带，此为朱氏之远源。</p>
+          </li>
+          <li>
+            <span class="tl-era">战 国</span>
+            <div class="tl-title">去邑为朱</div>
+            <p class="tl-desc">邾国为楚所灭，公族去「邑」旁、避难沛地，以「朱」为氏；沛国遂为朱姓总堂。</p>
+          </li>
+          <li>
+            <span class="tl-era">明 初</span>
+            <div class="tl-title">洪洞迁单</div>
+            <p class="tl-desc">朱彦皋、朱鳌随洪洞移民迁山东单县，后转迁江苏睢宁；五子朱礼归居单县防城（今成武朱集村），为燕贻堂立谱一世祖。</p>
+          </li>
+          <li>
+            <span class="tl-era">明 清</span>
+            <div class="tl-title">创谱立堂</div>
+            <p class="tl-desc">三世朱昂定居单县城邑、创朱家楼院，十世朱沛接续扩建；顺治甲午（1654）六世朱正俗创修《古单朱氏族谱》，定十一世起二十字行辈，堂号燕贻堂。</p>
+          </li>
+          <li>
+            <span class="tl-era">当 代</span>
+            <div class="tl-title">三堂并祖</div>
+            <p class="tl-desc">2014—2015 年，单县燕贻堂、忠孝堂与睢宁光裕堂依旧谱「三堂并祖归源」：礼为彦皋五子，堂为彦皋次子缜之四子；2015 年七修并启统一新派。</p>
+          </li>
+        </ol>
+      </div>
+      <aside class="quote-card reveal d1">
+        <div class="qmark" aria-hidden="true">“</div>
+        <blockquote>诒厥孙谋，以燕翼子。</blockquote>
+        <cite>——《诗经 · 大雅 · 文王有声》· 燕贻堂堂号所本</cite>
+        <div class="qseal"><span class="seal seal-sm seal-2x2" aria-hidden="true"><i>敬</i><i>宗</i><i>收</i><i>族</i></span></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 02 字辈派语 ================= -->
+<section class="sec alt" id="zibei">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <span class="eyebrow">贰 · 字辈派语</span>
+      <h2>一行字辈，串联起同宗同源的世代</h2>
+      <p class="lead">字辈又称派语、班行，是宗族为同一世代族人共用的排行字。它嵌于名中，让人一望便知辈分高低、亲疏远近——即便散居各地，凭一句字辈即可相认。</p>
+      <div class="grain-line"></div>
+    </header>
+    <div class="zb-layout">
+      <div class="zb-board reveal">
+        <div class="zb-grid" id="zbGrid" role="group" aria-label="字辈派语，点击查看对应世代"></div>
+        <div class="zb-foot">
+          <span>点击任一字辈，查看对应世代与在谱族人。</span>
+          <span>旧派二十字，自燕贻堂旧谱第十一世（并祖后十二世）「赓」字起；1989 六修、2015 三堂统一新派另列，启行世次以自家谱本为准。</span>
+        </div>
+      </div>
+      <aside class="zb-info reveal d1" id="zbInfo">
+        <span class="zi-label">字 辈 释 读</span>
+        <div id="zbTitle">点选字辈</div>
+        <p id="zbDesc">旧派二十字为一首五言诗，寄寓赓飏逢圣、鸿德启瑞、忠恕仁智、遵训厚躬之意。点击左侧任一字辈，可查看该世代在谱族人。</p>
+        <div class="zb-chips" id="zbChips"></div>
+        <p style="font-size:12.5px;line-height:1.9;color:rgba(233,226,208,.72);margin:0 0 8px">一九八九六修续派：钦建广明道，修身勉励方，天佐安昌乐，香盈燕贻堂。<br>二〇一五三堂统一新派（启行世次以谱本为准）：崇真勤学瀚，尚善常举廉，先恩蕴祥兆，高品修励传。</p><div class="zi-deco">赓飏逢圣 · 鸿德启瑞</div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 03 郡望堂号 ================= -->
+<section class="sec" id="juntang">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <span class="eyebrow">叁 · 郡望堂号</span>
+      <h2>一个堂号，就是一段迁徙与奋斗史</h2>
+      <p class="lead">郡望标明家族的发祥地，堂号承载先祖的德行与期望，二者共同构成族人寻根认祖的坐标。</p>
+      <div class="grain-line"></div>
+    </header>
+    <div class="jt-grid">
+      <article class="jt-card reveal">
+        <div class="jt-ico">郡</div>
+        <h3>郡 望</h3>
+        <p>朱氏通例以沛国为总堂，汉唐又有吴郡、丹阳、河南等望。古单燕贻堂一系谱牒未见自标郡望，仅自述源于邾国（小邾国）「去邑为朱」；其发祥地为单县城北防城寺东朱集村（今成武县白浮图镇朱集村）。</p>
+        <div class="jt-tags"><span>沛国 · 通例</span><span>小邾国源流</span><span>单县古单</span></div>
+      </article>
+      <article class="jt-card reveal d1">
+        <div class="jt-ico">堂</div>
+        <h3>堂 号</h3>
+        <p>本支谱牒正写为「燕贻堂」，亦作「燕诒堂」，取《诗经》「诒厥孙谋，以燕翼子」，寓意为子孙谋、庇荫后嗣；因居单县城西南城角与南关，俗称「南关朱氏」。「燕怡堂」为谐音异写，非谱牒正名。</p>
+        <div class="jt-tags"><span>燕贻堂</span><span>燕诒堂</span><span>南关朱氏</span></div>
+      </article>
+      <article class="jt-card reveal d2">
+        <div class="jt-ico">联</div>
+        <h3>堂 联</h3>
+        <p>燕贻堂未见公开著录的专门堂联，此处不袭用他支习见堂联；谨以堂号所本的《诗经》集句「诒厥孙谋／以燕翼子」为额，待谱本核补。</p>
+        <div class="jt-tags"><span>诒厥孙谋</span><span>以燕翼子</span><span>待谱本核补</span></div>
+      </article>
+    </div>
+    <div class="couplet reveal d1" aria-label="堂额集句：诒厥孙谋，以燕翼子">
+      <div class="cp red">诒厥孙谋</div>
+      <div class="cp-mid"><i></i><span>燕 贻 堂 · 诗 经 集 句</span><i></i></div>
+      <div class="cp">以燕翼子</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 04 族训家规 ================= -->
+<section class="sec alt alt-b" id="jiaxun">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <span class="eyebrow">肆 · 族训家规</span>
+      <h2>传家之本，在于德行</h2>
+      <p class="lead">家训家规是一个家族对后代最朴素的期许，也是代代相传的行为准则。</p>
+      <div class="grain-line"></div>
+    </header>
+    <div class="jx-grid">
+      <article class="jx-card reveal">
+        <span class="seal seal-lg" aria-hidden="true"><i>孝</i></span>
+        <h3>孝 悌</h3>
+        <p>敬长慈幼，和睦宗族，是为立身之本。</p>
+        <em>父母在，不远游；兄弟睦，家不分。</em>
+      </article>
+      <article class="jx-card reveal d1">
+        <span class="seal seal-lg" aria-hidden="true"><i>耕</i></span>
+        <h3>耕 读</h3>
+        <p>勤勉治生，诗书传家，是为发展之基。</p>
+        <em>昼出耘田夜绩麻，灯火窗前课儿书。</em>
+      </article>
+      <article class="jx-card reveal d2">
+        <span class="seal seal-lg" aria-hidden="true"><i>忠</i></span>
+        <h3>忠 信</h3>
+        <p>待人以诚，处事以信，是为处世之则。</p>
+        <em>一言既出，驷马难追；与人交，言而有信。</em>
+      </article>
+      <article class="jx-card reveal d3">
+        <span class="seal seal-lg" aria-hidden="true"><i>俭</i></span>
+        <h3>勤 俭</h3>
+        <p>崇俭戒奢，勤勉自立，是为传家之道。</p>
+        <em>一粥一饭，当思来处不易。</em>
+      </article>
+    </div>
+    <div class="jx-quote reveal">
+      <p>据《古单朱氏文化》所载：朱士廉救助孤寡、捐资助学，朱应麟行善助贫，朱稽仗义直言称「骢马御史」，朱世勤拒降殉国——孝悌、耕读、忠信、勤俭，皆见诸本支先贤行谊。</p>
+      <cite>—— 据《古单朱氏族谱》《古单朱氏文化》辑本支家风</cite>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 05 族谱世系（交互应用） ================= -->
+<section class="sec shixi" id="shixi">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <span class="eyebrow">伍 · 族谱世系</span>
+      <h2>电子家谱 · 世系可交互</h2>
+      <p class="lead">世系图、吊线图、世系表三种体例；点击名讳查看行传，可检索、缩放、续修，并支持 GEDCOM 5.5.1 互通与谱书打印。</p>
+      <div class="grain-line"></div>
+    </header>
+
+    <div class="stat-row reveal" id="statRow"></div>
+
+    <div class="workspace reveal">
+      <div class="ws-top">
+        <div class="ws-group">
+          <div class="seg" role="tablist" aria-label="视图切换">
+            <button data-view="tree" class="on" role="tab">世系图</button>
+            <button data-view="hanging" role="tab">吊线图</button>
+            <button data-view="table" role="tab">世系表</button>
+          </div>
+        </div>
+        <div class="ws-group grow">
+          <div class="search-box">
+            <svg class="s-ico" viewBox="0 0 16 16" fill="none" stroke="#4c4438" stroke-width="1.5"><circle cx="7" cy="7" r="4.6"/><path d="M10.6 10.6L14 14" stroke-linecap="round"/></svg>
+            <input type="search" id="searchInput" placeholder="检索名讳 / 字号 / 居地" autocomplete="off" aria-label="检索族人">
+            <div class="search-drop" id="searchDrop"></div>
+          </div>
+          <select id="depthSel" class="sel-lite" aria-label="显示代数" title="显示代数">
+            <option value="3">显示 三 世</option>
+            <option value="4">显示 四 世</option>
+            <option value="5">显示 五 世</option>
+            <option value="99" selected>显示 全谱</option>
+          </select>
+          <button class="icon-btn" id="zoomOut" title="缩小" aria-label="缩小">−</button>
+          <button class="icon-btn" id="zoomIn" title="放大" aria-label="放大">＋</button>
+          <button class="icon-btn" id="zoomFit" title="全览" aria-label="全览" style="font-size:13px">全</button>
+        </div>
+        <div class="ws-group">
+          <button class="btn sm" id="btnAdd">＋ 新增成员</button>
+          <button class="btn sm ghost" id="btnKin">称谓推演</button>
+          <div class="menu-wrap">
+            <button class="btn sm ghost" id="menuBtn" aria-haspopup="true" aria-expanded="false">导出 / 更多 ▾</button>
+            <div class="menu" id="menuPanel" role="menu">
+              <button data-act="png">导出世系图 PNG<span>图片</span></button>
+              <button data-act="gedcom">导出 GEDCOM 5.5.1<span>.ged</span></button>
+              <button data-act="json">备份数据 JSON<span>.json</span></button>
+              <hr>
+              <button data-act="import-json">导入 JSON 备份<span>覆盖</span></button>
+              <button data-act="import-ged">导入 GEDCOM 文件<span>.ged</span></button>
+              <hr>
+              <button data-act="print">打印谱书（A4）<span>含封面行传</span></button>
+              <button data-act="reset" class="danger">恢复示例数据<span>重置</span></button>
+            </div>
+            <input type="file" id="fileInput" accept=".json,.ged,application/json" hidden>
+          </div>
+        </div>
+      </div>
+
+      <div class="root-bar" id="rootBar">
+        <span>当前以 <b id="rootName">—</b> 为一世祖，仅展示本支世系。</span>
+        <button class="btn xs ghost" id="btnRootAll">查看全谱</button>
+      </div>
+
+      <div class="canvas" id="canvas">
+        <svg id="treeSvg" role="img" aria-label="族谱世系图"></svg>
+        <div class="table-wrap" id="tableWrap"></div>
+      </div>
+
+      <div class="legend" id="legend">
+        <i><span class="lg-seal">赓</span>字辈用字</i>
+        <i><span class="lg-card"></span>在谱男丁</i>
+        <i><span class="lg-sp"></span>配偶（配）</i>
+        <i><span class="lg-dead"></span>已故</i>
+        <i><span class="lg-bead"></span>垂珠 · 承嗣</i>
+        <i class="lg-tip">滚轮缩放 · 拖拽平移 · 点击人物查看行传</i>
+      </div>
+    </div>
+    <p style="font-family:var(--sans);font-size:12.5px;color:var(--muted);letter-spacing:.06em;margin:14px 2px 0;line-height:1.9">
+      说明：本页以《古单朱氏族谱》《古单朱氏文化》等公开资料可考的人物与世次为骨架。标「世代占位」的卡片只是世代坐标、并非生人；同代并列人物仅表示同辈，父子衔接待谱本核补，不臆造血脉与生卒葬。你的增删改与续修内容只保存在本机浏览器（localStorage），不上传服务器。
+    </p>
+  </div>
+</section>
+
+<!-- ================= 06 家族影像 ================= -->
+<section class="sec alt" id="yingxiang">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <span class="eyebrow">陆 · 家族影像</span>
+      <h2>光影定格岁月，影像珍藏记忆</h2>
+      <p class="lead">祖宅、合影、旧谱、故里、宗祠、修谱笔谈——以下为水墨意象插画，用以示意家族影像栏目，可替换为真实老照片。</p>
+      <div class="grain-line"></div>
+    </header>
+    <div class="yx-grid">
+      <figure class="yx-item reveal" style="margin:0">
+        <div class="yx-pic">
+          <svg viewBox="0 0 320 210" aria-label="祖宅老院">
+            <rect width="320" height="210" fill="#e9dfc8"/>
+            <circle cx="250" cy="46" r="20" fill="#b6463a" opacity=".22"/>
+            <path d="M0 150 C50 120 86 132 120 142 C160 118 200 128 236 140 C270 120 300 130 320 138 L320 210 L0 210 Z" fill="#c9bb9c" opacity=".55"/>
+            <path d="M52 128 L160 84 L268 128 L252 128 L252 136 L68 136 L68 128 Z" fill="#4b4337"/>
+            <path d="M60 128 L160 88 L260 128" fill="none" stroke="#e9dfc8" stroke-width="1.2" opacity=".45"/>
+            <rect x="84" y="136" width="152" height="50" fill="#dccdae" stroke="#4b4337" stroke-width="1.4"/>
+            <rect x="146" y="152" width="28" height="34" fill="#3f382e"/>
+            <rect x="102" y="150" width="24" height="18" fill="#3f382e" opacity=".82"/>
+            <rect x="194" y="150" width="24" height="18" fill="#3f382e" opacity=".82"/>
+            <line x1="114" y1="150" x2="114" y2="168" stroke="#dccdae" stroke-width="1.2"/>
+            <line x1="206" y1="150" x2="206" y2="168" stroke="#dccdae" stroke-width="1.2"/>
+            <path d="M160 152 L160 186" stroke="#dccdae" stroke-width=".8" opacity=".35"/>
+            <path d="M236 92 C246 76 232 66 244 52 C252 42 246 34 250 26" fill="none" stroke="#8a7f6b" stroke-width="2" opacity=".45" stroke-linecap="round"/>
+            <line x1="30" y1="186" x2="290" y2="186" stroke="#4b4337" stroke-width="1.2" opacity=".6"/>
+            <path d="M268 186 L268 158 M258 168 C258 156 268 150 268 150 C268 150 278 156 278 168" fill="none" stroke="#4b4337" stroke-width="1.4" opacity=".65"/>
+            <circle cx="268" cy="150" r="12" fill="#5d6a52" opacity=".55"/>
+          </svg>
+        </div>
+        <figcaption class="yx-cap"><b>朱家楼院</b><span>单县 · 明清意象</span></figcaption>
+      </figure>
+
+      <figure class="yx-item reveal d1" style="margin:0">
+        <div class="yx-pic">
+          <svg viewBox="0 0 320 210" aria-label="家族合影">
+            <rect width="320" height="210" fill="#e4d8be"/>
+            <rect x="14" y="12" width="292" height="186" fill="none" stroke="#8a7a5c" stroke-width="1" opacity=".5"/>
+            <g fill="#4c4335">
+              <circle cx="106" cy="74" r="15"/><path d="M76 118 C76 98 88 92 106 92 C124 92 136 98 136 118 L136 132 L76 132 Z"/>
+              <circle cx="160" cy="66" r="16"/><path d="M128 116 C128 94 142 86 160 86 C178 86 192 94 192 116 L192 132 L128 132 Z"/>
+              <circle cx="214" cy="74" r="15"/><path d="M184 118 C184 98 196 92 214 92 C232 92 244 98 244 118 L244 132 L184 132 Z"/>
+            </g>
+            <g fill="#6b5f4c" opacity=".9">
+              <circle cx="82" cy="126" r="12"/><path d="M58 164 C58 148 68 142 82 142 C96 142 106 148 106 164 L106 176 L58 176 Z"/>
+              <circle cx="122" cy="122" r="12"/><path d="M98 160 C98 144 108 138 122 138 C136 138 146 144 146 160 L146 176 L98 176 Z"/>
+              <circle cx="162" cy="120" r="12"/><path d="M138 158 C138 142 148 136 162 136 C176 136 186 142 186 158 L186 176 L138 176 Z"/>
+              <circle cx="202" cy="122" r="12"/><path d="M178 160 C178 144 188 138 202 138 C216 138 226 144 226 160 L226 176 L178 176 Z"/>
+              <circle cx="242" cy="128" r="11"/><path d="M220 164 C220 150 230 145 242 145 C254 145 264 150 264 164 L264 176 L220 176 Z"/>
+            </g>
+            <path d="M28 176 L292 176" stroke="#4c4335" stroke-width="1.2" opacity=".55"/>
+            <rect x="268" y="24" width="20" height="20" rx="2" fill="#9e2f27" opacity=".85"/>
+          </svg>
+        </div>
+        <figcaption class="yx-cap"><b>家族合影</b><span>意象 · 可替换老照片</span></figcaption>
+      </figure>
+
+      <figure class="yx-item reveal d2" style="margin:0">
+        <div class="yx-pic">
+          <svg viewBox="0 0 320 210" aria-label="族谱古籍">
+            <rect width="320" height="210" fill="#e9e0c9"/>
+            <g stroke="#4c4335" stroke-width="1.3">
+              <rect x="66" y="146" width="188" height="26" fill="#cfc0a0"/>
+              <rect x="58" y="120" width="198" height="26" fill="#d8c9a9"/>
+              <rect x="70" y="94" width="180" height="26" fill="#cfc0a0"/>
+              <rect x="62" y="68" width="196" height="26" fill="#e0d2b3"/>
+            </g>
+            <g stroke="#4c4335" stroke-width="1" opacity=".65">
+              <path d="M62 76 L74 76 M62 84 L74 84 M70 102 L82 102 M70 110 L82 110 M58 128 L70 128 M58 136 L70 136 M66 154 L78 154 M66 162 L78 162"/>
+            </g>
+            <rect x="196" y="72" width="44" height="18" fill="#f3ecd9" stroke="#4c4335" stroke-width=".8"/>
+            <text x="218" y="85.5" text-anchor="middle" font-family="KaiTi,STKaiti,serif" font-size="11" fill="#3a332a" letter-spacing="1">古單朱氏</text>
+            <path d="M84 172 L236 172" stroke="#8a7a5c" stroke-width="1" stroke-dasharray="3 4" opacity=".7"/>
+            <path d="M92 94 L92 68 L128 68 L128 94" fill="none" stroke="#e9e0c9" stroke-width="1.2"/>
+          </svg>
+        </div>
+        <figcaption class="yx-cap"><b>族谱古籍</b><span>《古单朱氏族谱》意象</span></figcaption>
+      </figure>
+
+      <figure class="yx-item reveal" style="margin:0">
+        <div class="yx-pic">
+          <svg viewBox="0 0 320 210" aria-label="故里山水">
+            <rect width="320" height="210" fill="#e6dcc4"/>
+            <circle cx="238" cy="52" r="24" fill="#b6463a" opacity=".26"/>
+            <path d="M0 128 C36 96 60 78 86 92 C104 102 118 86 140 70 C160 56 178 84 198 96 C220 110 244 88 266 94 C288 100 306 116 320 122 L320 210 L0 210 Z" fill="#b9aa8b" opacity=".55"/>
+            <path d="M0 150 C50 132 90 144 130 152 C176 162 220 136 264 142 C288 146 306 152 320 156 L320 210 L0 210 Z" fill="#8f8268" opacity=".55"/>
+            <path d="M0 172 C70 160 120 176 180 172 C240 168 286 176 320 170 L320 210 L0 210 Z" fill="#e9dfc8"/>
+            <path d="M0 186 C80 174 150 190 210 184 C258 178 292 186 320 182" fill="none" stroke="#8a7a5c" stroke-width="1.2" opacity=".7"/>
+            <path d="M136 176 C150 166 160 172 172 164 C180 158 190 164 184 172" fill="none" stroke="#4c4335" stroke-width="1.3" opacity=".8"/>
+            <path d="M40 166 C48 150 56 150 64 166 M46 166 L58 166" stroke="#4c4335" stroke-width="1.2" opacity=".65" fill="none"/>
+            <path d="M84 112 C96 100 112 102 124 112" fill="none" stroke="#f4eee0" stroke-width="2" opacity=".55" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <figcaption class="yx-cap"><b>故里山水</b><span>单县 · 鲁西南意象</span></figcaption>
+      </figure>
+
+      <figure class="yx-item reveal d1" style="margin:0">
+        <div class="yx-pic">
+          <svg viewBox="0 0 320 210" aria-label="宗祠建筑">
+            <rect width="320" height="210" fill="#e9dfc8"/>
+            <rect x="0" y="176" width="320" height="34" fill="#d6c7a8"/>
+            <path d="M40 86 L160 46 L280 86 L264 86 L264 92 L56 92 L56 86 Z" fill="#463e33"/>
+            <path d="M36 86 C44 76 52 78 60 84 M284 86 C276 76 268 78 260 84" fill="none" stroke="#463e33" stroke-width="3"/>
+            <rect x="62" y="92" width="196" height="12" fill="#5b5140"/>
+            <rect x="78" y="104" width="164" height="58" fill="#e2d4b5" stroke="#463e33" stroke-width="1.2"/>
+            <g fill="#6b5a41">
+              <rect x="84" y="104" width="7" height="70"/><rect x="128" y="104" width="7" height="70"/>
+              <rect x="185" y="104" width="7" height="70"/><rect x="229" y="104" width="7" height="70"/>
+            </g>
+            <rect x="141" y="112" width="38" height="42" fill="#463e33"/>
+            <rect x="130" y="110" width="60" height="16" fill="#f1e7cf" stroke="#463e33" stroke-width=".8"/>
+            <text x="160" y="122" text-anchor="middle" font-family="KaiTi,STKaiti,serif" font-size="11" fill="#3a332a" letter-spacing="2">燕貽堂</text>
+            <rect x="104" y="148" width="30" height="14" fill="#463e33" opacity=".7"/>
+            <rect x="186" y="148" width="30" height="14" fill="#463e33" opacity=".7"/>
+            <line x1="60" y1="168" x2="260" y2="168" stroke="#463e33" stroke-width="1.4"/>
+            <line x1="48" y1="176" x2="272" y2="176" stroke="#463e33" stroke-width="1"/>
+          </svg>
+        </div>
+        <figcaption class="yx-cap"><b>燕贻堂 · 意象</b><span>单县南关朱氏</span></figcaption>
+      </figure>
+
+      <figure class="yx-item reveal d2" style="margin:0">
+        <div class="yx-pic">
+          <svg viewBox="0 0 320 210" aria-label="修谱笔谈">
+            <rect width="320" height="210" fill="#e2d7bd"/>
+            <rect x="0" y="150" width="320" height="60" fill="#b6a482" opacity=".7"/>
+            <path d="M70 124 L150 100 L230 124 L230 156 L150 166 L70 156 Z" fill="#f4eddb" stroke="#4c4335" stroke-width="1.2"/>
+            <path d="M150 100 L150 166" stroke="#4c4335" stroke-width="1"/>
+            <g stroke="#8a7a5c" stroke-width="1" opacity=".7">
+              <path d="M84 120 L138 104 M84 130 L138 118 M84 140 L138 132 M84 150 L126 144"/>
+              <path d="M160 126 L214 136 M160 136 L214 146 M160 146 L200 154"/>
+            </g>
+            <path d="M236 92 L298 40 L304 46 L242 98 Z" fill="#4c4335"/>
+            <path d="M236 92 L242 98 L230 106 Z" fill="#2f2a22"/>
+            <path d="M258 156 C258 146 280 146 280 156 C280 166 258 166 258 156 Z" fill="#3f382e"/>
+            <path d="M250 156 C250 143 288 143 288 156" fill="none" stroke="#f4eddb" stroke-width="1" opacity=".7"/>
+            <circle cx="292" cy="150" r="9" fill="#f4eddb" stroke="#4c4335" stroke-width="1"/>
+            <rect x="286" y="132" width="12" height="8" fill="#7a6a4c" opacity=".6"/>
+            <rect x="36" y="40" width="22" height="22" rx="2" fill="#9e2f27" opacity=".85"/>
+          </svg>
+        </div>
+        <figcaption class="yx-cap"><b>修谱笔谈</b><span>2015 七修 · 意象</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 07 开源参考 ================= -->
+<section class="sec" id="opensource">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <span class="eyebrow">柒 · 开源参考</span>
+      <h2>站在开源族谱项目的肩上</h2>
+      <p class="lead">动工之前，先梳理了主流开源族谱软件与前端可视化库的数据模型与做法，取其所长，落到中式宗谱的场景里。</p>
+      <div class="grain-line"></div>
+    </header>
+    <div class="os-table-wrap reveal">
+      <table class="oss">
+        <thead>
+          <tr><th>项目</th><th>技术栈 / 许可</th><th>核心做法</th><th>本网站借鉴</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>GEDCOM 5.5.1</b><span>FamilySearch · 开放标准</span></td>
+            <td>纯文本 · 业界通用</td>
+            <td>INDI 个体 + FAM 家庭；个体与家庭之间用 FAMS / FAMC 双向引用，缺一不可。</td>
+            <td>本网站的导入导出互通格式；导出时严格保证个体与家庭双向关联。</td>
+          </tr>
+          <tr>
+            <td><b>webtrees</b><span>fisharebest · GPL-3.0</span></td>
+            <td>PHP 8 + MySQL</td>
+            <td>以 GEDCOM 原生存储，多人协作与细粒度隐私；世系图 / 后代图 / 扇形图按人取子图，代数作为参数。</td>
+            <td>「以某人为始祖取子图」的展示思路；世系图按代数截取、按需展开。</td>
+          </tr>
+          <tr>
+            <td><b>Gramps / Gramps Web</b><span>gramps-project · GPL-2.0</span></td>
+            <td>Python · Web 端 Lit + REST</td>
+            <td>Person / Family / Event / Place / Source / Citation 等九类对象；每条事实可挂出处与可信度。</td>
+            <td>人物档案中「字、号、生卒、葬地、居地」与「出处」分列；行传与来源分离。</td>
+          </tr>
+          <tr>
+            <td><b>GeneWeb</b><span>geneweb · GPL-2.0</span></td>
+            <td>OCaml</td>
+            <td>扁平数组 + 预计算索引支撑千万级数据；强项是共同祖先与血亲关联计算。</td>
+            <td>「称谓推演」用最近共同先祖与上下行链路推演两人称谓。</td>
+          </tr>
+          <tr>
+            <td><b>family-chart</b><span>donatso · MIT</span></td>
+            <td>D3 + TypeScript</td>
+            <td>卡片式节点，rels 中 parents / spouses / children 双向冗余，支持多配偶并排。</td>
+            <td>卡片节点 + 配偶并排 + 关系双向存储的数据结构。</td>
+          </tr>
+          <tr>
+            <td><b>d3-pedigree-tree</b><span>HouptLab · MIT</span></td>
+            <td>D3 布局插件</td>
+            <td>迭代爬山算法反复重排节点，减少长边与交叉；支持多父与同胞分组。</td>
+            <td>复杂血统难以一次排好——本网站以「房支」为单位按子树宽度递归排布，并保留按支查看。</td>
+          </tr>
+          <tr>
+            <td><b>佳兴族谱</b><span>igpenj-dotcom · 开源</span></td>
+            <td>原生 JS + SQLite</td>
+            <td>成环检测、父母先于子女、同名同年查重；多配偶（前妻 / 继室）状态；操作日志与回收站；导出 GEDCOM。</td>
+            <td>保存前的数据校验（成环、生卒、同名同年提醒）与多配偶并排显示。</td>
+          </tr>
+          <tr>
+            <td><b>pure-genealogy</b><span>开源 · MIT</span></td>
+            <td>Next.js + Supabase</td>
+            <td>水墨东方视觉、世代标尺与代际渐变、字辈频率统计、祖先 / 后代双向高亮。</td>
+            <td>宣纸、朱砂、墨绿的视觉语言；字辈与世代联动高亮。</td>
+          </tr>
+          <tr>
+            <td><b>王氏族谱 family_tree</b><span>wangzhaobo168 · 开源</span></td>
+            <td>零依赖静态单页</td>
+            <td>JSON 自描述格式；导入时校验始祖唯一、无循环引用、字段合法。</td>
+            <td>本网站同样零依赖、单文件可运行；导入数据先校验再保存。</td>
+          </tr>
+          <tr>
+            <td><b>谱里 Puli / Found</b><span>开源</span></td>
+            <td>全栈 / Cloudflare</td>
+            <td>默认私密、匿名成果图；以 110 年为在世判定；证据强度可视化。</td>
+            <td>数据只存本机浏览器；示例数据明确标注「考据示例 / 待核」。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="os-bottom">
+      <div class="os-card reveal">
+        <h3>轻量数据模型 · 兼容 GEDCOM</h3>
+        <p>参照 GEDCOM 的「个体 + 家庭」核心与 Gramps 的「事实可溯来源」思路，本网站用一份精简的 JSON 描述每个人：</p>
+        <ul>
+          <li>血缘关系存 <code>father / mother</code>，婚姻关系存 <code>spouses[]</code>（有序，可多配偶）。</li>
+          <li>世代与字辈由父子链自动推导；本谱旧派自并祖后第十二世「赓」字起，按谱定起始世次匹配姓名第二字。</li>
+          <li><code>birth / death / burial / residence / role / bio / source / tags</code> 构成行传与出处。</li>
+          <li>导出 GEDCOM 时自动组装 FAM 家庭与 FAMS / FAMC 双向链接。</li>
+          <li>导入 JSON 或 GEDCOM 时先做结构校验，再重建世代。</li>
+        </ul>
+      </div>
+      <div class="os-card reveal d1" style="padding:0;overflow:hidden;background:#282218;border-color:#1c1810">
+        <pre class="os-code" aria-label="人物数据示例">{
+  <span class="k">"id"</span>: <span class="n">2</span>, <span class="k">"name"</span>: <span class="s">"朱礼"</span>, <span class="k">"sex"</span>: <span class="s">"M"</span>,
+  <span class="k">"zi"</span>: <span class="s">""</span>, <span class="k">"birth"</span>: <span class="s">"约明永乐年间"</span>, <span class="k">"death"</span>: <span class="s">""</span>,
+  <span class="k">"father"</span>: <span class="n">1</span>, <span class="k">"mother"</span>: <span class="n">null</span>,
+  <span class="k">"spouses"</span>: [],
+  <span class="c">// 以下由系统推导 / 展示时计算</span>
+  <span class="k">"gen"</span>: <span class="n">2</span>, <span class="k">"zibei"</span>: <span class="s">""</span>,
+  <span class="k">"burial"</span>: <span class="s">"单县城北防城寺东朱集村"</span>,
+  <span class="k">"tags"</span>: [<span class="s">"燕贻堂一世祖"</span>],
+  <span class="k">"bio"</span>: <span class="s">"彦皋五子，明代转本御史，随父归居单县防城……"</span>,
+  <span class="k">"source"</span>: <span class="s">"《古单朱氏文化》；民国燕贻堂铅印本《古单朱氏族谱》"</span>
+}</pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 页脚 ================= -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="#top">
+          <span class="seal seal-sm seal-2x2" aria-hidden="true"><i>古</i><i>单</i><i>朱</i><i>氏</i></span>
+          <span class="brand-t">古单朱氏<small>燕贻堂 · 考据示例本</small></span>
+        </a>
+        <p class="footer-note">谱以载道，敬宗收族。本网站依《古单朱氏族谱》《古单朱氏文化》等公开谱牒整理，为考据示例；缺代与父子衔接待谱本核补，所有增删改仅保存在本机浏览器，不上传服务器。</p>
+      </div>
+      <div>
+        <h4>本 谱</h4>
+        <ul>
+          <li><a href="#yuanliu">姓氏源流</a></li>
+          <li><a href="#zibei">字辈派语</a></li>
+          <li><a href="#juntang">郡望堂号</a></li>
+          <li><a href="#jiaxun">族训家规</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>修 谱 工 具</h4>
+        <ul>
+          <li><button data-footer-act="print">打印谱书（A4）</button></li>
+          <li><button data-footer-act="gedcom">导出 GEDCOM 5.5.1</button></li>
+          <li><button data-footer-act="json">备份全部数据 JSON</button></li>
+          <li><a href="#opensource">开源项目参考</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bot">
+      <span>© 2026 古单朱氏 · 燕贻堂 · 考据示例本 · 据公开谱牒整理</span>
+      <span>参考：GEDCOM 5.5.1 · webtrees · Gramps · GeneWeb · family-chart</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= 人物抽屉 ================= -->
+<div class="mask" id="drawerMask"></div>
+<aside class="drawer" id="drawer" aria-label="人物档案" aria-hidden="true">
+  <div class="dw-top">
+    <span>人 物 行 传</span>
+    <button class="dw-close" id="drawerClose" aria-label="关闭">✕</button>
+  </div>
+  <div class="dw-body" id="drawerBody"></div>
+</aside>
+
+<!-- ================= 通用弹窗 ================= -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal-mask" id="modalMask"></div>
+  <div class="modal-box" role="dialog" aria-modal="true">
+    <div class="modal-head">
+      <h3 id="modalTitle">—</h3>
+      <button class="dw-close" id="modalClose" aria-label="关闭">✕</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+    <div class="modal-foot" id="modalFoot"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<div id="printRoot"></div>
+
+<script>
+/* 错误观测：脚本异常时在页首显示，便于排查（正常时不出现） */
+window.addEventListener('error', function (e) {
+  try {
+    var el = document.getElementById('errBar');
+    if (!el) { el = document.createElement('pre'); el.id = 'errBar'; el.style.cssText = 'position:fixed;left:0;right:0;top:0;z-index:99999;margin:0;padding:10px 14px;background:#7a1f1a;color:#fff;font:12px/1.6 monospace;white-space:pre-wrap;max-height:40vh;overflow:auto'; document.body.appendChild(el); }
+    el.textContent += (e.message || 'Error') + ' @ ' + String(e.filename || '').split('/').pop() + ':' + e.lineno + ':' + e.colno + '\n';
+  } catch (x) { }
+});
+</script>
+
+<script>
+/* =========================================================
+ * 朱氏宗谱 · 示例数据（虚构，仅用于展示功能）
+ * 结构参照 GEDCOM「个体 INDI + 家庭 FAM」与 Gramps 的「出处」思想
+ * ========================================================= */
+const DEMO_DATA = {
+  meta: {
+    surname: '朱',
+    title: '古单朱氏族谱',
+    tang: '燕贻堂',
+    edition: '考据示例本 · 卷之一',
+    updated: '2026-12-29',
+    zibeiStart: 12,
+    zibeiEnd: 31,
+    zibei: '赓飏逢圣世鸿德启瑞昆忠恕仁智勇遵训厚吾躬'.split(''),
+    zibeiPoem: '赓飏逢圣世，鸿德启瑞昆。忠恕仁智勇，遵训厚吾躬。',
+    zibeiAdd1989: '一九八九六修续派：钦建广明道，修身勉励方，天佐安昌乐，香盈燕贻堂。',
+    zibeiAdd2015: '二〇一五统一新派：崇真勤学瀚，尚善常举廉，先恩蕴祥兆，高品修励传。',
+    zhixiu: '二〇一五年 · 第七次续修（据公开谱牒整理）'
+  },
+  persons: [
+    { id: 1, name: '朱彦皋', sex: 'M', zi: '', hao: '', birth: '', death: '', father: null, mother: null, spouses: [], role: '明初洪洞迁单', residence: '山东单县 → 江苏睢宁', burial: '睢宁（据并祖资料）', tags: ['并祖一世', '洪洞迁单'], bio: '明初自山西洪洞迁山东单县，后转迁江苏睢宁；2014—2015 年三堂并祖归源，被尊为燕贻堂、忠孝堂、光裕堂共同一世祖。彦皋五子，朱礼行末。', source: '《古单朱氏族谱》《古单朱氏文化》等公开谱牒资料' },
+    { id: 2, name: '朱礼', sex: 'M', zi: '', hao: '', birth: '约明永乐年间', death: '', father: 1, mother: null, spouses: [], role: '明代转本御史', residence: '单县城北防城寺东朱集村', burial: '朱集村（今成武县白浮图镇朱集村）', tags: ['燕贻堂一世祖', '发祥地·朱集村'], bio: '彦皋第五子，随父归居单县防城，为古单燕贻堂立谱一世祖；谱载明代转本御史，卒葬单县城北防城寺东朱集村，族内以此地为发祥地。并祖后称二世祖。清康熙六十年（1721）于单县城东北常集建始祖礼爷祠堂。', source: '《古单朱氏族谱》《古单朱氏文化》等公开谱牒资料' },
+    { id: 3, name: '三世待考', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 2, mother: null, spouses: [], role: '', residence: '山东单县', burial: '', tags: ['世代占位'], bio: '此卡片仅为第三世世代坐标占位，非真实人物；用于承接《古单朱氏族谱》世次，同代并列人物之父子衔接待谱本核补。', source: '世代占位 · 非谱载人物' },
+    { id: 4, name: '四世待考', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 3, mother: null, spouses: [], role: '', residence: '山东单县', burial: '', tags: ['世代占位'], bio: '此卡片仅为第四世世代坐标占位，非真实人物；用于承接《古单朱氏族谱》世次，同代并列人物之父子衔接待谱本核补。', source: '世代占位 · 非谱载人物' },
+    { id: 21, name: '朱昂', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 3, mother: null, spouses: [], role: '徵仕郎', residence: '单县城邑', burial: '待考', tags: ['朱家楼院创建者'], bio: '燕贻堂旧谱三世，定居单县城邑，创建朱家楼院（朱家大院）；朱家大院后自十世朱沛起接力扩建，2011 年遗存楼院改建为单县民俗博物馆。生卒及父子衔接待谱本核补。', source: '《古单朱氏族谱》《古单朱氏文化》等公开谱牒资料' },
+    { id: 5, name: '五世待考', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 4, mother: null, spouses: [], role: '', residence: '山东单县', burial: '', tags: ['世代占位'], bio: '此卡片仅为第五世世代坐标占位，非真实人物；用于承接《古单朱氏族谱》世次，同代并列人物之父子衔接待谱本核补。', source: '世代占位 · 非谱载人物' },
+    { id: 6, name: '六世待考', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 5, mother: null, spouses: [], role: '', residence: '山东单县', burial: '', tags: ['世代占位'], bio: '此卡片仅为第六世世代坐标占位，非真实人物；用于承接《古单朱氏族谱》世次，同代并列人物之父子衔接待谱本核补。', source: '世代占位 · 非谱载人物' },
+    { id: 7, name: '七世待考', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 6, mother: null, spouses: [], role: '', residence: '山东单县', burial: '', tags: ['世代占位'], bio: '此卡片仅为第七世世代坐标占位，非真实人物；用于承接《古单朱氏族谱》世次，同代并列人物之父子衔接待谱本核补。', source: '世代占位 · 非谱载人物' },
+    { id: 22, name: '朱正俗', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 6, mother: null, spouses: [], role: '创修族谱首倡', residence: '单县杨楼镇朱寨村北', burial: '', tags: ['创修族谱'], bio: '燕贻堂旧谱六世。清顺治甲午（1654）以朱家大院六世祖身份首倡创修《古单朱氏族谱》，七世士廉、应麟、士贞及八世朱呈等参与，顺治三年进士张元镇与卢锡晋撰原序；并定十一世起二十字行辈。', source: '清顺治甲午《古单朱氏族谱》原序；《古单朱氏文化》' },
+    { id: 8, name: '八世待考', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 7, mother: null, spouses: [], role: '', residence: '山东单县', burial: '', tags: ['世代占位'], bio: '此卡片仅为第八世世代坐标占位，非真实人物；用于承接《古单朱氏族谱》世次，同代并列人物之父子衔接待谱本核补。', source: '世代占位 · 非谱载人物' },
+    { id: 23, name: '朱士廉', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 7, mother: null, spouses: [], role: '邑乘乡贤', residence: '单县', burial: '', tags: ['乡贤', '创修参与'], bio: '燕贻堂旧谱七世，参与顺治甲午创修族谱；族谱与《单县志》载其救助孤寡、捐资助学，为邑乘乡贤。', source: '《古单朱氏族谱》《古单朱氏文化》等公开谱牒资料' },
+    { id: 24, name: '朱应麟', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 7, mother: null, spouses: [], role: '行善助贫', residence: '单县', burial: '', tags: ['创修参与'], bio: '燕贻堂旧谱七世，参与顺治甲午创修族谱；行善事、助贫穷，见《古单朱氏文化》。', source: '《古单朱氏族谱》《古单朱氏文化》等公开谱牒资料' },
+    { id: 25, name: '朱士贞', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 7, mother: null, spouses: [], role: '', residence: '单县', burial: '', tags: ['创修参与'], bio: '燕贻堂旧谱七世，顺治甲午创修《古单朱氏族谱》参与者之一。', source: '《古单朱氏族谱》《古单朱氏文化》等公开谱牒资料' },
+    { id: 9, name: '九世待考', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 8, mother: null, spouses: [], role: '', residence: '山东单县', burial: '', tags: ['世代占位'], bio: '此卡片仅为第九世世代坐标占位，非真实人物；用于承接《古单朱氏族谱》世次，同代并列人物之父子衔接待谱本核补。', source: '世代占位 · 非谱载人物' },
+    { id: 26, name: '朱呈', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 8, mother: null, spouses: [], role: '奉政大夫', residence: '单县', burial: '', tags: ['奉政大夫'], bio: '燕贻堂旧谱八世，奉政大夫；国家级重点保护文物单县百狮坊（张家牌坊）主人翁为其四女，所颁圣旨颂扬朱氏至孝婆母、扶幼成才之家风。', source: '《古单朱氏族谱》《古单朱氏文化》等公开谱牒资料' },
+    { id: 27, name: '朱稽', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 8, mother: null, spouses: [], role: '骢马御史', residence: '单县', burial: '', tags: ['铁脖子朱稽'], bio: '燕贻堂先贤，以敢于仗义直言著称，人称「骢马御史」铁脖子朱稽。具体世次与父子衔接待谱本核补。', source: '《古单朱氏族谱》《古单朱氏文化》等公开谱牒资料' },
+    { id: 10, name: '十世待考', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 9, mother: null, spouses: [], role: '', residence: '山东单县', burial: '', tags: ['世代占位'], bio: '此卡片仅为第十世世代坐标占位，非真实人物；用于承接《古单朱氏族谱》世次，同代并列人物之父子衔接待谱本核补。', source: '世代占位 · 非谱载人物' },
+    { id: 11, name: '十一世待考', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 10, mother: null, spouses: [], role: '', residence: '山东单县', burial: '', tags: ['世代占位'], bio: '此卡片仅为第十一世世代坐标占位，非真实人物；用于承接《古单朱氏族谱》世次，同代并列人物之父子衔接待谱本核补。', source: '世代占位 · 非谱载人物' },
+    { id: 28, name: '朱沛', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 10, mother: null, spouses: [], role: '扩建朱家楼院', residence: '单县', burial: '', tags: ['朱家楼院扩建'], bio: '燕贻堂旧谱十世，自其起接续改扩建朱家楼院，历近四百年、十代接力，鼎盛时占地约百亩、房舍二百余间。', source: '《古单朱氏族谱》《古单朱氏文化》等公开谱牒资料' },
+    { id: 12, name: '十二世待考', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 11, mother: null, spouses: [], role: '', residence: '山东单县', burial: '', tags: ['世代占位'], bio: '此卡片仅为第十二世世代坐标占位，非真实人物；用于承接《古单朱氏族谱》世次，同代并列人物之父子衔接待谱本核补。', source: '世代占位 · 非谱载人物' },
+    { id: 13, name: '十三世待考', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 12, mother: null, spouses: [], role: '', residence: '山东单县', burial: '', tags: ['世代占位'], bio: '此卡片仅为第十三世世代坐标占位，非真实人物；用于承接《古单朱氏族谱》世次，同代并列人物之父子衔接待谱本核补。', source: '世代占位 · 非谱载人物' },
+    { id: 14, name: '十四世待考', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 13, mother: null, spouses: [], role: '', residence: '山东单县', burial: '', tags: ['世代占位'], bio: '此卡片仅为第十四世世代坐标占位，非真实人物；用于承接《古单朱氏族谱》世次，同代并列人物之父子衔接待谱本核补。', source: '世代占位 · 非谱载人物' },
+    { id: 15, name: '十五世待考', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 14, mother: null, spouses: [], role: '', residence: '山东单县', burial: '', tags: ['世代占位'], bio: '此卡片仅为第十五世世代坐标占位，非真实人物；用于承接《古单朱氏族谱》世次，同代并列人物之父子衔接待谱本核补。', source: '世代占位 · 非谱载人物' },
+    { id: 16, name: '十六世待考', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 15, mother: null, spouses: [], role: '', residence: '山东单县', burial: '', tags: ['世代占位'], bio: '此卡片仅为第十六世世代坐标占位，非真实人物；用于承接《古单朱氏族谱》世次，同代并列人物之父子衔接待谱本核补。', source: '世代占位 · 非谱载人物' },
+    { id: 29, name: '朱世勤', sex: 'M', zi: '俭堂', hao: '', birth: '1904', death: '1942', father: 15, mother: null, spouses: [], role: '抗日将领 · 追晋陆军中将', residence: '单县杨楼镇朱菜园村', burial: '单县杨楼镇姜李庄村东南（纪念碑、墓）', tags: ['世字辈', '抗日民族英雄'], bio: '字俭堂，单县杨楼镇朱菜园村人，国民革命军暂编第三十师师长、山东省第十一区行政督察专员兼保安司令。1938 年带伤参加台儿庄会战，1939 年郜鼎集拒降，1942 年 5 月 4 日在单县潘庄战斗中壮烈殉国，年三十九；国民政府追晋陆军中将，新中国成立后追认为民族英雄。按「世」字辈列并祖后十六世。', source: '中国军网《朱世勤：绿林将军血染疆场，黄河汉子以身殉国》；《古单朱氏文化》' },
+    { id: 17, name: '十七世待考', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 16, mother: null, spouses: [], role: '', residence: '山东单县', burial: '', tags: ['世代占位'], bio: '此卡片仅为第十七世世代坐标占位，非真实人物；用于承接《古单朱氏族谱》世次，同代并列人物之父子衔接待谱本核补。', source: '世代占位 · 非谱载人物' },
+    { id: 30, name: '朱鸿济', sex: 'M', zi: '筱舫', hao: '', birth: '', death: '', father: 16, mother: null, spouses: [], role: '首届辛羊区抗日民主政府区长', residence: '单县', burial: '', tags: ['鸿字辈', '革命烈士'], bio: '又作朱鸿济（朱筱舫），首届辛羊区抗日民主政府区长、革命烈士，见《中共湖西党史人物》及《古单朱氏文化》。', source: '《古单朱氏族谱》《古单朱氏文化》等公开谱牒资料' },
+    { id: 31, name: '朱鸿铎', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 16, mother: null, spouses: [], role: '开明绅士', residence: '单县', burial: '', tags: ['鸿字辈'], bio: '燕贻堂近世开明绅士，见《古单朱氏文化》所载本支代表人物。', source: '《古单朱氏族谱》《古单朱氏文化》等公开谱牒资料' },
+    { id: 18, name: '十八世待考', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 17, mother: null, spouses: [], role: '', residence: '山东单县', burial: '', tags: ['世代占位'], bio: '此卡片仅为第十八世世代坐标占位，非真实人物；用于承接《古单朱氏族谱》世次，同代并列人物之父子衔接待谱本核补。', source: '世代占位 · 非谱载人物' },
+    { id: 32, name: '朱德展', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 17, mother: null, spouses: [], role: '五修族谱叙事撰者', residence: '单县', burial: '', tags: ['德字辈', '五修叙事'], bio: '燕贻堂十七世，撰《五修族谱叙事》，明言对「古陶沛上」「单北关之朱」虽知同宗而「不敢扳入」「不敢冒续」，以居防城以后世系确有所考者方编入谱，体现谨严修谱态度。', source: '《古单朱氏族谱》《古单朱氏文化》等公开谱牒资料' },
+    { id: 33, name: '朱德梅', sex: 'F', zi: '朱雪梅 / 法号朱理梅', hao: '', birth: '', death: '', father: 17, mother: null, spouses: [], role: '老君庙及八卦园投资人兼理事长', residence: '单县', burial: '', tags: ['德字辈'], bio: '燕贻堂第十八世（并祖后十八世），现名朱雪梅、法号朱理梅，为单县浮龙湖南岸老君庙及西端八卦园投资人兼理事长。', source: '《古单朱氏族谱》《古单朱氏文化》等公开谱牒资料' },
+    { id: 19, name: '十九世待考', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 18, mother: null, spouses: [], role: '', residence: '山东单县', burial: '', tags: ['世代占位'], bio: '此卡片仅为第十九世世代坐标占位，非真实人物；用于承接《古单朱氏族谱》世次，同代并列人物之父子衔接待谱本核补。', source: '世代占位 · 非谱载人物' },
+    { id: 34, name: '朱启贤', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 18, mother: null, spouses: [], role: '', residence: '单县', burial: '', tags: ['启字辈'], bio: '燕贻堂近世代表，曾三次受毛泽东主席接见；兄朱启英（抗日校长，字育才），弟朱启秀（开国大校、湖北省军区副政委）。', source: '《古单朱氏族谱》《古单朱氏文化》等公开谱牒资料' },
+    { id: 35, name: '朱启英', sex: 'M', zi: '育才', hao: '', birth: '', death: '', father: 18, mother: null, spouses: [], role: '抗日校长', residence: '单县', burial: '', tags: ['启字辈'], bio: '朱启贤之兄，抗日时期任校长，见《古单朱氏文化》。', source: '《古单朱氏族谱》《古单朱氏文化》等公开谱牒资料' },
+    { id: 36, name: '朱启秀', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 18, mother: null, spouses: [], role: '开国大校 · 湖北省军区副政委', residence: '单县', burial: '', tags: ['启字辈'], bio: '朱启贤之弟，开国大校，曾任湖北省军区副政委，见《古单朱氏文化》。', source: '《古单朱氏族谱》《古单朱氏文化》等公开谱牒资料' },
+    { id: 37, name: '朱启江', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 18, mother: null, spouses: [], role: '民国议员', residence: '单县', burial: '', tags: ['启字辈'], bio: '燕贻堂近世爱国为民之民国议员，见《古单朱氏文化》。', source: '《古单朱氏族谱》《古单朱氏文化》等公开谱牒资料' },
+    { id: 20, name: '二十世待考', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 19, mother: null, spouses: [], role: '', residence: '山东单县', burial: '', tags: ['世代占位'], bio: '此卡片仅为第二十世世代坐标占位，非真实人物；用于承接《古单朱氏族谱》世次，同代并列人物之父子衔接待谱本核补。', source: '世代占位 · 非谱载人物' },
+    { id: 38, name: '朱瑞贞', sex: 'M', zi: '', hao: '', birth: '', death: '', father: 19, mother: null, spouses: [], role: '七修族谱主编 · 秘书长', residence: '单县', burial: '', tags: ['瑞字辈', '七修主编'], bio: '古单燕贻堂朱氏第七次续修族谱秘书长、主编，《古单朱氏文化》撰稿人，并主持 2014—2015 年三堂并祖归源文献整理。世次按「瑞」字辈推定，待谱本核定。', source: '《古单朱氏文化》；2015 年《古单朱氏族谱》（族谱网著录）' },
+  ]
+};
+
+</script>
+<script>
+/* =========================================================
+ * 古单朱氏 · 燕贻堂 · 应用逻辑
+ * 零依赖 · 原生 JS · 数据存 localStorage
+ * ========================================================= */
+(function () {
+  'use strict';
+
+  /* ---------------- 基础工具 ---------------- */
+  const $ = (s, r) => (r || document).querySelector(s);
+  const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const clone = o => JSON.parse(JSON.stringify(o));
+  const f = n => Math.round(n * 10) / 10;
+  const CN = ['零', '一', '二', '三', '四', '五', '六', '七', '八', '九', '十', '十一', '十二', '十三', '十四', '十五', '十六', '十七', '十八', '十九', '二十', '廿一', '廿二', '廿三', '廿四', '廿五', '廿六', '廿七', '廿八', '廿九', '三十', '三十一', '三十二'];
+  const cnGen = n => (n >= 0 && n < CN.length) ? CN[n] : String(n);
+  const LS_KEY = 'gudan-yanyitang-v1';
+  const nowYear = new Date().getFullYear();
+
+  function toast(msg) {
+    const t = $('#toast');
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(toast._t);
+    toast._t = setTimeout(() => t.classList.remove('on'), 2600);
+  }
+  function dateStr() {
+    const d = new Date();
+    return `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}`;
+  }
+  function download(filename, content, mime) {
+    const blob = content instanceof Blob ? content : new Blob([content], { type: mime || 'application/octet-stream' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url; a.download = filename; a.style.display = 'none';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 5000);
+  }
+  function mulberry32(a) {
+    return function () {
+      a |= 0; a = a + 0x6D2B79F5 | 0;
+      let t = Math.imul(a ^ a >>> 15, 1 | a);
+      t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+      return ((t ^ t >>> 14) >>> 0) / 4294967296;
+    };
+  }
+
+  /* ---------------- 状态 ---------------- */
+  const state = {
+    meta: null,
+    persons: [],
+    byId: new Map(),
+    view: 'tree',        // tree | hanging | table
+    rootId: null,        // 只看此支
+    depth: 99,
+    selectedId: null,
+    layout: null,
+    t: { s: 1, x: 0, y: 0 },
+    drag: null,
+    moved: false,
+    suppressClick: false
+  };
+  const svgEl = $('#treeSvg');
+  const tableWrap = $('#tableWrap');
+  const canvasEl = $('#canvas');
+  const drawer = $('#drawer');
+  const drawerMask = $('#drawerMask');
+  const drawerBody = $('#drawerBody');
+
+  /* ---------------- 数据层 ---------------- */
+  function loadData() {
+    let raw = null;
+    try { const s = localStorage.getItem(LS_KEY); if (s) raw = JSON.parse(s); } catch (e) { raw = null; }
+    if (raw && Array.isArray(raw.persons) && raw.persons.length) {
+      state.meta = Object.assign(clone(DEMO_DATA.meta), raw.meta || {});
+      state.persons = raw.persons;
+    } else {
+      state.meta = clone(DEMO_DATA.meta);
+      state.persons = clone(DEMO_DATA.persons);
+    }
+    reindex();
+  }
+  function save() {
+    try {
+      localStorage.setItem(LS_KEY, JSON.stringify({ meta: state.meta, persons: state.persons }));
+      return true;
+    } catch (e) {
+      toast('保存失败：浏览器存储被禁用或空间不足');
+      return false;
+    }
+  }
+  function reindex() {
+    state.persons.forEach(p => { p.id = Number(p.id); });
+    state.byId = new Map(state.persons.map(p => [p.id, p]));
+    state.persons.forEach(p => {
+      p.spouses = Array.isArray(p.spouses) ? p.spouses.map(Number).filter(id => state.byId.has(id) && id !== p.id) : [];
+      p.tags = Array.isArray(p.tags) ? p.tags : [];
+      if (p.father === 0) p.father = null;
+      if (p.mother === 0) p.mother = null;
+      if (p.father != null) p.father = Number(p.father);
+      if (p.mother != null) p.mother = Number(p.mother);
+      if (p.father != null && !state.byId.has(p.father)) p.father = null;
+      if (p.mother != null && !state.byId.has(p.mother)) p.mother = null;
+    });
+    // 配偶关系对称化
+    state.persons.forEach(p => {
+      p.spouses.forEach(sid => {
+        const s = state.byId.get(sid);
+        if (s && !s.spouses.includes(p.id)) s.spouses.push(p.id);
+      });
+    });
+    computeGens();
+  }
+  const byId = id => state.byId.get(Number(id));
+  function byBirth(a, b) {
+    const x = a.birth || '9999', y = b.birth || '9999';
+    return x === y ? a.id - b.id : (x < y ? -1 : 1);
+  }
+  function childrenOf(id) {
+    return state.persons.filter(p => p.father === id || (p.mother === id && !p.father)).sort(byBirth);
+  }
+  function computeGens() {
+    const ps = state.persons, map = state.byId;
+    ps.forEach(p => { p.gen = 0; });
+    const queue = [];
+    ps.forEach(p => { if (p.father == null && p.mother == null) { p.gen = 1; queue.push(p); } });
+    let guard = 0;
+    while (queue.length && guard++ < 200000) {
+      const p = queue.shift();
+      for (const c of ps) {
+        if (c === p) continue;
+        const fromP = (c.father === p.id) || (c.mother === p.id && c.father == null);
+        if (fromP) {
+          const g = p.gen + 1;
+          if (c.gen !== g) { c.gen = g; queue.push(c); }
+        }
+      }
+    }
+    // 无父母的配偶：随其配偶世代
+    for (const p of ps) {
+      if (p.father == null && p.mother == null) {
+        const sp = p.spouses.map(id => map.get(id)).find(s => s && (s.father != null || s.mother != null));
+        if (sp && sp.gen) p.gen = sp.gen;
+      }
+    }
+    for (const p of ps) {
+      if (!p.gen) {
+        const sp = p.spouses.map(id => map.get(id)).find(s => s && s.gen);
+        p.gen = sp ? sp.gen : 1;
+      }
+    }
+    // 字辈：按谱定起始世次（燕贻堂旧派自并祖后十二世「赓」起，二十字至并祖后卅一世「躬」止）
+    const zb = state.meta.zibei || [];
+    const zbStart = Number(state.meta.zibeiStart || 1);
+    const zbEnd = Math.min(zbStart + zb.length - 1, Number(state.meta.zibeiEnd || (zbStart + zb.length - 1)));
+    ps.forEach(p => {
+      p.zibei = (p.name && zb.length && p.gen >= zbStart && p.gen <= zbEnd && p.name[1] === zb[p.gen - zbStart]) ? zb[p.gen - zbStart] : '';
+    });
+  }
+  function yearsText(p) {
+    if (p.birth && p.death) return `${p.birth}–${p.death}`;
+    if (p.birth) return `生于 ${p.birth}`;
+    if (p.death) return `卒 ${p.death}`;
+    return '';
+  }
+  function ageText(p) {
+    if (p.birth && p.death) {
+      const a = Number(p.death) - Number(p.birth) + 1;
+      return (Number.isFinite(a) && a > 0) ? `${a} 岁（虚岁）` : '';
+    }
+    return '';
+  }
+  function defaultRootId() {
+    const roots = state.persons.filter(p => p.father == null && p.mother == null && p.sex === 'M' && p.gen === 1);
+    if (roots.length) { roots.sort((a, b) => a.id - b.id); return roots[0].id; }
+    const any = state.persons.slice().sort((a, b) => (a.gen || 1) - (b.gen || 1) || a.id - b.id)[0];
+    return any ? any.id : null;
+  }
+  function isBlood(p) { return !!(p.father != null || p.mother != null || !(p.spouses && p.spouses.length)); }
+  function isDescendant(candId, ancestorId) {
+    if (candId == null || ancestorId == null) return false;
+    const seen = new Set(); const stack = [Number(candId)];
+    while (stack.length) {
+      const id = stack.pop();
+      if (id === Number(ancestorId)) return true;
+      if (seen.has(id)) continue;
+      seen.add(id);
+      const p = byId(id); if (!p) continue;
+      if (p.father != null) stack.push(p.father);
+      if (p.mother != null) stack.push(p.mother);
+    }
+    return false;
+  }
+
+  /* =========================================================
+   * 树状图布局与渲染
+   * ========================================================= */
+  const CFG = {
+    card: { maleW: 114, maleH: 62, spouseW: 88, spouseH: 62, gap: 14, spGap: 10, sibGap: 26, levelGap: 66, levelH: 128, axisW: 58, padX: 34, padTop: 34, padBottom: 40 },
+    hanging: { maleW: 46, maleH: 104, spouseW: 17, spouseH: 104, gap: 5, spGap: 5, sibGap: 28, levelGap: 66, levelH: 170, axisW: 58, padX: 34, padTop: 30, padBottom: 34 }
+  };
+
+  function buildUnit(id, level, maxDepth) {
+    const p = byId(id); if (!p) return null;
+    const spouses = (p.spouses || []).map(byId).filter(Boolean);
+    const unit = { p, spouses, kids: [], level };
+    if (level + 1 <= maxDepth) {
+      unit.kids = childrenOf(p.id).filter(c => c.sex === 'M').map(c => buildUnit(c.id, level + 1, maxDepth)).filter(Boolean);
+    }
+    return unit;
+  }
+  function measure(u, cfg) {
+    u.ownW = cfg.maleW + u.spouses.reduce((a, s, i) => a + (i === 0 ? cfg.gap : cfg.spGap) + cfg.spouseW, 0);
+    let kw = 0;
+    u.kids.forEach((k, i) => { kw += measure(k, cfg) + (i ? cfg.sibGap : 0); });
+    u.kidsW = kw;
+    u.w = Math.max(u.ownW, kw);
+    return u.w;
+  }
+  function place(u, left, y, cfg) {
+    u.x = left + u.w / 2; u.y = y; u.ownLeft = u.x - u.ownW / 2;
+    if (u.kids.length) {
+      let cx = u.x - u.kidsW / 2;
+      u.kids.forEach(k => { place(k, cx, y + cfg.levelH, cfg); cx += k.w + cfg.sibGap; });
+    }
+  }
+  function anchorX(u, cfg, mode) {
+    if (mode === 'hanging') return u.ownLeft + cfg.maleW / 2;
+    return u.ownLeft + cfg.maleW / 2 + (u.spouses.length ? cfg.gap / 2 : 0);
+  }
+
+  function drawUnit(u, cfg, mode, out, pos) {
+    const p = u.p, x = u.ownLeft, y = u.y;
+    const dead = !!p.death;
+    if (mode === 'card') {
+      let s = '';
+      if (u.spouses.length) {
+        const lx = x + cfg.maleW;
+        const rx = x + cfg.maleW + cfg.gap + (u.spouses.length - 1) * (cfg.spouseW + cfg.spGap);
+        s += `<path class="tline" d="M${f(lx)} ${f(y + cfg.maleH / 2)} H${f(rx)}"/>`;
+        s += `<circle cx="${f(lx + cfg.gap / 2)}" cy="${f(y + cfg.maleH / 2)}" r="2.3" fill="#9e2f27"/>`;
+      }
+      s += `<g class="tcardg" data-id="${p.id}">`;
+      s += `<rect class="tcard hit${p.id === state.selectedId ? ' sel' : ''}" x="${f(x)}" y="${f(y)}" width="${cfg.maleW}" height="${cfg.maleH}" rx="3"/>`;
+      let nameX = x + 12;
+      if (p.zibei) {
+        s += `<rect x="${f(x + 9)}" y="${f(y + 10)}" width="19" height="19" rx="2.5" fill="#9e2f27"/>`;
+        s += `<text class="tseal-t" x="${f(x + 18.5)}" y="${f(y + 23.6)}" text-anchor="middle">${esc(p.zibei)}</text>`;
+        nameX = x + 34;
+      }
+      s += `<text class="tname" x="${f(nameX)}" y="${f(y + 25)}">${esc(p.name)}</text>`;
+      const line2 = [p.zi ? '字' + p.zi : '', yearsText(p)].filter(Boolean).join(' · ');
+      s += `<text class="tsub" x="${f(x + 10)}" y="${f(y + 46)}">${esc(line2 || (p.role || ''))}</text>`;
+      if (dead) s += `<circle class="tdead" cx="${f(x + cfg.maleW - 10)}" cy="${f(y + cfg.maleH - 11)}" r="3"/>`;
+      s += `</g>`;
+      u.spouses.forEach((sp, i) => {
+        const sx = x + cfg.maleW + cfg.gap + i * (cfg.spouseW + cfg.spGap);
+        s += `<g class="tcardg" data-id="${sp.id}">`;
+        s += `<rect class="tcard spouse${sp.id === state.selectedId ? ' sel' : ''}" x="${f(sx)}" y="${f(y)}" width="${cfg.spouseW}" height="${cfg.spouseH}" rx="3"/>`;
+        s += `<text class="tpeil" x="${f(sx + 8)}" y="${f(y + 16)}">配</text>`;
+        s += `<text class="tname s" x="${f(sx + 8)}" y="${f(y + 36)}">${esc(sp.name)}</text>`;
+        s += `<text class="tsub" x="${f(sx + 8)}" y="${f(y + 52)}">${esc(yearsText(sp))}</text>`;
+        if (sp.death) s += `<circle class="tdead" cx="${f(sx + cfg.spouseW - 9)}" cy="${f(y + cfg.spouseH - 10)}" r="2.6"/>`;
+        s += `</g>`;
+      });
+      out.push(s);
+      pos[p.id] = { x, y, w: cfg.maleW, h: cfg.maleH, cx: x + cfg.maleW / 2, cy: y + cfg.maleH / 2 };
+      u.spouses.forEach((sp, i) => {
+        const sx = x + cfg.maleW + cfg.gap + i * (cfg.spouseW + cfg.spGap);
+        pos[sp.id] = { x: sx, y, w: cfg.spouseW, h: cfg.spouseH, cx: sx + cfg.spouseW / 2, cy: y + cfg.spouseH / 2 };
+      });
+    } else {
+      // 吊线图：竖排名讳 + 配偶小字
+      let s = '';
+      if (p.id === state.selectedId) s += `<rect x="${f(x - 5)}" y="${f(y - 4)}" width="${cfg.maleW + 10}" height="${cfg.maleH + 6}" rx="3" fill="rgba(158,47,39,.08)" stroke="#9e2f27" stroke-width="1.4"/>`;
+      s += `<g class="tcardg" data-id="${p.id}">`;
+      const chars = Array.from(p.name);
+      chars.forEach((ch, i) => {
+        s += `<text class="tname v" x="${f(x + cfg.maleW / 2)}" y="${f(y + 22 + i * 25)}" text-anchor="middle">${esc(ch)}</text>`;
+      });
+      s += `<text class="tsub v" x="${f(x + cfg.maleW / 2)}" y="${f(y + 22 + chars.length * 25 - 6)}" text-anchor="middle">${esc(yearsText(p).replace('生于 ', ''))}</text>`;
+      if (p.zibei) s += `<circle cx="${f(x + cfg.maleW - 4)}" cy="${f(y + 6)}" r="2.4" fill="#9e2f27"/>`;
+      s += `</g>`;
+      u.spouses.forEach((sp, i) => {
+        const sx = x + cfg.maleW + cfg.gap + i * (cfg.spouseW + cfg.spGap);
+        const txt = Array.from('配' + sp.name);
+        s += `<g class="tcardg" data-id="${sp.id}">`;
+        txt.forEach((ch, j) => {
+          s += `<text x="${f(sx + cfg.spouseW / 2)}" y="${f(y + 17 + j * 14)}" text-anchor="middle" font-family="KaiTi,STKaiti,serif" font-size="11" fill="#867b67" style="cursor:pointer">${esc(ch)}</text>`;
+        });
+        s += `</g>`;
+      });
+      out.push(s);
+      pos[p.id] = { x, y, w: cfg.maleW, h: cfg.maleH, cx: x + cfg.maleW / 2, cy: y + cfg.maleH / 2 };
+      u.spouses.forEach((sp, i) => {
+        const sx = x + cfg.maleW + cfg.gap + i * (cfg.spouseW + cfg.spGap);
+        pos[sp.id] = { x: sx, y, w: cfg.spouseW, h: cfg.maleH, cx: sx + cfg.spouseW / 2, cy: y + cfg.maleH / 2 };
+      });
+    }
+  }
+
+  function renderTree() {
+    const mode = state.view === 'hanging' ? 'hanging' : 'card';
+    const cfg = CFG[mode];
+    const rootId = state.rootId || defaultRootId();
+    const rootP = byId(rootId);
+    if (!rootP) { svgEl.innerHTML = ''; state.layout = null; return; }
+    const rootUnit = buildUnit(rootId, 0, state.depth);
+    if (!rootUnit) { svgEl.innerHTML = ''; state.layout = null; return; }
+    measure(rootUnit, cfg);
+    place(rootUnit, cfg.axisW + cfg.padX, cfg.padTop, cfg);
+
+    let maxLevel = 0;
+    const pos = {};
+    const body = [];
+    (function walk(u) {
+      if (u.level > maxLevel) maxLevel = u.level;
+      if (u.kids.length) {
+        const ax = anchorX(u, cfg, mode);
+        const sy = u.y + cfg.maleH;
+        const busY = sy + cfg.levelGap * 0.52;
+        const xs = u.kids.map(k => k.x);
+        const minX = Math.min(ax, ...xs), maxX = Math.max(ax, ...xs);
+        body.push(`<path class="tline" d="M${f(ax)} ${f(sy)} V${f(busY)}"/>`);
+        if (maxX - minX > 0.5) body.push(`<path class="tline" d="M${f(minX)} ${f(busY)} H${f(maxX)}"/>`);
+        u.kids.forEach(k => {
+          body.push(`<path class="tline" d="M${f(k.x)} ${f(busY)} V${f(k.y)}"/>`);
+          body.push(`<circle class="tbead${mode === 'hanging' ? '' : ' solid'}" cx="${f(k.x)}" cy="${f(busY)}" r="${mode === 'hanging' ? 3.4 : 2.4}"/>`);
+        });
+      }
+      drawUnit(u, cfg, mode, body, pos);
+      u.kids.forEach(walk);
+    })(rootUnit);
+
+    // 左侧世代标尺
+    const gen0 = rootP.gen || 1;
+    const axis = [];
+    for (let l = 0; l <= maxLevel; l++) {
+      const y = cfg.padTop + l * cfg.levelH + cfg.maleH / 2;
+      axis.push(`<text class="tgen" x="${f(cfg.axisW / 2)}" y="${f(y + 4.5)}" text-anchor="middle">${cnGen(gen0 + l)}世</text>`);
+    }
+
+    const W = cfg.axisW + cfg.padX * 2 + rootUnit.w;
+    const H = cfg.padTop + maxLevel * cfg.levelH + cfg.maleH + cfg.padBottom;
+    const inner = axis.join('') + body.join('');
+    state.layout = { W, H, mode, rootId, gen0, pos, svgInner: inner, maxLevel, rootCx: rootUnit.x };
+    svgEl.innerHTML = `<g id="vp">${inner}</g>`;
+    applyTransform();
+  }
+
+  function applyTransform() {
+    const g = svgEl.querySelector('#vp');
+    if (!g) return;
+    g.setAttribute('transform', `translate(${state.t.x.toFixed(2)} ${state.t.y.toFixed(2)}) scale(${state.t.s.toFixed(4)})`);
+  }
+  function viewSize() {
+    return { w: canvasEl.clientWidth || 900, h: canvasEl.clientHeight || 600 };
+  }
+  function fitView(all) {
+    const L = state.layout; if (!L) return;
+    const { w, h } = viewSize();
+    let s = Math.min((w - 24) / L.W, (h - 18) / L.H);
+    s = Math.max(0.3, Math.min(1.12, s));
+    if (!all && s < 0.66) {
+      // 全谱过宽时：保持可读比例，聚焦始祖，其余可拖拽 / 缩放查看
+      s = 0.66;
+      const rest = h - L.H * s;
+      state.t = { s, x: w / 2 - L.rootCx * s, y: rest > 16 ? rest / 2 : 8 };
+    } else {
+      state.t = { s, x: (w - L.W * s) / 2, y: (h - L.H * s) / 2 };
+    }
+    applyTransform();
+  }
+  function zoomAt(px, py, factor) {
+    const { s, x, y } = state.t;
+    const ns = Math.max(0.25, Math.min(2.8, s * factor));
+    if (Math.abs(ns - s) < 0.0005) return;
+    const wx = (px - x) / s, wy = (py - y) / s;
+    state.t = { s: ns, x: px - wx * ns, y: py - wy * ns };
+    applyTransform();
+  }
+
+  /* =========================================================
+   * 世系表（欧式行传表）
+   * ========================================================= */
+  function tableRowHTML(p, depth) {
+    const kids = childrenOf(p.id);
+    const spouses = (p.spouses || []).map(byId).filter(Boolean);
+    const l1 = [];
+    l1.push(`<span class="gt-name${p.sex === 'F' ? ' f' : ''}">${esc(p.name)}</span>`);
+    if (p.zi) l1.push(`<span class="gt-zi">字${esc(p.zi)}</span>`);
+    if (p.hao) l1.push(`<span class="gt-zi">号${esc(p.hao)}</span>`);
+    if (yearsText(p)) l1.push(`<span class="gt-years">${esc(yearsText(p))}</span>`);
+    if (p.death) l1.push(`<span class="gt-tag gray">已故</span>`);
+    (p.tags || []).forEach(t => l1.push(`<span class="gt-tag">${esc(t)}</span>`));
+    const l2 = [];
+    if (p.father != null && byId(p.father)) l2.push(`<span><b>父</b>${esc(byId(p.father).name)}</span>`);
+    if (p.mother != null && byId(p.mother)) l2.push(`<span><b>母</b>${esc(byId(p.mother).name)}</span>`);
+    if (spouses.length) l2.push(`<span><b>配</b>${spouses.map(s => esc(s.name)).join('、')}</span>`);
+    if (kids.length) {
+      const sons = kids.filter(k => k.sex === 'M').map(k => esc(k.name)).join('、');
+      const daus = kids.filter(k => k.sex === 'F').map(k => esc(k.name)).join('、');
+      l2.push(`<span><b>子</b>${sons || '—'}</span>`);
+      if (daus) l2.push(`<span><b>女</b>${daus}</span>`);
+    }
+    return `<div class="gt-row${p.id === state.selectedId ? ' sel' : ''}" data-id="${p.id}" style="padding-left:${8 + depth * 18}px">
+      <div class="gt-gen"><span>${cnGen(p.gen || 1)}世</span></div>
+      <div class="gt-main">
+        <div class="gt-line1">${l1.join('')}</div>
+        ${l2.length ? `<div class="gt-line2">${l2.join('')}</div>` : ''}
+        ${p.bio ? `<p class="gt-bio">${esc(p.bio)}</p>` : ''}
+      </div>
+    </div>`;
+  }
+  function renderTable() {
+    const rootId = state.rootId || defaultRootId();
+    if (!byId(rootId)) { tableWrap.innerHTML = ''; return; }
+    const rows = [];
+    (function walk(id, depth) {
+      const p = byId(id); if (!p) return;
+      rows.push(tableRowHTML(p, depth));
+      childrenOf(id).forEach(c => walk(c.id, depth + 1));
+    })(rootId, 0);
+    tableWrap.innerHTML = rows.join('');
+    state.layout = null;
+  }
+
+  /* =========================================================
+   * 视图切换 & 统计
+   * ========================================================= */
+  function renderStats() {
+    const ps = state.persons;
+    const gens = ps.reduce((m, p) => Math.max(m, p.gen || 1), 1);
+    const dead = ps.filter(p => p.death).length;
+    const male = ps.filter(p => p.sex === 'M').length;
+    const female = ps.length - male;
+    const zb = (state.meta.zibei || []).length;
+    const items = [
+      [ps.length, '人', '入谱人数'],
+      [gens, '世', '已录世代'],
+      [dead, '人', '已故先人'],
+      [male, '人', '男丁'],
+      [female, '人', '女性 · 配偶'],
+      [zb, '字', '字辈用字']
+    ];
+    $('#statRow').innerHTML = items.map(it => `<div class="stat"><b>${it[0]}<i>${it[1]}</i></b><span>${it[2]}</span></div>`).join('');
+    const hp = $('#hsPersons'), hg = $('#hsGens');
+    if (hp) hp.innerHTML = ps.length + '<small>人</small>';
+    if (hg) hg.innerHTML = gens + '<small>世</small>';
+  }
+  function renderRootBar() {
+    const bar = $('#rootBar');
+    const def = defaultRootId();
+    if (state.rootId && state.rootId !== def && byId(state.rootId)) {
+      $('#rootName').textContent = byId(state.rootId).name;
+      bar.classList.add('on');
+    } else {
+      bar.classList.remove('on');
+    }
+  }
+  function renderView(fit) {
+    if (state.view === 'table') {
+      svgEl.style.display = 'none';
+      tableWrap.classList.add('on');
+      renderTable();
+    } else {
+      tableWrap.classList.remove('on');
+      svgEl.style.display = '';
+      renderTree();
+      if (fit) fitView();
+    }
+  }
+  function setView(v) {
+    state.view = v;
+    $$('.seg button').forEach(b => b.classList.toggle('on', b.dataset.view === v));
+    renderView(true);
+  }
+  function renderAll(fit) {
+    renderStats();
+    renderRootBar();
+    renderView(fit !== false);
+  }
+
+  /* =========================================================
+   * 人物抽屉
+   * ========================================================= */
+  function chipHTML(id, suffix) {
+    const p = byId(id); if (!p) return '';
+    return `<button type="button" class="chip" data-goto="${p.id}">${esc(p.name)}${suffix || ''}</button>`;
+  }
+  function renderProfile(p) {
+    const father = p.father != null ? byId(p.father) : null;
+    const mother = p.mother != null ? byId(p.mother) : null;
+    const spouses = (p.spouses || []).map(byId).filter(Boolean);
+    const kids = childrenOf(p.id);
+    const zibei = p.zibei || '';
+    const gen = p.gen || 1;
+    let h = '';
+    h += `<div class="pf-head">
+      <span class="seal seal-lg${zibei ? '' : ' muted'}" aria-hidden="true">${esc(zibei || '氏')}</span>
+      <div>
+        <h3 class="pf-name">${esc(p.name)}</h3>
+        <div class="pf-alias">${[p.zi ? '字 ' + esc(p.zi) : '', p.hao ? '号 ' + esc(p.hao) : ''].filter(Boolean).join('　') || '&nbsp;'}</div>
+        <div class="pf-tags">
+          <span class="gray">${p.sex === 'M' ? '男' : '女'}</span>
+          ${p.death ? '<span class="gray">已故</span>' : ''}
+          ${(p.tags || []).map(t => `<span>${esc(t)}</span>`).join('')}
+        </div>
+      </div>
+    </div>`;
+    const grid = [
+      ['世 代', `第${cnGen(gen)}世${zibei ? ` · ${esc(zibei)}字辈` : ''}`],
+      ['生 卒', yearsText(p) || '未详'],
+      ['享 年', ageText(p) || (p.birth && !p.death ? '存世' : '—')],
+      ['居 地', p.residence || '—'],
+      ['葬 地', p.burial || '—'],
+      [p.sex === 'M' ? '职业 / 功名' : '备 注', p.role || '—']
+    ];
+    h += `<div class="pf-grid">${grid.map(g => `<div><dt>${g[0]}</dt><dd>${esc(g[1])}</dd></div>`).join('')}</div>`;
+    h += `<div class="pf-sec"><h4>亲 属</h4><div class="pf-rel">`;
+    h += `<div class="pf-rel-row"><span class="rl">父</span>${father ? chipHTML(father.id) : '<span class="chip none">未详</span>'}</div>`;
+    h += `<div class="pf-rel-row"><span class="rl">母</span>${mother ? chipHTML(mother.id) : '<span class="chip none">未详</span>'}</div>`;
+    h += `<div class="pf-rel-row"><span class="rl">配偶</span>${spouses.length ? spouses.map(s => chipHTML(s.id, s.death ? '<em>已故</em>' : '')).join('') : '<span class="chip none">未详</span>'}</div>`;
+    h += `<div class="pf-rel-row"><span class="rl">子女</span>${kids.length ? kids.map(k => chipHTML(k.id, k.sex === 'F' ? '<em>女</em>' : '')).join('') : '<span class="chip none">—</span>'}</div>`;
+    h += `</div></div>`;
+    h += `<div class="pf-sec"><h4>生 平 行 传</h4><p class="pf-bio">${p.bio ? esc(p.bio) : '<span style="color:var(--muted)">行传待补，可点击「编辑档案」续修。</span>'}</p>${p.source ? `<p class="pf-src">出处：${esc(p.source)}</p>` : ''}</div>`;
+    h += `<div class="pf-actions">
+      <button type="button" class="btn sm ghost" data-pf="root">以此人为一世祖</button>
+      <button type="button" class="btn sm ghost" data-pf="child">添加子女</button>
+      <button type="button" class="btn sm" data-pf="edit">编辑档案</button>
+    </div>`;
+    drawerBody.innerHTML = h;
+    drawerBody.scrollTop = 0;
+  }
+  function openDrawer() {
+    drawer.classList.add('open'); drawerMask.classList.add('on');
+    drawer.setAttribute('aria-hidden', 'false');
+  }
+  function closeDrawer() {
+    drawer.classList.remove('open'); drawerMask.classList.remove('on');
+    drawer.setAttribute('aria-hidden', 'true');
+  }
+  function selectPerson(id, focus) {
+    const p = byId(Number(id)); if (!p) return;
+    state.selectedId = p.id;
+    if (focus) {
+      if (state.view === 'table') setView('tree');
+      let pos = state.layout && state.layout.pos[p.id];
+      if (!pos) {
+        state.rootId = null; state.depth = 99; $('#depthSel').value = '99';
+        renderRootBar(); renderView(true);
+        pos = state.layout && state.layout.pos[p.id];
+      }
+      if (pos) {
+        const { w, h } = viewSize();
+        const s = Math.min(1.25, Math.max(state.t.s, 0.95));
+        state.t = { s, x: w / 2 - pos.cx * s, y: h * 0.42 - pos.cy * s };
+      }
+    }
+    renderView(false);
+    renderProfile(p);
+    openDrawer();
+  }
+
+  /* =========================================================
+   * 弹窗
+   * ========================================================= */
+  const modal = $('#modal'), modalTitle = $('#modalTitle'), modalBody = $('#modalBody'), modalFoot = $('#modalFoot');
+  function openModal(title, bodyHTML, footHTML) {
+    modalTitle.textContent = title;
+    modalBody.innerHTML = bodyHTML || '';
+    modalFoot.innerHTML = footHTML || '';
+    modal.classList.add('on'); modal.setAttribute('aria-hidden', 'false');
+  }
+  function closeModal() {
+    modal.classList.remove('on'); modal.setAttribute('aria-hidden', 'true');
+    modalBody.innerHTML = ''; modalFoot.innerHTML = '';
+    editing = null;
+  }
+
+  /* =========================================================
+   * 编辑 / 新增 · 含数据校验（借鉴佳兴族谱、王氏族谱）
+   * ========================================================= */
+  let editing = null;
+
+  function optionsHTML(list, selected, emptyLabel) {
+    let s = emptyLabel != null ? `<option value="">${esc(emptyLabel)}</option>` : '';
+    list.forEach(p => {
+      s += `<option value="${p.id}"${String(p.id) === String(selected) ? ' selected' : ''}>${esc(p.name)}（${cnGen(p.gen || 1)}世${p.birth ? ' · ' + p.birth : ''}）</option>`;
+    });
+    return s;
+  }
+  function openEdit(id, preset) {
+    const isNew = !id;
+    const p = isNew
+      ? Object.assign({ name: '', sex: 'M', zi: '', hao: '', birth: '', death: '', father: null, mother: null, spouses: [], role: '', residence: '', burial: '', tags: [], bio: '', source: '' }, preset || {})
+      : byId(id);
+    if (!p) return;
+    editing = { id: isNew ? null : p.id, spouses: (p.spouses || []).slice() };
+    const selfId = isNew ? -1 : p.id;
+    const males = state.persons.filter(x => x.sex === 'M' && x.id !== selfId);
+    const females = state.persons.filter(x => x.sex === 'F' && x.id !== selfId);
+    // 排除「自身后代」作为父母选项，防止成环
+    const fatherOpts = males.filter(x => isNew || !isDescendant(x.id, selfId));
+    const motherOpts = females.filter(x => isNew || !isDescendant(x.id, selfId));
+    const body = `
+      <div class="form-grid">
+        <div class="field"><label>姓 名 <b>*</b></label><input id="e-name" type="text" value="${esc(p.name)}" placeholder="如：朱元龙" autocomplete="off"></div>
+        <div class="field"><label>性 别</label><select id="e-sex"><option value="M"${p.sex === 'M' ? ' selected' : ''}>男（入世系图）</option><option value="F"${p.sex === 'F' ? ' selected' : ''}>女</option></select></div>
+        <div class="field"><label>字</label><input id="e-zi" type="text" value="${esc(p.zi || '')}" placeholder="如：云卿" autocomplete="off"></div>
+        <div class="field"><label>号</label><input id="e-hao" type="text" value="${esc(p.hao || '')}" placeholder="选填" autocomplete="off"></div>
+        <div class="field"><label>生 年</label><input id="e-birth" type="text" inputmode="numeric" value="${esc(p.birth || '')}" placeholder="如 1974"></div>
+        <div class="field"><label>卒 年（存世留空）</label><input id="e-death" type="text" inputmode="numeric" value="${esc(p.death || '')}" placeholder="如 2020"></div>
+        <div class="field"><label>父 亲</label><select id="e-father">${optionsHTML(fatherOpts, p.father, '（未详 / 不录）')}</select></div>
+        <div class="field"><label>母 亲</label><select id="e-mother">${optionsHTML(motherOpts, p.mother, '（未详 / 不录）')}</select></div>
+        <div class="field full"><label>配 偶（可多位，按先后添加）</label><div class="sp-edit" id="spEdit"></div></div>
+        <div class="field"><label>居 地</label><input id="e-residence" type="text" value="${esc(p.residence || '')}" placeholder="如：山东单县 · 南关"></div>
+        <div class="field"><label>葬 地</label><input id="e-burial" type="text" value="${esc(p.burial || '')}" placeholder="选填"></div>
+        <div class="field"><label>职业 / 功名</label><input id="e-role" type="text" value="${esc(p.role || '')}" placeholder="如：教师、茶商"></div>
+        <div class="field"><label>标 签（逗号分隔）</label><input id="e-tags" type="text" value="${esc((p.tags || []).join('，'))}" placeholder="如：迁居·杭州，教师"></div>
+        <div class="field full"><label>出 处</label><input id="e-source" type="text" value="${esc(p.source || '')}" placeholder="如：《古单朱氏族谱》卷三 / 族人填报"></div>
+        <div class="field full"><label>生 平 行 传</label><textarea id="e-bio" placeholder="记述讳、字、行第、生平大略……">${esc(p.bio || '')}</textarea></div>
+      </div>
+      <div class="form-msg" id="formMsg"></div>`;
+    const foot = isNew
+      ? `<button type="button" class="btn sm ghost" data-m="cancel">取消</button><button type="button" class="btn sm" data-m="save">入 谱</button>`
+      : `<button type="button" class="btn sm ghost" data-m="delete" style="margin-right:auto;color:var(--red);border-color:rgba(158,47,39,.4)">删除此人</button><button type="button" class="btn sm ghost" data-m="cancel">取消</button><button type="button" class="btn sm" data-m="save">保存修改</button>`;
+    openModal(isNew ? '新 增 成 员 · 添 丁 入 谱' : `编 辑 档 案 · ${p.name}`, body, foot);
+    renderSpouseChips();
+    setTimeout(() => { const el = $('#e-name'); if (el) el.focus(); }, 60);
+  }
+  function renderSpouseChips() {
+    const box = $('#spEdit'); if (!box || !editing) return;
+    const selfId = editing.id;
+    const cur = editing.spouses.map(byId).filter(Boolean);
+    const cand = state.persons.filter(x => x.id !== selfId && !editing.spouses.includes(x.id));
+    box.innerHTML = cur.map(s => `<span class="sp-chip">${esc(s.name)}<button type="button" data-sp="${s.id}" title="移除">×</button></span>`).join('')
+      + `<select id="spAddSel"><option value="">＋ 添加配偶…</option>${cand.map(x => `<option value="${x.id}">${esc(x.name)}（${cnGen(x.gen || 1)}世${x.birth ? ' · ' + x.birth : ''}）</option>`).join('')}</select>`;
+  }
+  function saveEdit() {
+    if (!editing) return;
+    const msg = $('#formMsg');
+    const val = id => { const el = $('#' + id); return el ? el.value.trim() : ''; };
+    const name = val('e-name'), sex = $('#e-sex').value;
+    const zi = val('e-zi'), hao = val('e-hao'), birth = val('e-birth'), death = val('e-death');
+    const role = val('e-role'), residence = val('e-residence'), burial = val('e-burial'), source = val('e-source'), bio = val('e-bio');
+    const tags = val('e-tags').split(/[，,、;；\s]+/).map(s => s.trim()).filter(Boolean).slice(0, 8);
+    const fatherV = $('#e-father').value, motherV = $('#e-mother').value;
+    const fatherId = fatherV ? Number(fatherV) : null, motherId = motherV ? Number(motherV) : null;
+    const id = editing.id;
+
+    if (!name) { msg.textContent = '请填写姓名。'; return; }
+    if (name.length > 6) { msg.textContent = '姓名过长（最多 6 字）。'; return; }
+    const yr = /^\d{3,4}$/;
+    if (birth && !yr.test(birth)) { msg.textContent = '生年请填 3–4 位数字年份，如 1974。'; return; }
+    if (death && !yr.test(death)) { msg.textContent = '卒年请填 3–4 位数字年份，如 2020；存世请留空。'; return; }
+    if (birth && death && Number(death) < Number(birth)) { msg.textContent = '卒年不能早于生年。'; return; }
+    if (birth && Number(birth) > nowYear) { msg.textContent = `生年不能晚于今年（${nowYear}）。`; return; }
+    if (death && Number(death) > nowYear) { msg.textContent = `卒年不能晚于今年（${nowYear}）。`; return; }
+    if (fatherId != null && fatherId === id) { msg.textContent = '不能把自己设为父亲。'; return; }
+    if (motherId != null && motherId === id) { msg.textContent = '不能把自己设为母亲。'; return; }
+    if (id != null && fatherId != null && isDescendant(fatherId, id)) { msg.textContent = '不能把子孙设为父亲，这样会形成循环世系。'; return; }
+    if (id != null && motherId != null && isDescendant(motherId, id)) { msg.textContent = '不能把子孙设为母亲，这样会形成循环世系。'; return; }
+    if (fatherId != null && motherId != null && fatherId === motherId) { msg.textContent = '父亲与母亲不能是同一人。'; return; }
+    const fp = fatherId != null ? byId(fatherId) : null;
+    if (fp && fp.birth && birth) {
+      const gap = Number(birth) - Number(fp.birth);
+      if (gap <= 0) { msg.textContent = `父亲 ${fp.name}（${fp.birth} 年生）应早于子女出生。`; return; }
+      if (gap < 14 && !confirm(`父亲 ${fp.name} 与子女年龄相差仅 ${gap} 岁（不足 14 岁），确认保存？`)) return;
+    }
+    const mp = motherId != null ? byId(motherId) : null;
+    if (mp && mp.birth && birth) {
+      const gap = Number(birth) - Number(mp.birth);
+      if (gap <= 0) { msg.textContent = `母亲 ${mp.name}（${mp.birth} 年生）应早于子女出生。`; return; }
+      if (gap < 13 && !confirm(`母亲 ${mp.name} 与子女年龄相差仅 ${gap} 岁（不足 13 岁），确认保存？`)) return;
+    }
+    const dup = state.persons.find(x => x.id !== id && x.name === name && (x.birth || '') === (birth || ''));
+    if (dup && !confirm(`已存在同名同年者「${dup.name}（${dup.birth || '生年未详'}）」，仍要保存？`)) return;
+
+    let person;
+    if (id != null) person = byId(id);
+    else {
+      person = { id: state.persons.reduce((m, x) => Math.max(m, x.id), 0) + 1 };
+      state.persons.push(person);
+    }
+    const newSpouses = editing.spouses.filter(x => x !== person.id);
+    Object.assign(person, { name, sex, zi, hao, birth, death, father: fatherId, mother: motherId, role, residence, burial, tags, bio, source, spouses: newSpouses });
+    // 配偶关系双向维护
+    state.persons.forEach(x => {
+      if (x.id === person.id) return;
+      const want = newSpouses.includes(x.id), has = (x.spouses || []).includes(person.id);
+      if (want && !has) x.spouses.push(person.id);
+      if (!want && has) x.spouses = x.spouses.filter(i => i !== person.id);
+    });
+    reindex(); save();
+    const wasNew = id == null;
+    closeModal();
+    state.selectedId = person.id;
+    renderAll(true);
+    if (state.view !== 'table') {
+      const pos = state.layout && state.layout.pos[person.id];
+      if (pos) {
+        const { w, h } = viewSize();
+        const s = Math.min(1.25, Math.max(state.t.s, 0.95));
+        state.t = { s, x: w / 2 - pos.cx * s, y: h * 0.42 - pos.cy * s };
+        renderView(false);
+      }
+    }
+    renderProfile(person);
+    openDrawer();
+    const orphan = person.father == null && person.mother == null && (state.rootId || defaultRootId()) !== person.id;
+    toast(wasNew
+      ? (orphan ? `已添丁入谱：${person.name} · 未录父母，可点「以此人为一世祖」查看其支系` : `已添丁入谱：${person.name}`)
+      : '档案已保存');
+  }
+  function deletePerson(id) {
+    const p = byId(id); if (!p) return;
+    const kids = childrenOf(id);
+    if (kids.length) {
+      alert(`「${p.name}」名下有 ${kids.length} 位子女，请先修改子女的父母，或先删除其子女，再删除此人。`);
+      return;
+    }
+    if (!confirm(`确认删除「${p.name}」？此操作会同时解除其配偶关系，且不可恢复。`)) return;
+    state.persons = state.persons.filter(x => x.id !== id);
+    state.persons.forEach(x => {
+      x.spouses = (x.spouses || []).filter(i => i !== id);
+      if (x.father === id) x.father = null;
+      if (x.mother === id) x.mother = null;
+    });
+    if (state.rootId === id) state.rootId = null;
+    if (state.selectedId === id) state.selectedId = null;
+    reindex(); save();
+    closeModal(); closeDrawer();
+    renderAll(true);
+    toast(`已删除：${p.name}`);
+  }
+  function addChildOf(p) {
+    const sp = (p.spouses || []).map(byId).filter(Boolean);
+    if (p.sex === 'M') openEdit(null, { father: p.id, mother: sp.length ? sp[0].id : null, sex: 'M', residence: p.residence || '' });
+    else openEdit(null, { mother: p.id, father: sp.length ? sp[0].id : null, sex: 'M', residence: p.residence || '' });
+  }
+
+  /* =========================================================
+   * 称谓推演（最近共同先祖 · 借鉴 GeneWeb）
+   * ========================================================= */
+  function ancestorsMap(id) {
+    const res = new Map();
+    res.set(id, { depth: 0, path: [] });
+    let frontier = [{ id, path: [] }];
+    for (let d = 1; d <= 8 && frontier.length; d++) {
+      const next = [];
+      for (const item of frontier) {
+        const p = byId(item.id); if (!p) continue;
+        for (const par of [p.father, p.mother]) {
+          if (par != null && byId(par) && !res.has(par)) {
+            const np = item.path.concat([par]);
+            res.set(par, { depth: d, path: np });
+            next.push({ id: par, path: np });
+          }
+        }
+      }
+      frontier = next;
+    }
+    return res;
+  }
+  function bloodKinship(aId, bId) {
+    if (aId === bId) return { title: '本人' };
+    const A = byId(aId), B = byId(bId); if (!A || !B) return null;
+    const ancA = ancestorsMap(aId), ancB = ancestorsMap(bId);
+    let best = null;
+    for (const [cid, ia] of ancA) {
+      const ib = ancB.get(cid); if (!ib) continue;
+      const sum = ia.depth + ib.depth, mx = Math.max(ia.depth, ib.depth);
+      if (!best || sum < best.sum || (sum === best.sum && mx < best.max)) best = { cid, dA: ia.depth, dB: ib.depth, pathA: ia.path, pathB: ib.path, sum, max: mx };
+    }
+    if (!best) return null;
+    const { cid, dA, dB, pathA, pathB } = best;
+    const chainA = pathA.slice().reverse(); // 从 C 的子辈到 A
+    const chainB = pathB.slice().reverse();
+    const older = (x, y) => (Number(x.birth || 9999) < Number(y.birth || 9999)) || (Number(x.birth || 9999) === Number(y.birth || 9999) && x.id < y.id);
+    const sexT = (p, m, f) => p.sex === 'M' ? m : f;
+
+    if (dA === 0) { // A 是 B 的祖先
+      const first = byId(chainB[0]);
+      const maleLine = first && first.sex === 'M';
+      if (dB === 1) return { title: sexT(B, '儿子', '女儿'), ancId: cid };
+      if (dB === 2) return { title: maleLine ? sexT(B, '孙子', '孙女') : sexT(B, '外孙', '外孙女'), ancId: cid };
+      if (dB === 3) return { title: (maleLine ? '' : '外') + sexT(B, '曾孙', '曾孙女'), ancId: cid };
+      if (dB === 4) return { title: (maleLine ? '' : '外') + sexT(B, '玄孙', '玄孙女'), ancId: cid };
+      return { title: `${dB} 世孙`, ancId: cid };
+    }
+    if (dB === 0) { // B 是 A 的祖先
+      const up1 = byId(pathA[0]);
+      const viaFather = A.father != null && up1 && up1.id === A.father;
+      if (dA === 1) return { title: viaFather ? '父亲' : '母亲', ancId: cid };
+      if (dA === 2) {
+        if (viaFather) return { title: B.sex === 'M' ? '祖父' : '祖母', ancId: cid };
+        return { title: B.sex === 'M' ? '外祖父' : '外祖母', ancId: cid };
+      }
+      if (dA === 3) return { title: (viaFather ? '' : '外') + (B.sex === 'M' ? '曾祖父' : '曾祖母'), ancId: cid };
+      if (dA === 4) return { title: (viaFather ? '' : '外') + (B.sex === 'M' ? '高祖父' : '高祖母'), ancId: cid };
+      return { title: `${dA} 世祖`, ancId: cid };
+    }
+    const sideA = byId(chainA[0]), sideB = byId(chainB[0]);
+    const tang = sideA && sideB && sideA.sex === 'M' && sideB.sex === 'M' && sideA.father === cid && sideB.father === cid;
+
+    if (dA === 1 && dB === 1) { // 兄弟姐妹
+      const sameF = A.father != null && A.father === B.father, sameM = A.mother != null && A.mother === B.mother;
+      let title = B.sex === 'M' ? (older(B, A) ? '兄' : '弟') : (older(B, A) ? '姐' : '妹');
+      let note = '';
+      if (!(sameF && sameM)) note = (sameF && !sameM) ? '同父异母' : (sameM && !sameF) ? '同母异父' : '';
+      return { title, note, ancId: cid };
+    }
+    if (dA === 1 && dB >= 2) { // B 是 A 兄弟姐妹的后代
+      const sib = sideB, depth = dB - 1;
+      const male = sib && sib.sex === 'M';
+      const base = male ? '侄' : '外甥';
+      const suffix = B.sex === 'M' ? '' : '女';
+      let title;
+      if (depth === 1) title = base + suffix;
+      else if (depth === 2) title = base + '孙' + suffix;
+      else if (depth === 3) title = '曾' + base + '孙' + suffix;
+      else title = '玄' + base + '孙' + suffix;
+      return { title, ancId: cid };
+    }
+    if (dA >= 2 && dB === 1) { // B 是 A 的父/祖辈的兄弟姐妹
+      const up = dA - 1;
+      const branch = byId(pathA[up - 1]); // 与 B 同辈的 A 的祖先
+      const viaFather = byId(pathA[0]) && byId(pathA[0]).id === A.father;
+      if (up === 1) {
+        if (viaFather) {
+          if (B.sex === 'F') return { title: '姑母', ancId: cid };
+          return { title: older(B, branch) ? '伯父' : '叔父', ancId: cid };
+        }
+        if (B.sex === 'F') return { title: '姨母', ancId: cid };
+        return { title: '舅父', ancId: cid };
+      }
+      if (up === 2) {
+        if (viaFather) {
+          if (B.sex === 'F') return { title: '姑祖母', ancId: cid };
+          return { title: older(B, branch) ? '伯祖父' : '叔祖父', ancId: cid };
+        }
+        if (B.sex === 'F') return { title: '姨祖母', ancId: cid };
+        return { title: '舅祖父', ancId: cid };
+      }
+      if (up === 3) return { title: B.sex === 'M' ? (older(B, branch) ? '曾伯祖父' : '曾叔祖父') : '曾姑祖母', ancId: cid };
+      return { title: B.sex === 'M' ? '族伯叔辈' : '族姑辈', ancId: cid };
+    }
+    // 双方都在三代以内旁系：堂 / 表
+    const diff = dB - dA;
+    const lvl = Math.min(dA, dB) - 1; // 1 = 堂/表兄弟姐妹
+    const pre = tang ? (lvl === 1 ? '堂' : lvl === 2 ? '从堂' : '族') : '表';
+    if (diff === 0) {
+      const t = B.sex === 'M' ? (older(B, A) ? '兄' : '弟') : (older(B, A) ? '姐' : '妹');
+      return { title: pre + t, ancId: cid, cousin: true };
+    }
+    if (diff === 1) { // B 低一辈
+      if (lvl === 1) return { title: pre + (B.sex === 'M' ? '侄' : '侄女'), ancId: cid };
+      if (lvl === 2) return { title: (tang ? '从堂' : '表') + (B.sex === 'M' ? '侄' : '侄女'), ancId: cid };
+      return { title: pre + (B.sex === 'M' ? '侄孙' : '侄孙女'), ancId: cid };
+    }
+    if (diff === -1) { // B 高一辈
+      if (lvl === 1) {
+        const parent = byId(pathA[0]);
+        if (B.sex === 'F') return { title: pre + '姑', ancId: cid };
+        return { title: older(B, parent) ? pre + '伯' : pre + '叔', ancId: cid };
+      }
+      if (lvl === 2) {
+        const gp = byId(pathA[1]);
+        if (B.sex === 'F') return { title: pre + '姑祖母', ancId: cid };
+        return { title: pre + (older(B, gp) ? '伯祖父' : '叔祖父'), ancId: cid };
+      }
+      return { title: pre + '曾祖辈', ancId: cid };
+    }
+    if (diff === 2) return { title: pre + (B.sex === 'M' ? '侄孙' : '侄孙女'), ancId: cid };
+    if (diff === -2) return { title: pre + (B.sex === 'M' ? '伯祖父' : '姑祖母'), ancId: cid };
+    return { title: pre + '族亲', ancId: cid };
+  }
+  const SPOUSE_OF = {
+    '儿子': '儿媳', '女儿': '女婿', '孙子': '孙媳', '孙女': '孙女婿', '外孙': '外孙媳', '外孙女': '外孙婿',
+    '兄': '嫂', '弟': '弟媳', '姐': '姐夫', '妹': '妹夫',
+    '伯父': '伯母', '叔父': '婶母', '姑母': '姑父', '舅父': '舅母', '姨母': '姨父',
+    '侄子': '侄媳', '侄女': '侄女婿', '外甥': '外甥媳', '外甥女': '外甥女婿',
+    '侄孙': '侄孙媳', '侄孙女': '侄孙女婿', '曾侄孙': '曾侄孙媳',
+    '父亲': '母亲', '母亲': '父亲', '祖父': '祖母', '祖母': '祖父', '外祖父': '外祖母', '外祖母': '外祖父',
+    '曾祖父': '曾祖母', '曾祖母': '曾祖父', '高祖父': '高祖母', '高祖母': '高祖父',
+    '伯祖父': '伯祖母', '叔祖父': '叔祖母', '姑祖母': '姑祖父', '舅祖父': '舅祖母', '姨祖母': '姨祖父',
+    '伯母': '伯父', '叔母': '叔父', '婶母': '叔父', '姑父': '姑母', '舅母': '舅父', '姨父': '姨母',
+    '堂伯': '堂伯母', '堂叔': '堂叔母', '堂姑': '堂姑父', '表伯': '表伯母', '表叔': '表叔母', '表姑': '表姑父',
+    '堂兄': '堂嫂', '堂弟': '堂弟媳', '堂姐': '堂姐夫', '堂妹': '堂妹夫',
+    '表兄': '表嫂', '表弟': '表弟媳', '表姐': '表姐夫', '表妹': '表妹夫',
+    '从堂兄': '从堂嫂', '从堂弟': '从堂弟媳', '从堂姐': '从堂姐夫', '从堂妹': '从堂妹夫',
+    '丈夫': '妻子', '妻子': '丈夫', '岳父': '岳母', '岳母': '岳父', '公公': '婆婆', '婆婆': '公公',
+    '女婿': '女儿', '儿媳': '儿子'
+  };
+  function spouseOfTitle(title, spouseSex) {
+    if (SPOUSE_OF[title]) return SPOUSE_OF[title];
+    if (/侄$/.test(title)) return title + '媳';
+    if (/侄女$/.test(title)) return title + '婿';
+    if (/甥$/.test(title)) return title + '媳';
+    if (/甥女$/.test(title)) return title + '婿';
+    if (/孙$/.test(title)) return title + '媳';
+    if (/孙女$/.test(title)) return title + '婿';
+    if (/^堂(伯|叔|姑)$/.test(title)) return title + (title.endsWith('姑') ? '父' : '母');
+    if (/^表(伯|叔|姑)$/.test(title)) return title + (title.endsWith('姑') ? '父' : '母');
+    return null;
+  }
+  function affinityTitle(A, B, bloodTitle) {
+    if (A.sex === 'M') {
+      const m = { '父亲': '岳父', '母亲': '岳母', '兄': '内兄', '弟': '内弟', '姐': '姨姐', '妹': '姨妹', '祖父': '岳祖父', '祖母': '岳祖母', '伯父': '姻伯', '叔父': '姻叔', '姑母': '姻姑' };
+      if (m[bloodTitle]) return m[bloodTitle];
+    } else {
+      const m = { '父亲': '公公', '母亲': '婆婆', '兄': '大伯', '弟': '小叔', '姐': '大姑', '妹': '小姑', '祖父': '祖翁', '祖母': '祖姑' };
+      if (m[bloodTitle]) return m[bloodTitle];
+    }
+    return `配偶的${bloodTitle}`;
+  }
+  function kinship(aId, bId) {
+    if (aId === bId) return { title: '本人', same: true };
+    const A = byId(aId), B = byId(bId); if (!A || !B) return { title: '—', unknown: true };
+    if ((A.spouses || []).includes(bId)) return { title: B.sex === 'M' ? '丈夫' : '妻子' };
+    const bk = bloodKinship(aId, bId);
+    if (bk) return bk;
+    for (const spId of (B.spouses || [])) {
+      if (spId === aId) continue;
+      const br = bloodKinship(aId, spId);
+      if (br && br.title) {
+        const st = spouseOfTitle(br.title, B.sex);
+        return { title: st || `${byId(spId).name}之配偶`, viaSpouse: spId, note: st ? '' : '配偶' };
+      }
+    }
+    for (const spId of (A.spouses || [])) {
+      if (spId === bId) continue;
+      const br = bloodKinship(spId, bId);
+      if (br && br.title) return { title: affinityTitle(A, B, br.title), note: '姻亲', affinal: true };
+    }
+    return { title: '未见直接亲属关系', unknown: true };
+  }
+  function chainText(aId, bId, r) {
+    if (!r.ancId) return '';
+    const anc = byId(r.ancId);
+    const pa = ancestorsMap(aId).get(r.ancId), pb = ancestorsMap(bId).get(r.ancId);
+    if (!pa || !pb) return '';
+    const left = [byId(aId).name].concat(pa.path.map(id => byId(id).name)); // A → … → anc
+    const right = pb.path.slice().reverse().slice(1).map(id => byId(id).name); // anc 的子辈 → … → B
+    return left.join(' → ') + (right.length ? ' ← ' + right.join(' ← ') : '');
+  }
+  function openKin() {
+    const list = state.persons.filter(isBlood).sort((a, b) => (a.gen || 1) - (b.gen || 1) || a.id - b.id);
+    const opts = list.map(p => `<option value="${p.id}">${esc(p.name)}（${cnGen(p.gen || 1)}世${p.zi ? ' · 字' + esc(p.zi) : ''}）</option>`).join('');
+    const defA = list.find(p => p.name === '朱元龙') || list[0];
+    const defB = list.find(p => p.name === '朱泽楷') || list[list.length - 1];
+    const body = `
+      <div class="kin-form">
+        <div class="field"><label>甲 · 称呼者</label><select id="kinA">${opts}</select></div>
+        <button type="button" class="icon-btn swap" id="kinSwap" title="互换甲乙" aria-label="互换">⇄</button>
+        <div class="field"><label>乙 · 被称呼者</label><select id="kinB">${opts}</select></div>
+        <button type="button" class="btn sm" id="kinGo">推 演</button>
+      </div>
+      <div class="kin-result" id="kinResult"></div>
+      <p style="font-family:var(--sans);font-size:12px;color:var(--muted);line-height:1.9;margin:12px 2px 0">算法：向上追溯双方最近共同先祖，再沿父系 / 母系下行链路推演称谓；配偶、姻亲按称谓映射转换。五服之外仅作参考。</p>`;
+    openModal('称 谓 推 演', body, `<button type="button" class="btn sm ghost" data-m="close">关闭</button>`);
+    $('#kinA').value = defA ? defA.id : '';
+    $('#kinB').value = defB ? defB.id : '';
+    renderKin();
+  }
+  function renderKin() {
+    const a = Number($('#kinA').value), b = Number($('#kinB').value);
+    const box = $('#kinResult'); if (!box) return;
+    const A = byId(a), B = byId(b);
+    if (!A || !B) { box.innerHTML = '<div class="kr-main">请选择两位族人</div>'; return; }
+    if (a === b) { box.innerHTML = `<div class="kr-main">同为 <b>${esc(A.name)}</b> 一人</div><div class="kr-sub">请选择两位不同族人。</div>`; return; }
+    const r = kinship(a, b), rr = kinship(b, a);
+    let h = `<div class="kr-main"><b>${esc(B.name)}</b> 是 <b>${esc(A.name)}</b> 的 ${esc(r.title)}${r.note ? `（${esc(r.note)}）` : ''}</div>`;
+    h += `<div class="kr-sub">反之，${esc(A.name)} 是 ${esc(B.name)} 的 ${esc(rr.title)}${rr.note ? `（${esc(rr.note)}）` : ''}${r.viaSpouse ? ` · 经由配偶 ${esc(byId(r.viaSpouse).name)}` : ''}</div>`;
+    const chain = chainText(a, b, r);
+    if (chain) {
+      const anc = byId(r.ancId);
+      h += `<div class="kr-chain">共同先祖：${esc(anc.name)}（${cnGen(anc.gen || 1)}世）<br>${esc(chain)}</div>`;
+    } else if (r.unknown) {
+      h += `<div class="kr-chain">两位族人在已录谱系中没有共同先祖，或已出五服。</div>`;
+    }
+    box.innerHTML = h;
+  }
+
+  /* =========================================================
+   * 导出 · 导入 · 打印
+   * ========================================================= */
+  const MON = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
+  function gedDate(s) {
+    if (!s) return '';
+    const m = /^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(s);
+    if (m) return `${m[3].padStart(2, '0')} ${MON[Number(m[2]) - 1]} ${m[1]}`;
+    return s;
+  }
+  function todayGed() {
+    const d = new Date();
+    return `${String(d.getDate()).padStart(2, '0')} ${MON[d.getMonth()]} ${d.getFullYear()}`;
+  }
+  function exportJSON() {
+    const payload = { format: 'zhupu-json', version: 1, exportedAt: new Date().toISOString(), meta: state.meta, persons: state.persons };
+    download(`${state.meta.title}-数据备份-${dateStr()}.json`, JSON.stringify(payload, null, 2), 'application/json;charset=utf-8');
+    toast('已备份为 JSON 文件');
+  }
+  function buildFamilies() {
+    const key = (fid, mid) => `${fid == null ? 'x' : fid}:${mid == null ? 'x' : mid}`;
+    const map = new Map(), fams = [];
+    function ensure(fid, mid) {
+      const k = key(fid, mid);
+      if (map.has(k)) return map.get(k);
+      const fam = { x: '@F' + (fams.length + 1) + '@', husb: fid == null ? null : fid, wife: mid == null ? null : mid, children: [] };
+      map.set(k, fam); fams.push(fam); return fam;
+    }
+    state.persons.forEach(p => {
+      (p.spouses || []).forEach(sid => {
+        const s = byId(sid); if (!s) return;
+        if (p.id > s.id) return; // 每对只处理一次
+        let husb, wife;
+        if (p.sex === 'M') { husb = p.id; wife = s.id; }
+        else if (s.sex === 'M') { husb = s.id; wife = p.id; }
+        else { husb = p.id; wife = s.id; }
+        ensure(husb, wife);
+      });
+    });
+    state.persons.forEach(c => {
+      if (c.father == null && c.mother == null) return;
+      const fid = c.father != null ? c.father : null;
+      const mid = c.mother != null ? c.mother : null;
+      // 若父母为配偶，使用与婚姻一致的键（父=HUSB，母=WIFE）
+      const fam = ensure(fid, mid);
+      if (!fam.children.includes(c.id)) fam.children.push(c.id);
+    });
+    return fams;
+  }
+  function exportGEDCOM() {
+    const L = [];
+    L.push('0 HEAD');
+    L.push('1 SOUR ZUPU-WEB');
+    L.push('2 NAME 朱氏宗谱网页版');
+    L.push('2 VERS 1.0');
+    L.push('1 GEDC');
+    L.push('2 VERS 5.5.1');
+    L.push('2 FORM LINEAGE-LINKED');
+    L.push('1 CHAR UTF-8');
+    L.push('1 SUBM @U1@');
+    L.push('1 DATE ' + todayGed());
+    L.push('0 @U1@ SUBM');
+    L.push('1 NAME ' + state.meta.title);
+    const fams = buildFamilies();
+    state.persons.forEach(p => {
+      L.push(`0 @I${p.id}@ INDI`);
+      L.push(`1 NAME ${p.name}`);
+      L.push(`1 SEX ${p.sex === 'M' ? 'M' : 'F'}`);
+      if (p.birth) { L.push('1 BIRT'); L.push('2 DATE ' + gedDate(p.birth)); }
+      if (p.death) { L.push('1 DEAT'); L.push('2 DATE ' + gedDate(p.death)); }
+      if (p.role) L.push('1 OCCU ' + p.role);
+      if (p.residence) { L.push('1 RESI'); L.push('2 PLAC ' + p.residence); }
+      if (p.burial) { L.push('1 BURI'); L.push('2 PLAC ' + p.burial); }
+      const notes = [p.zi ? '字' + p.zi : '', p.hao ? '号' + p.hao : '', p.bio || '', p.source ? '出处：' + p.source : ''].filter(Boolean).join(' ');
+      if (notes) L.push('1 NOTE ' + notes);
+      const famc = fams.find(fm => fm.children.includes(p.id));
+      if (famc) L.push(`1 FAMC ${famc.x}`);
+      fams.filter(fm => fm.husb === p.id || fm.wife === p.id).forEach(fm => L.push(`1 FAMS ${fm.x}`));
+    });
+    fams.forEach(fm => {
+      L.push(`0 ${fm.x} FAM`);
+      if (fm.husb != null) L.push(`1 HUSB @I${fm.husb}@`);
+      if (fm.wife != null) L.push(`1 WIFE @I${fm.wife}@`);
+      fm.children.forEach(cid => L.push(`1 CHIL @I${cid}@`));
+    });
+    L.push('0 TRLR');
+    download(`${state.meta.title}.ged`, '\ufeff' + L.join('\r\n') + '\r\n', 'text/plain;charset=utf-8');
+    toast(`已导出 GEDCOM 5.5.1（${state.persons.length} 人 · ${fams.length} 个家庭）`);
+  }
+  function gedToYear(v) {
+    const m = /(\d{4})/.exec(v || '');
+    return m ? m[1] : '';
+  }
+  function parseGEDCOM(text) {
+    text = text.replace(/^\ufeff/, '');
+    const lines = text.split(/\r?\n/);
+    const indis = new Map(), fams = [];
+    let cur = null, curType = null, lastTag = '';
+    for (const raw of lines) {
+      const line = raw.trim();
+      if (!line) continue;
+      const m = /^(\d+)\s+(?:(@[^@]+@)\s+)?(\S+)(?:\s(.*))?$/.exec(line);
+      if (!m) continue;
+      const level = Number(m[1]), xref = m[2], tag = m[3], val = (m[4] || '').trim();
+      if (level === 0) {
+        cur = null; curType = null; lastTag = '';
+        if (xref && tag === 'INDI') { cur = { xref, name: '', sex: 'M', birth: '', death: '', note: '', occu: '', resi: '', buri: '' }; indis.set(xref, cur); curType = 'INDI'; }
+        else if (xref && tag === 'FAM') { cur = { xref, husb: null, wife: null, chil: [] }; fams.push(cur); curType = 'FAM'; }
+        continue;
+      }
+      if (!cur) continue;
+      if (curType === 'INDI') {
+        if (level === 1) {
+          lastTag = tag;
+          if (tag === 'NAME') { const nm = val.replace(/\//g, '').replace(/\s+/g, ' ').trim(); if (nm) cur.name = nm; }
+          else if (tag === 'SEX') cur.sex = val.toUpperCase().indexOf('F') === 0 ? 'F' : 'M';
+          else if (tag === 'NOTE') cur.note = cur.note ? cur.note + ' ' + val : val;
+          else if (tag === 'OCCU') cur.occu = val;
+        } else if (level === 2) {
+          if (lastTag === 'BIRT' && tag === 'DATE') cur.birth = gedToYear(val);
+          else if (lastTag === 'DEAT' && tag === 'DATE') cur.death = gedToYear(val);
+          else if (lastTag === 'RESI' && tag === 'PLAC') cur.resi = val;
+          else if (lastTag === 'BURI' && tag === 'PLAC') cur.buri = val;
+        }
+      } else if (curType === 'FAM' && level === 1) {
+        if (tag === 'HUSB') cur.husb = val;
+        else if (tag === 'WIFE') cur.wife = val;
+        else if (tag === 'CHIL') cur.chil.push(val);
+      }
+    }
+    if (!indis.size) throw new Error('未在文件中找到 0 @I…@ INDI 个体记录');
+    const persons = [];
+    const idOf = new Map();
+    let n = 0;
+    indis.forEach((ind, xref) => {
+      const id = ++n; idOf.set(xref, id);
+      persons.push({ id, name: ind.name || '未详', sex: ind.sex, zi: '', hao: '', birth: ind.birth, death: ind.death, father: null, mother: null, spouses: [], role: ind.occu, residence: ind.resi, burial: ind.buri, tags: [], bio: ind.note, source: 'GEDCOM 导入' });
+    });
+    const map = new Map(persons.map(p => [p.id, p]));
+    fams.forEach(fm => {
+      const hid = fm.husb ? idOf.get(fm.husb) : null;
+      const wid = fm.wife ? idOf.get(fm.wife) : null;
+      if (hid && wid) {
+        const hp = map.get(hid), wp = map.get(wid);
+        if (hp && wp) { if (!hp.spouses.includes(wid)) hp.spouses.push(wid); if (!wp.spouses.includes(hid)) wp.spouses.push(hid); }
+      }
+      fm.chil.forEach(cx => {
+        const cid = idOf.get(cx); if (!cid) return;
+        const c = map.get(cid); if (!c) return;
+        if (c.father == null && hid) c.father = hid;
+        if (c.mother == null && wid) c.mother = wid;
+      });
+    });
+    return persons;
+  }
+  function importText(text, kind) {
+    try {
+      let persons;
+      if (kind === 'json') {
+        const obj = JSON.parse(text.replace(/^\ufeff/, ''));
+        const arr = Array.isArray(obj) ? obj : (obj && obj.persons);
+        if (!Array.isArray(arr) || !arr.length) throw new Error('JSON 中缺少 persons 数组');
+        // 校验：id 唯一、姓名非空
+        const seen = new Set();
+        arr.forEach((p, i) => {
+          if (!p || p.name == null || String(p.name).trim() === '') throw new Error(`第 ${i + 1} 条缺少姓名`);
+          const id = Number(p.id);
+          if (!Number.isFinite(id) || id <= 0 || seen.has(id)) throw new Error(`第 ${i + 1} 条 id 缺失或重复`);
+          seen.add(id);
+        });
+        persons = arr.map(p => Object.assign({ zi: '', hao: '', birth: '', death: '', father: null, mother: null, spouses: [], role: '', residence: '', burial: '', tags: [], bio: '', source: '' }, p, { id: Number(p.id) }));
+        if (obj && obj.meta && Array.isArray(obj.meta.zibei)) state.meta = Object.assign(clone(DEMO_DATA.meta), obj.meta);
+      } else {
+        persons = parseGEDCOM(text);
+      }
+      state.persons = persons;
+      state.rootId = null; state.selectedId = null; state.depth = 99;
+      $('#depthSel').value = '99';
+      reindex();
+      save();
+      closeDrawer();
+      renderAll(true);
+      buildZibeiGrid(); showZibei(0);
+      toast(`导入成功：共 ${persons.length} 人`);
+    } catch (err) {
+      alert('导入失败：' + err.message);
+    }
+  }
+
+  /* ---------- 导出世系图 PNG ---------- */
+  const EXPORT_CSS = `
+    .tcard{fill:#fcf9f0;stroke:#c9b895;stroke-width:1}
+    .tcard.spouse{fill:#f9f2e1}
+    .tcard.sel{stroke:#9e2f27;stroke-width:2}
+    .tname{font-family:"Songti SC","STSong","SimSun","Noto Serif SC",serif;font-size:16.5px;font-weight:700;fill:#2a251f;letter-spacing:1.5px}
+    .tname.s{font-size:14px;font-weight:600;letter-spacing:.5px}
+    .tname.v{font-size:19px;font-weight:700;letter-spacing:0}
+    .tsub{font-family:"Microsoft YaHei","PingFang SC",sans-serif;font-size:10.5px;fill:#867b67;letter-spacing:.4px}
+    .tsub.v{font-size:9.5px}
+    .tseal-t{font-family:"Songti SC","SimSun",serif;font-size:12px;fill:#f8efe0;font-weight:700}
+    .tpeil{font-family:sans-serif;font-size:10px;fill:#867b67;letter-spacing:1px}
+    .tline{fill:none;stroke:#b09765;stroke-width:1.4;stroke-linecap:round}
+    .tbead{fill:#f3ecd9;stroke:#9b8253;stroke-width:1.3}
+    .tbead.solid{fill:#9e2f27;stroke:none}
+    .tgen{font-family:"Songti SC","SimSun",serif;font-size:12.5px;fill:#94876f;letter-spacing:5px}
+    .tdead{fill:none;stroke:#94876f;stroke-width:1}`;
+  function exportPNG() {
+    const L = state.layout;
+    if (!L || state.view === 'table') { toast('请先切换到「世系图」或「吊线图」再导出'); return; }
+    const xml = `<svg xmlns="http://www.w3.org/2000/svg" width="${L.W}" height="${L.H}" viewBox="0 0 ${L.W} ${L.H}"><style>${EXPORT_CSS}</style><rect width="${L.W}" height="${L.H}" fill="#f6f0e2"/><g>${L.svgInner}</g></svg>`;
+    const url = URL.createObjectURL(new Blob([xml], { type: 'image/svg+xml;charset=utf-8' }));
+    const img = new Image();
+    img.onload = () => {
+      try {
+        const scale = 2;
+        const c = document.createElement('canvas');
+        c.width = Math.round(L.W * scale); c.height = Math.round(L.H * scale);
+        const ctx = c.getContext('2d');
+        ctx.fillStyle = '#f6f0e2'; ctx.fillRect(0, 0, c.width, c.height);
+        ctx.drawImage(img, 0, 0, c.width, c.height);
+        URL.revokeObjectURL(url);
+        c.toBlob(b => {
+          if (b) { download(`${state.meta.title}-世系图-${dateStr()}.png`, b); toast('已导出 PNG（2 倍清晰度）'); }
+          else toast('导出失败：无法生成图片');
+        }, 'image/png');
+      } catch (err) { toast('导出失败：' + err.message); }
+    };
+    img.onerror = () => { URL.revokeObjectURL(url); toast('导出失败：浏览器无法渲染当前图表'); };
+    img.src = url;
+  }
+
+  /* ---------- 打印谱书 ---------- */
+  function buildPrintBook() {
+    const m = state.meta, ps = state.persons;
+    const gens = ps.reduce((x, p) => Math.max(x, p.gen || 1), 1);
+    const rootP = byId(defaultRootId());
+    let h = '';
+    h += `<section class="pb-cover">
+      <div class="pb-tang">${esc(m.tang || '')}</div>
+      <div class="pb-title">${esc(m.title)}</div>
+      <div class="pb-seal">${esc(m.edition || '')}</div>
+      <div class="pb-couplet">诒厥孙谋<br>以燕翼子</div>
+      <div class="pb-meta">${gens} 世同堂 · 入谱 ${ps.length} 人<br>${esc(m.zhixiu || '二〇二六年 · 岁次丙午')} 续修<br>${esc(m.updated || '')}</div>
+    </section>`;
+    h += `<section class="pb-page"><h2 class="pb-h">凡 例</h2>
+      <p>一、本谱世系以父系为纲，自一世祖「${rootP ? esc(rootP.name) : ''}」起，按世递记；男丁入世系图，配偶书「配」。</p>
+      <p>二、世代以父子相承为序；旧派二十字自并祖后第${esc(cnGen(Number(m.zibeiStart || 1)))}世「${esc((m.zibei || [])[0] || '')}」字起，另有 1989 六修续派与 2015 三堂统一新派，启行世次以自家谱本为准。</p>
+      <p>三、生卒纪年用公元；已故者书「生年—卒年」，存世者书「生于某年」。</p>
+      <p>四、行传记述讳、字、行第与生平大略，出处附于其后；传闻无征者不书。</p>
+      <p>五、本谱为考据示例，人物与世次据公开谱牒整理，父子衔接处标「待核」；可按网站「新增成员 / 编辑档案」据自家旧谱续修，并重新打印。</p>
+    </section>`;
+    h += `<section class="pb-page"><h2 class="pb-h">字 辈 派 语</h2>
+      <p>${esc(m.zibeiPoem || '')}</p>
+      <div class="pb-zb">${(m.zibei || []).map((c, i) => `<div>${esc(c)}<small>${cnGen(Number(m.zibeiStart || 1) + i)}世</small></div>`).join('')}</div>
+      <p>右列旧派二十字，自第${esc(cnGen(Number(m.zibeiStart || 1)))}世起；另有 ${esc(m.zibeiAdd1989 || '')} 与 ${esc(m.zibeiAdd2015 || '')}。</p>
+    </section>`;
+    // 世系表（按世）
+    h += `<section class="pb-page"><h2 class="pb-h">世 系 表</h2>`;
+    for (let g = 1; g <= gens; g++) {
+      const members = ps.filter(p => p.gen === g && isBlood(p)).sort((a, b) => a.id - b.id);
+      if (!members.length) continue;
+      h += `<div class="pb-gen"><h3>${cnGen(g)}世</h3>`;
+      members.forEach(p => {
+        const f = p.father != null ? byId(p.father) : null;
+        h += `<div class="row">${esc(p.name)}${p.zi ? `　字${esc(p.zi)}` : ''}${p.hao ? `　号${esc(p.hao)}` : ''}${p.spouses && p.spouses.length ? `　配${p.spouses.map(s => esc((byId(s) || {}).name || '')).join('、')}` : ''}${f ? `　（父 ${esc(f.name)}）` : ''}</div>`;
+      });
+      h += `</div>`;
+    }
+    h += `</section>`;
+    // 人物行传
+    h += `<section><h2 class="pb-h">人 物 行 传</h2>`;
+    for (let g = 1; g <= gens; g++) {
+      ps.filter(p => p.gen === g).sort((a, b) => a.id - b.id).forEach(p => {
+        h += `<div class="pb-person"><h4>${esc(p.name)} <small>${cnGen(g)}世${p.zi ? ` · 字${esc(p.zi)}` : ''}${p.hao ? ` · 号${esc(p.hao)}` : ''} · ${p.sex === 'M' ? '男' : '女'}${p.death ? ' · 已故' : ''}</small></h4>
+          <p>${p.birth || p.death ? '生卒：' + esc(yearsText(p)) + (p.death ? '。' : '（存世）。') : ''}${p.spouses && p.spouses.length ? '配：' + p.spouses.map(s => esc((byId(s) || {}).name || '')).join('、') + '。' : ''}${p.burial ? '葬：' + esc(p.burial) + '。' : ''}${p.residence ? '居：' + esc(p.residence) + '。' : ''}${p.role ? '职业：' + esc(p.role) + '。' : ''}</p>
+          ${p.bio ? `<p>${esc(p.bio)}</p>` : ''}
+          ${p.source ? `<p style="color:#555">出处：${esc(p.source)}</p>` : ''}
+        </div>`;
+      });
+    }
+    h += `</section>`;
+    return h;
+  }
+  function printBook() {
+    const root = $('#printRoot');
+    root.innerHTML = buildPrintBook();
+    toast('正在生成谱书，请在打印对话框中选择「另存为 PDF」');
+    setTimeout(() => { window.print(); }, 120);
+  }
+  function resetDemo() {
+    if (!confirm('确认恢复为内置示例数据？本机保存的所有修改将被覆盖。')) return;
+    state.meta = clone(DEMO_DATA.meta);
+    state.persons = clone(DEMO_DATA.persons);
+    state.rootId = null; state.selectedId = null; state.depth = 99;
+    $('#depthSel').value = '99';
+    closeDrawer(); closeModal();
+    reindex(); save();
+    renderAll(true);
+    buildZibeiGrid(); showZibei(0);
+    toast('已恢复示例数据');
+  }
+
+  /* =========================================================
+   * 字辈派语交互
+   * ========================================================= */
+  function buildZibeiGrid() {
+    const z = state.meta.zibei || [];
+    const start = Number(state.meta.zibeiStart || 1);
+    const grid = $('#zbGrid');
+    if (!grid) return;
+    grid.innerHTML = z.map((ch, i) => `<button class="zb-cell" type="button" data-i="${i}" aria-label="${cnGen(start + i)}世 ${ch}"><span class="ch">${esc(ch)}</span><span class="no">${cnGen(start + i)}世</span></button>`).join('');
+  }
+  function showZibei(i) {
+    const z = state.meta.zibei || [];
+    if (!z[i]) return;
+    const ch = z[i], gen = Number(state.meta.zibeiStart || 1) + i;
+    $$('#zbGrid .zb-cell').forEach((el, k) => el.classList.toggle('on', k === i));
+    const all = state.persons.filter(p => p.gen === gen);
+    const members = all.filter(p => p.name && p.name[1] === ch).sort((a, b) => a.id - b.id);
+    $('#zbTitle').textContent = `${cnGen(gen)}世 · 「${ch}」字辈`;
+    $('#zbDesc').textContent = `第${cnGen(gen)}世族人以「${ch}」字入名。此世在谱 ${all.length} 人，其中以「${ch}」为字辈者 ${members.length} 人${members.length ? '，点击姓名可查看行传。' : '。'}`;
+    $('#zbChips').innerHTML = members.length
+      ? members.map(p => `<button type="button" class="chip" data-goto="${p.id}">${esc(p.name)}${p.death ? '<em>已故</em>' : ''}</button>`).join('')
+      : '<span style="font-size:13px;opacity:.65">此世暂无在谱族人</span>';
+  }
+
+  /* =========================================================
+   * 事件绑定
+   * ========================================================= */
+  const searchInput = $('#searchInput'), searchDrop = $('#searchDrop'), depthSel = $('#depthSel');
+  const menuBtn = $('#menuBtn'), menuPanel = $('#menuPanel'), fileInput = $('#fileInput');
+  let pendingImport = 'json';
+
+  function bindAppEvents() {
+    // 视图切换
+    $$('.seg button').forEach(b => b.addEventListener('click', () => setView(b.dataset.view)));
+    depthSel.addEventListener('change', () => { state.depth = Number(depthSel.value); renderView(true); });
+
+    // 缩放
+    $('#zoomIn').addEventListener('click', () => { const { w, h } = viewSize(); zoomAt(w / 2, h / 2, 1.25); });
+    $('#zoomOut').addEventListener('click', () => { const { w, h } = viewSize(); zoomAt(w / 2, h / 2, 0.8); });
+    $('#zoomFit').addEventListener('click', () => fitView(true));
+
+    // 滚轮缩放
+    canvasEl.addEventListener('wheel', e => {
+      if (state.view === 'table') return;
+      e.preventDefault();
+      const r = canvasEl.getBoundingClientRect();
+      zoomAt(e.clientX - r.left, e.clientY - r.top, Math.exp(-e.deltaY * 0.0012));
+    }, { passive: false });
+
+    // 拖拽平移 + 点击
+    canvasEl.addEventListener('pointerdown', e => {
+      if (state.view === 'table') return;
+      if (e.button != null && e.button !== 0) return;
+      state.drag = { x: e.clientX, y: e.clientY, tx: state.t.x, ty: state.t.y, id: e.pointerId };
+      state.moved = false;
+      try { canvasEl.setPointerCapture(e.pointerId); } catch (err) { }
+    });
+    canvasEl.addEventListener('pointermove', e => {
+      const d = state.drag; if (!d) return;
+      const dx = e.clientX - d.x, dy = e.clientY - d.y;
+      if (!state.moved && (Math.abs(dx) > 3 || Math.abs(dy) > 3)) { state.moved = true; canvasEl.classList.add('dragging'); }
+      if (state.moved) {
+        state.t.x = d.tx + dx; state.t.y = d.ty + dy;
+        applyTransform();
+      }
+    });
+    const endDrag = e => {
+      const d = state.drag; if (!d) return;
+      state.drag = null;
+      canvasEl.classList.remove('dragging');
+      try { canvasEl.releasePointerCapture(d.id); } catch (err) { }
+      if (state.moved) { state.suppressClick = true; setTimeout(() => { state.suppressClick = false; }, 60); }
+    };
+    canvasEl.addEventListener('pointerup', endDrag);
+    canvasEl.addEventListener('pointercancel', endDrag);
+
+    svgEl.addEventListener('click', e => {
+      const g = e.target.closest ? e.target.closest('.tcardg') : null;
+      if (!g) return;
+      if (state.suppressClick) return;
+      selectPerson(Number(g.dataset.id), false);
+    });
+
+    // 世系表点击
+    tableWrap.addEventListener('click', e => {
+      const row = e.target.closest('.gt-row');
+      if (row) selectPerson(Number(row.dataset.id), false);
+    });
+
+    // 搜索
+    searchInput.addEventListener('input', onSearch);
+    searchInput.addEventListener('focus', () => { if (searchInput.value.trim()) onSearch(); });
+    searchInput.addEventListener('keydown', e => {
+      if (e.key === 'Enter') {
+        const first = searchDrop.querySelector('button[data-id]');
+        if (first) { pickSearch(Number(first.dataset.id)); }
+      } else if (e.key === 'Escape') {
+        searchDrop.classList.remove('on'); searchInput.blur();
+      }
+    });
+    searchDrop.addEventListener('click', e => {
+      const b = e.target.closest('button[data-id]');
+      if (b) pickSearch(Number(b.dataset.id));
+    });
+    document.addEventListener('click', e => {
+      if (!e.target.closest('.search-box')) searchDrop.classList.remove('on');
+      if (!e.target.closest('.menu-wrap')) { menuPanel.classList.remove('on'); menuBtn.setAttribute('aria-expanded', 'false'); }
+    });
+
+    // 工具栏按钮
+    $('#btnAdd').addEventListener('click', () => openEdit(null, { sex: 'M' }));
+    $('#btnKin').addEventListener('click', openKin);
+    $('#btnRootAll').addEventListener('click', () => { state.rootId = null; renderRootBar(); renderView(true); });
+    menuBtn.addEventListener('click', e => {
+      e.stopPropagation();
+      const on = menuPanel.classList.toggle('on');
+      menuBtn.setAttribute('aria-expanded', on ? 'true' : 'false');
+    });
+    menuPanel.addEventListener('click', e => {
+      const b = e.target.closest('button[data-act]');
+      if (!b) return;
+      menuPanel.classList.remove('on'); menuBtn.setAttribute('aria-expanded', 'false');
+      handleAction(b.dataset.act);
+    });
+    fileInput.addEventListener('change', () => {
+      const file = fileInput.files && fileInput.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        const txt = String(reader.result || '');
+        const kind = /\.json$/i.test(file.name) ? 'json' : (/\.ged$/i.test(file.name) ? 'ged' : (txt.trim().charAt(0) === '{' || txt.trim().charAt(0) === '[' ? 'json' : 'ged'));
+        importText(txt, kind);
+      };
+      reader.onerror = () => alert('读取文件失败');
+      reader.readAsText(file, 'utf-8');
+      fileInput.value = '';
+    });
+
+    // 抽屉
+    $('#drawerClose').addEventListener('click', closeDrawer);
+    drawerMask.addEventListener('click', closeDrawer);
+    drawerBody.addEventListener('click', e => {
+      const g = e.target.closest('[data-goto]');
+      if (g) { selectPerson(Number(g.dataset.goto), false); return; }
+      const act = e.target.closest('[data-pf]');
+      if (act && state.selectedId != null) {
+        const p = byId(state.selectedId); if (!p) return;
+        if (act.dataset.pf === 'root') {
+          state.rootId = p.id;
+          closeDrawer();
+          renderRootBar(); renderView(true);
+          document.getElementById('shixi').scrollIntoView({ behavior: 'smooth', block: 'start' });
+          toast(`已以 ${p.name} 为一世祖展示本支`);
+        } else if (act.dataset.pf === 'edit') {
+          openEdit(p.id);
+        } else if (act.dataset.pf === 'child') {
+          addChildOf(p);
+        }
+      }
+    });
+
+    // 弹窗：关闭 / 事件委托
+    $('#modalClose').addEventListener('click', closeModal);
+    $('#modalMask').addEventListener('click', closeModal);
+    modal.addEventListener('click', e => {
+      const m = e.target.closest('[data-m]');
+      if (m) {
+        const act = m.dataset.m;
+        if (act === 'cancel' || act === 'close') closeModal();
+        else if (act === 'save') saveEdit();
+        else if (act === 'delete') { if (editing && editing.id != null) deletePerson(editing.id); }
+        return;
+      }
+      const sp = e.target.closest('[data-sp]');
+      if (sp && editing) {
+        editing.spouses = editing.spouses.filter(x => x !== Number(sp.dataset.sp));
+        renderSpouseChips();
+      }
+    });
+    modal.addEventListener('change', e => {
+      if (e.target && e.target.id === 'spAddSel' && editing) {
+        const v = Number(e.target.value);
+        if (v && !editing.spouses.includes(v)) { editing.spouses.push(v); renderSpouseChips(); }
+      }
+      if (e.target && (e.target.id === 'kinA' || e.target.id === 'kinB')) renderKin();
+    });
+    modal.addEventListener('click', e => {
+      if (e.target && e.target.id === 'kinGo') renderKin();
+      if (e.target && e.target.id === 'kinSwap') {
+        const a = $('#kinA'), b = $('#kinB');
+        const t = a.value; a.value = b.value; b.value = t; renderKin();
+      }
+    });
+
+    // 字辈
+    $('#zbGrid').addEventListener('click', e => {
+      const c = e.target.closest('.zb-cell');
+      if (c) showZibei(Number(c.dataset.i));
+    });
+    $('#zbChips').addEventListener('click', e => {
+      const g = e.target.closest('[data-goto]');
+      if (g) selectPerson(Number(g.dataset.goto), true);
+    });
+
+    // ESC
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        if (modal.classList.contains('on')) closeModal();
+        else if (drawer.classList.contains('open')) closeDrawer();
+      }
+    });
+
+    // 窗口尺寸变化
+    let rzT = null;
+    window.addEventListener('resize', () => {
+      clearTimeout(rzT);
+      rzT = setTimeout(() => { if (state.view !== 'table') fitView(); }, 180);
+    });
+  }
+
+  function onSearch() {
+    const q = searchInput.value.trim().toLowerCase();
+    if (!q) { searchDrop.classList.remove('on'); searchDrop.innerHTML = ''; return; }
+    const res = state.persons.filter(p => {
+      const hay = [p.name, p.zi, p.hao, p.role, p.residence, p.burial, (p.tags || []).join(' ')].join(' ').toLowerCase();
+      return hay.indexOf(q) >= 0;
+    }).sort((a, b) => (a.gen || 1) - (b.gen || 1) || a.id - b.id).slice(0, 12);
+    searchDrop.innerHTML = res.length
+      ? res.map(p => `<button type="button" data-id="${p.id}"><span class="sd-name">${esc(p.name)}</span><span class="sd-meta">${cnGen(p.gen || 1)}世${p.zi ? ' · 字' + esc(p.zi) : ''}${p.death ? ' · 已故' : ''}</span></button>`).join('')
+      : `<div class="empty">未找到「${esc(q)}」相关族人</div>`;
+    searchDrop.classList.add('on');
+  }
+  function pickSearch(id) {
+    searchDrop.classList.remove('on');
+    searchInput.value = '';
+    searchInput.blur();
+    selectPerson(id, true);
+  }
+  function handleAction(act) {
+    switch (act) {
+      case 'png': exportPNG(); break;
+      case 'gedcom': exportGEDCOM(); break;
+      case 'json': exportJSON(); break;
+      case 'import-json': pendingImport = 'json'; fileInput.accept = '.json,application/json'; fileInput.click(); break;
+      case 'import-ged': pendingImport = 'ged'; fileInput.accept = '.ged,.GED,text/plain'; fileInput.click(); break;
+      case 'print': printBook(); break;
+      case 'reset': resetDemo(); break;
+    }
+  }
+
+  /* =========================================================
+   * 站点交互：导航、滚动显现、Hero 水墨树
+   * ========================================================= */
+  function drawInkTree() {
+    const gB = $('#inkBranches'), gR = $('#inkRoots');
+    if (!gB || !gR) return;
+    const rnd = mulberry32(20261228);
+    const paths = [];
+    let count = 0;
+    (function branch(x, y, len, ang, w, depth) {
+      if (depth <= 0 || len < 7 || count > 900) return;
+      count++;
+      const nx = x + Math.cos(ang) * len;
+      const ny = y - Math.sin(ang) * len;
+      const mx = (x + nx) / 2 + (rnd() - 0.5) * len * 0.5;
+      const my = (y + ny) / 2 + (rnd() - 0.5) * len * 0.3;
+      const op = (0.42 + 0.42 * Math.min(1, depth / 8)).toFixed(2);
+      paths.push(`<path d="M${x.toFixed(1)} ${y.toFixed(1)} Q${mx.toFixed(1)} ${my.toFixed(1)} ${nx.toFixed(1)} ${ny.toFixed(1)}" fill="none" stroke="#3d3427" stroke-width="${w.toFixed(2)}" stroke-linecap="round" opacity="${op}"/>`);
+      if (depth <= 2) {
+        paths.push(`<ellipse cx="${nx.toFixed(1)}" cy="${ny.toFixed(1)}" rx="${(2.2 + rnd() * 3.4).toFixed(1)}" ry="${(1.6 + rnd() * 2.2).toFixed(1)}" fill="#4f5d48" opacity="${(0.22 + rnd() * 0.28).toFixed(2)}" transform="rotate(${(rnd() * 90 - 45).toFixed(0)} ${nx.toFixed(1)} ${ny.toFixed(1)})"/>`);
+      }
+      const kids = depth > 5 ? 2 : (rnd() < 0.4 ? 3 : 2);
+      for (let i = 0; i < kids; i++) {
+        let spread;
+        if (i === 0) spread = -(0.26 + rnd() * 0.3);
+        else if (i === 1) spread = 0.26 + rnd() * 0.3;
+        else spread = (rnd() - 0.5) * 0.5;
+        branch(nx, ny, len * (0.66 + rnd() * 0.15), ang + spread, w * 0.68, depth - 1);
+      }
+    })(255, 472, 118, Math.PI / 2 + 0.03, 16, 9);
+    gB.innerHTML = paths.join('');
+    // 根系
+    const roots = [];
+    for (let i = 0; i < 8; i++) {
+      const k = i - 3.5;
+      const sx = 252 + k * 7;
+      const ex = sx + k * 15 + (rnd() - 0.5) * 30;
+      const ey = 548 + rnd() * 34;
+      const cx1 = sx + k * 5, cy1 = 500;
+      const cx2 = ex - k * 6, cy2 = 528;
+      roots.push(`<path d="M${sx.toFixed(1)} 470 C${cx1.toFixed(1)} ${cy1} ${cx2.toFixed(1)} ${cy2} ${ex.toFixed(1)} ${ey.toFixed(1)}" fill="none" stroke="#3d3427" stroke-width="${(5.6 - Math.abs(k) * 0.8).toFixed(1)}" stroke-linecap="round" opacity=".62"/>`);
+    }
+    gR.innerHTML = roots.join('');
+  }
+
+  function initSiteUI() {
+    const nav = $('#topNav'), toggle = $('#navToggle'), menu = $('#navMenu');
+    const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 12);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+    toggle.addEventListener('click', () => {
+      const open = menu.classList.toggle('open');
+      toggle.classList.toggle('on', open);
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    menu.addEventListener('click', e => {
+      if (e.target.closest('a')) {
+        menu.classList.remove('open'); toggle.classList.remove('on'); toggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+    // 滚动高亮
+    const links = $$('#navMenu a');
+    const secs = links.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+    if ('IntersectionObserver' in window) {
+      const spy = new IntersectionObserver(entries => {
+        entries.forEach(en => {
+          if (en.isIntersecting) {
+            links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id));
+          }
+        });
+      }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+      secs.forEach(s => spy.observe(s));
+    }
+    // 出现动画：按滚动位置检查（比交叉观察器更稳）
+    const checkReveal = () => {
+      const vh = window.innerHeight || 800;
+      $$('.reveal:not(.in)').forEach(el => {
+        const r = el.getBoundingClientRect();
+        if (r.top < vh * 0.95 && r.bottom > -40) el.classList.add('in');
+      });
+    };
+    window.addEventListener('scroll', checkReveal, { passive: true });
+    window.addEventListener('resize', checkReveal);
+    window.addEventListener('hashchange', () => setTimeout(checkReveal, 320));
+    setTimeout(checkReveal, 60);
+    // 页脚工具
+    $$('.footer [data-footer-act]').forEach(b => b.addEventListener('click', () => handleAction(b.dataset.footerAct)));
+  }
+
+  /* =========================================================
+   * 启动
+   * ========================================================= */
+  function init() {
+    loadData();
+    buildZibeiGrid();
+    showZibei(0);
+    renderStats();
+    bindAppEvents();
+    renderRootBar();
+    renderView(true);
+    drawInkTree();
+    initSiteUI();
+    window.addEventListener('load', () => { if (state.view !== 'table' && state.layout) fitView(); });
+    window.addEventListener('hashchange', () => { if (state.view !== 'table' && state.layout) setTimeout(() => fitView(), 60); });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+
+</script>
+</body>
+</html>
