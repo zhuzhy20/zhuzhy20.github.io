@@ -1,0 +1,4 @@
+# 族谱站不参与搜索引擎收录（含在世族人信息，宁严勿宽）
+# 若将来要开放收录：删掉下面 Disallow 行，并把 data/meta.json 里 seo.index 改为 true 后重新 build。
+User-agent: *
+Disallow: /

@@ -1,0 +1,99 @@
+# Pages CMS 配置（https://app.pagescms.org）
+# 仓库根目录放这个文件后，用 GitHub 账号登录 app.pagescms.org 并选择本仓库，即可在网页上表单化维护公开层数据。
+# 这里编辑的是「已脱敏的公开层」data/persons.json；全量数据（含生年、配偶、住址等）只在本地 data/persons.json，不进仓库。
+
+media:
+  input: media
+  output: /media
+
+content:
+  - name: 族人数据
+    label: 族人数据（公开层）
+    type: file
+    path: data/persons.json
+    format: json
+    fields:
+      - name: persons
+        label: 族人列表
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: 编号（不可重复，父编号要指向它）
+            type: number
+          - name: name
+            label: 姓名
+            type: string
+          - name: gen
+            label: 世次（并祖后世次）
+            type: number
+          - name: sex
+            label: 性别
+            type: select
+            options:
+              values:
+                - name: 男
+                  value: M
+                - name: 女
+                  value: F
+          - name: father
+            label: 父编号（始祖留空）
+            type: number
+          - name: zi
+            label: 字
+            type: string
+          - name: hao
+            label: 号
+            type: string
+          - name: birth
+            label: 生年（只填数字，如 1874）
+            type: string
+          - name: death
+            label: 卒年（只填数字；在世者务必留空）
+            type: string
+          - name: role
+            label: 身份
+            type: string
+          - name: residence
+            label: 居地
+            type: string
+          - name: burial
+            label: 葬地
+            type: string
+          - name: tags
+            label: 标签
+            type: string
+            list: true
+          - name: bio
+            label: 小传
+            type: text
+          - name: source
+            label: 来源
+            type: text
+          - name: spouses
+            label: 配偶
+            type: string
+            list: true
+          - name: mother
+            label: 母编号
+            type: number
+          - name: visibility
+            label: 可见性（公开层一律 public，勿改）
+            type: select
+            options:
+              values:
+                - name: 公开
+                  value: public
+                - name: 族内
+                  value: internal
+                - name: 涉密
+                  value: secret
+          - name: status
+            label: 状态（deleted = 已删除，不显示）
+            type: select
+            options:
+              values:
+                - name: 正常
+                  value: active
+                - name: 已删除
+                  value: deleted
